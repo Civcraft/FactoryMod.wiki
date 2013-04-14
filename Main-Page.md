@@ -1,7 +1,7 @@
-##Tutorial
 
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
+##Tutorial
 1.  Place a furnace, crafting table and chest in a line like above.
 2.  Insert the **exact** amount of materials required for the factory into the chest.
 3.  Use left click the crafting table while holding the stick. By poking it you have created a factory.
