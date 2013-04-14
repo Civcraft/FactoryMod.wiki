@@ -1,4 +1,3 @@
-
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
 ##Tutorial
@@ -23,11 +22,11 @@ Complex factories will breakdown over time. This is a direct result of the recip
 
 ## Recipes
 ### Inputs
-Items consumed upon completion of the recipe.
+Items consumed upon completion of the recipe, excess can exist in the chest and the recipe will still function.
 ### Repairs
 Items consumed to repair the factory one unit, when a recipe with repairs is used as many multiples as possible of the repair materials will be consumed to repair the factory as much as possible.
 ### Upgrades
-Items that will not be consumed by the recipe and will receive any enchantments from the recipe.
+Items that will not be consumed by the recipe and will receive any enchantments from the recipe, only one item is upgrade with each use of a recipe.
 ### Outputs
 Items produced by the recipe.
 ### Enchantments
