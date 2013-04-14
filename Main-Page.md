@@ -14,6 +14,8 @@
 
 ## Factories
 Factories are constructed by placing the starting blocks in the appropriate arrangement, placing the **exact** number of items needed to build the factory into the chest, and then left clicking the crafting table with a stick. A factory will have several base recipes, often this will include upgrade recipes. Upgrade recipes upgrade the factory by enabling additional recipes to be produced.
+## Fuel
+A factory requires fuel to be placed in its furnance before it can run. Each factory requires a single type of fuel which is consumed at a rate specific to that factory while it is operational.
 ###Factory Destruction and Permissions
 When any of three blocks which make up the factory are destroyed the factory becomes unfunctionable, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the approriate blocks to their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks their are interacting with. In order to take control of someone else's factory the blocks composing the factory much be broken and replaced with blocks reinforced by you, this in effect transfers control of the factory.
 ###Maintenance
