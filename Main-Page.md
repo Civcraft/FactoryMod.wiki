@@ -12,6 +12,12 @@
 8.  Left click the furnace while holding a stick to turn on the factory.
 9.  Wait for you wonderfully manufactured goods to be produced and placed in the chest. If you want to cancel production left click the furnace while holding a stick, if you want to check on the status of production left click on the chest holding a stick.
 
+## Factories
+Factories are constructed by placing the starting blocks in the appropriate arrangement, placing the **exact** number of items needed to build the factory into the chest, and then left clicking the crafting table with a stick. A factory will have several base recipes, often this will include upgrade recipes. Upgrade recipes upgrade the factory by enabling additional recipes to be produced.
+###Factory Destruction and Permissions
+###Maintenance
+Complex factories will breakdown over time. This is a direct result of the recipes which a factory has, different recipes will impose different degradation costs on the factory. Degradation is imposed after set numbers of ticks have past, regardless of the use of the factory or presence of loaded chunks. A factory ceases to function if it degrades to 25% of its optimal condition. Furthermore, the degradation cost of a recipe is directly related to the total number of factories on the map which contain that recipe, so more common recipes will cost more to upkeep (this modifier is calculated with the function 1-alpha^#Recipes).  Once a factory breaks down it must be repaired before it can be used again, this is accomplished by running a repair recipe.
+
 ## Recipes
 ### Inputs
 Items consumed upon completion of the recipe.
