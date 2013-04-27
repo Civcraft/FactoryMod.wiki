@@ -9,7 +9,7 @@
 6.  Place the required materials for the recipe into the chest.
 7.  Fill up the furnace with the fuel the factory requires.
 8.  Left click the furnace while holding a stick to turn on the factory.
-9.  Wait for you wonderfully manufactured goods to be produced and placed in the chest. If you want to cancel production left click the furnace while holding a stick, if you want to check on the status of production left click on the chest holding a stick.
+9.  Wait for your wonderfully manufactured goods to be produced and placed in the chest. If you want to cancel production left click the furnace while holding a stick, if you want to check on the status of production left click on the chest holding a stick.
 
 ## Factories
 Factories are constructed by placing the starting blocks in the appropriate arrangement, placing the **exact** number of items needed to build the factory into the chest, and then left clicking the crafting table with a stick. A factory will have several base recipes, often this will include upgrade recipes. Upgrade recipes upgrade the factory by enabling additional recipes to be produced.
