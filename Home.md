@@ -22,7 +22,7 @@ Complex factories will breakdown over time. This is a direct result of the recip
 
 ## Recipes
 ### Inputs
-Items consumed upon completion of the recipe, excess can exist in the chest and the recipe will still function.
+Items consumed upon completion of the recipe, excess can exist in the chest and the recipe will still function. Left clicking on the furnace will tell you what additional items are needed in the chest to use that recipe, if everything is in the chest the recipe will start.
 ### Repairs
 Items consumed to repair the factory one unit, when a recipe with repairs is used as many multiples as possible of the repair materials will be consumed to repair the factory as much as possible.
 ### Upgrades
