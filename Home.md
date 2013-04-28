@@ -8,9 +8,10 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 -  A **endgame resource sink** in that high level recipes require maintenance to keep factories in a state of good repair.
 -  The possibility of **using alternatives to XP for enchanting.**
 
+##Tutorial
+
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
-##Tutorial
 1.  Place a furnace, crafting table and chest in a line like above.
 2.  Insert the **exact** amount of materials required for the factory into the chest, either reference the Tech Trees below or this [Factory List](https://github.com/gmlaxfanatic/FactoryMod/wiki/Factory-List) for material costs.
 3.  Use left click the crafting table while holding the **stick**. By poking it you have created a factory.
