@@ -1,3 +1,13 @@
+##What is FactoyMod?
+
+FactoryMod is a serverside minecraft mod that enables the creation of specialized crafting machines that can consume and produce any goods or enchantments desired. It is motivated by a desire to complixify the Minecraft technology tree. It adds the following elements to minecraft gameplay:
+
+-  A form of [**Capitol Goods**](http://en.wikipedia.org/wiki/Capital_good) where communal investment in a factory can benefit an entire community.
+-  **Permanence of capitol** in factories since they cannot be moved. This creates a substantial cost for people to move away from each other, forcing cooperation (or subjugation) between neighbors.
+-  A **custom tech tree** which can also be dynamically modified, making it so that high level technologies can be made extremely hard to get.
+-  A *endgame resource sink** in that high level recipes require maintenance to keep factories in a state of good repair.
+-  The possibility of **using alternatives to XP for enchanting.**
+
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
 ##Tutorial
