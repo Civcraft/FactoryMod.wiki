@@ -32,7 +32,7 @@ Items produced by the recipe.
 ### Enchantments
 Enchantments added to all of the upgrades and outputs where appropriate. Each particular type and level of an enchantment has a particular probability. The probability that any two enchantments are applied is independent.
 
-###Tech Tree
+##Tech Tree
 
 
 [Metal Technology Tree](http://i.minus.com/iSmRRhIeBoRAZ.png)
