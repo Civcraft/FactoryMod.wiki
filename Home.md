@@ -38,17 +38,17 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 ##Tech Tree
 
 
-[Metal Technology Tree](http://i.minus.com/iSmRRhIeBoRAZ.png)
+[Metal Technology Tree](http://i5.minus.com/icCS9JiuiXspg.png)
 
-[Tools and Armor Tree](http://i6.minus.com/imrL7VFNQhygX.png)
+[Tools and Armor Tree](http://i5.minus.com/id7CLyNBNGLwy.png)
 
-[Food Technology Tree](http://i2.minus.com/i4YG9HctF085B.png)
+[Food Technology Tree](http://i.minus.com/ief4cyQuXeImp.png)
 
-[Enchanting Technology Tree](http://i.minus.com/ibwiahfqn5QM1l.png)
+[Enchanting Technology Tree](http://i3.minus.com/iGtDhT0cp18SQ.png)
 
-[Enchanting Tree](http://i.minus.com/iSysml3glfF04.png)
+[Enchanting Tree](http://i.minus.com/iHQb9MD1hucCX.png)
 
-[Entire Tree](http://i.minus.com/iKhuzafbSBAE7.png)
+[Entire Tree](http://i.minus.com/iLNBKfw3ssbIf.png)
 
 Legend:
 
