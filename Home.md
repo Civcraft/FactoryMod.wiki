@@ -71,6 +71,6 @@ Legend:
 -  'E:' is the enchantments applied with accompanying probability, probabilities of multiple enchantments are independent
 -  'F:' is the fuel the factory uses
 -  'M:' (for a recipe) is the maintenance cost of the recipe, every month this cost will have to be paid to keep the factory functional if it has this recipe. 
--  'M:' (for a factory) is the maintenance material required to maintane the factory
+-  'M:' (for a factory) is the maintenance material required to maintain the factory
 
 [Here is the 4300 (!) line config file.](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) 
