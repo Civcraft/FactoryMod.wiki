@@ -32,6 +32,9 @@ Items produced by the recipe.
 ### Enchantments
 Enchantments are added to all of the upgrades and outputs where appropriate. Each particular type and level of an enchantment has a particular probability. The probability that any two enchantments are applied is independent.
 
+### Notes
+-  Inputs and upgrades both require items with full durability
+
 ##Tech Tree
 
 
@@ -59,7 +62,4 @@ Legend:
 -  'M:' (for a recipe) is the maintenance cost of the recipe, every month this cost will have to be paid to keep the factory functional if it has this recipe. 
 -  'M:' (for a factory) is the maintenance material required to maintane the factory
 
-[Here is the 4300 (!) line config file.](http://pastebin.com/UUVcZ6ZA) 
-
-### Notes
--  Inputs and upgrades both require items with full durability
+[Here is the 4300 (!) line config file.](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) 
