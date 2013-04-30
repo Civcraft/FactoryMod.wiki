@@ -10,6 +10,8 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 
 ##Tutorial
 
+###[Click here for an image based guide.](http://imgur.com/a/LW3S8)
+
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
 1.  Place a furnace, crafting table and chest in a line like above.
