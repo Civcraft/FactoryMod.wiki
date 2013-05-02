@@ -48,63 +48,66 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 ### Notes
 -  Inputs and upgrades both require items with full durability
 
-#Factories
-#Enchanting
-**Cauldron**
-I:5 Stick
-#Food
-**Baked Potato Bakery**
-I:90 Potato
-**Bread Bakery**
-I:270 Wheat
-**Cooked Beef Bakery**
-I:90 Raw Beef
-**Cooked Chicken Bakery**
-I:90 Raw Chicken
-**Cooked Fish Bakery**
-I:90 Raw Fish
-**Cookie Bakery**
-I:180 Wheat
-I:90 Cocoa(3)
-**Grilled Pork Bakery**
-I:90 Pork
-#Equipment
-**Diamond Axe Smithy**
-I:22 Diamond
-**Diamond Boots Smithy**
-I:28 Diamond
-**Diamond Chestplate Smithy**
-I:56 Diamond
-**Diamond Helmet Smithy**
-I:35 Diamond
-**Diamond Hoe Smithy**
-I:14 Diamond
-**Diamond Leggings Smithy**
-I:49 Diamond
-**Diamond Pickaxe Smithy**
-I:21 Diamond
-**Diamond Spade Smithy**
-I:7 Diamond
-**Diamond Sword Smithy**
-I:15 Diamond
-**Iron Axe Smithy**
-I:22 Iron Ingot
-**Iron Boots Smithy**
-I:28 Iron Ingot
-**Iron Chestplate Smithy**
-I:56 Iron Ingot
-**Iron Helmet Smithy**
-I:35 Iron Ingot
-**Iron Hoe Smithy**
-I:14 Iron Ingot
-**Iron Leggings Smithy**
-I:49 Iron Ingot
-**Iron Pickaxe Smithy**
-I:21 Iron Ingot
-**Iron Spade Smithy**
-I:7 Iron Ingot
-**Iron Sword Smithy**
-I:15 Iron Ingot
 
+
+##Factories
+
+###Enchanting
+
+**Cauldron: ** - 5 Stick
+
+###Food
+
+**Baked Potato Bakery: ** - 90 Potato
+
+**Bread Bakery: ** - 270 Wheat
+
+**Cooked Beef Bakery: ** - 90 Raw Beef
+
+**Cooked Chicken Bakery: ** - 90 Raw Chicken
+
+**Cooked Fish Bakery: ** - 90 Raw Fish
+
+**Cookie Bakery: ** - 180 Wheat - 90 Cocoa(3)
+
+**Grilled Pork Bakery: ** - 90 Pork
+
+###Equipment
+
+**Diamond Axe Smithy** - 22 Diamond
+
+**Diamond Boots Smithy** - 28 Diamond
+
+**Diamond Chestplate Smithy** - 56 Diamond
+
+**Diamond Helmet Smithy** - 35 Diamond
+
+**Diamond Hoe Smithy** - 14 Diamond
+
+**Diamond Leggings Smithy** - 49 Diamond
+
+**Diamond Pickaxe Smithy** - 21 Diamond
+
+**Diamond Spade Smithy** - 7 Diamond
+
+**Diamond Sword Smithy** - 15 Diamond
+
+**Iron Axe Smithy** - 22 Iron Ingot
+
+**Iron Boots Smithy** - 28 Iron Ingot
+
+**Iron Chestplate Smithy** - 56 Iron Ingot
+
+**Iron Helmet Smithy** - 35 Iron Ingot
+
+**Iron Hoe Smithy** - 14 Iron Ingot
+
+**Iron Leggings Smithy** - 49 Iron Ingot
+
+**Iron Pickaxe Smithy** - 21 Iron Ingot
+
+**Iron Spade Smithy** - 7 Iron Ingot
+
+**Iron Sword Smithy** - 15 Iron Ingot
 
 [(Old Tech Tree)](https://github.com/gmlaxfanatic/FactoryMod/wiki/Old-Tech-Tree)
