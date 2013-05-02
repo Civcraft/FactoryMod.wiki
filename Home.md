@@ -48,31 +48,63 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 ### Notes
 -  Inputs and upgrades both require items with full durability
 
-##Tech Tree
+#Factories
+#Enchanting
+**Cauldron**
+I:5 Stick
+#Food
+**Baked Potato Bakery**
+I:90 Potato
+**Bread Bakery**
+I:270 Wheat
+**Cooked Beef Bakery**
+I:90 Raw Beef
+**Cooked Chicken Bakery**
+I:90 Raw Chicken
+**Cooked Fish Bakery**
+I:90 Raw Fish
+**Cookie Bakery**
+I:180 Wheat
+I:90 Cocoa(3)
+**Grilled Pork Bakery**
+I:90 Pork
+#Equipment
+**Diamond Axe Smithy**
+I:22 Diamond
+**Diamond Boots Smithy**
+I:28 Diamond
+**Diamond Chestplate Smithy**
+I:56 Diamond
+**Diamond Helmet Smithy**
+I:35 Diamond
+**Diamond Hoe Smithy**
+I:14 Diamond
+**Diamond Leggings Smithy**
+I:49 Diamond
+**Diamond Pickaxe Smithy**
+I:21 Diamond
+**Diamond Spade Smithy**
+I:7 Diamond
+**Diamond Sword Smithy**
+I:15 Diamond
+**Iron Axe Smithy**
+I:22 Iron Ingot
+**Iron Boots Smithy**
+I:28 Iron Ingot
+**Iron Chestplate Smithy**
+I:56 Iron Ingot
+**Iron Helmet Smithy**
+I:35 Iron Ingot
+**Iron Hoe Smithy**
+I:14 Iron Ingot
+**Iron Leggings Smithy**
+I:49 Iron Ingot
+**Iron Pickaxe Smithy**
+I:21 Iron Ingot
+**Iron Spade Smithy**
+I:7 Iron Ingot
+**Iron Sword Smithy**
+I:15 Iron Ingot
 
 
-[Metal Technology Tree](http://i5.minus.com/icCS9JiuiXspg.png)
-
-[Tools and Armor Tree](http://i5.minus.com/id7CLyNBNGLwy.png)
-
-[Food Technology Tree](http://i.minus.com/ief4cyQuXeImp.png)
-
-[Enchanting Technology Tree](http://i3.minus.com/iGtDhT0cp18SQ.png)
-
-[Enchanting Tree](http://i.minus.com/iHQb9MD1hucCX.png)
-
-[Entire Tree](http://i.minus.com/iLNBKfw3ssbIf.png)
-
-Legend:
-
--  Octagons as physical factory buildings, squares are the recipes they contain.
--  White recipes are used once to upgrade to the recipes they point to.
--  'I:' is an input used in the recipe
--  'U:' is an an item that receives the enchantments listed, only one Upgraded item can be used in each production cycle
--  'O:' is the output of the recipe
--  'E:' is the enchantments applied with accompanying probability, probabilities of multiple enchantments are independent
--  'F:' is the fuel the factory uses
--  'M:' (for a recipe) is the maintenance cost of the recipe, every month this cost will have to be paid to keep the factory functional if it has this recipe. 
--  'M:' (for a factory) is the maintenance material required to maintain the factory
-
-[Here is the 4300 (!) line config file.](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) 
+[(Old Tech Tree)](https://github.com/gmlaxfanatic/FactoryMod/wiki/Old-Tech-Tree)
