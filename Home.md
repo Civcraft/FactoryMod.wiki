@@ -50,27 +50,27 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 
 
-##Factories
+##Factory Recipes
 
 ###Enchanting
 
-**Cauldron: ** - 5 Stick
+**Cauldron** - 5 Stick
 
 ###Food
 
-**Baked Potato Bakery: ** - 90 Potato
+**Baked Potato Bakery** - 90 Potato
 
-**Bread Bakery: ** - 270 Wheat
+**Bread Bakery** - 270 Wheat
 
-**Cooked Beef Bakery: ** - 90 Raw Beef
+**Cooked Beef Bakery** - 90 Raw Beef
 
-**Cooked Chicken Bakery: ** - 90 Raw Chicken
+**Cooked Chicken Bakery** - 90 Raw Chicken
 
-**Cooked Fish Bakery: ** - 90 Raw Fish
+**Cooked Fish Bakery** - 90 Raw Fish
 
-**Cookie Bakery: ** - 180 Wheat - 90 Cocoa(3)
+**Cookie Bakery** - 180 Wheat - 90 Cocoa(3)
 
-**Grilled Pork Bakery: ** - 90 Pork
+**Grilled Pork Bakery** - 90 Pork
 
 ###Equipment
 
@@ -109,5 +109,4 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 **Iron Spade Smithy** - 7 Iron Ingot
 
 **Iron Sword Smithy** - 15 Iron Ingot
-
 [(Old Tech Tree)](https://github.com/gmlaxfanatic/FactoryMod/wiki/Old-Tech-Tree)
