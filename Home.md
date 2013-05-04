@@ -1,3 +1,13 @@
+1.  [What is FactoryMod?](https://github.com/gmlaxfanatic/FactoryMod/wiki#what-is-factoymod)
+1.  [Summary of Current Iteration]()
+1.  [Tutorial](https://github.com/gmlaxfanatic/FactoryMod/wiki#tutorial)
+1.  [Description of a Factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories)
+1.  [Description of a Recipe](https://github.com/gmlaxfanatic/FactoryMod/wiki#recipes)
+1.  [List of Current Factories and Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list)
+
+
+
+
 ##What is FactoyMod?
 
 FactoryMod is a serverside minecraft mod that enables the creation of specialized crafting machines that can consume and produce any goods or enchantments desired. It is motivated by a desire to complixify the Minecraft technology tree. It adds the following elements to minecraft gameplay:
