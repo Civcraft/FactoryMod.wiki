@@ -22,7 +22,7 @@ A much simpler form of FactoryMod has been implemented for this round of testing
 1.  No vanilla recipes were removed
 2.  There are efficient factories for all iron or diamond tools and armor. The building costs of these factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
 3.  There are efficient factories for many crafted food items. The building costs of these factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
-4.  To test run an idea from [this post](http://www.reddit.com/r/Civcraft/comments/1dhlnq/proposal_create_xp_bottles_from_food_and/) there are factories that convert crops to XP bottles. Experience gain has also been disabled from all regular sources. XP orbs appear to behave normally but you will not gain experience from them, you will only gain experience when XP bottles are thrown. This is a simple test and is no way fully implemented or balanced.
+4.  To test run an idea from [this post](http://www.reddit.com/r/Civcraft/comments/1dhlnq/proposal_create_xp_bottles_from_food_and/) there is [a factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting) that converts crops to XP bottles. Experience gain has also been disabled from all regular sources. XP orbs appear to behave normally but you will not gain experience from them, you will only gain experience when XP bottles are thrown. This is a simple test and is no way fully implemented or balanced.
 
 The purpose of these changes is to minimize the effect factories have on vanilla playstyle while still achieving the goals set out for factories (outlined on wiki). This is because removing vanilla recipes was glitchy and unfriendly to new users (see ttk's morning updates on this).
 
