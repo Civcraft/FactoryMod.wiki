@@ -1,12 +1,9 @@
 1.  [What is FactoryMod?](https://github.com/gmlaxfanatic/FactoryMod/wiki#what-is-factoymod)
-1.  [Summary of Current Iteration]()
+1.  [Summary of Current Iteration](https://github.com/gmlaxfanatic/FactoryMod/wiki#summary-of-current-iteration-factorymod-12)
 1.  [Tutorial](https://github.com/gmlaxfanatic/FactoryMod/wiki#tutorial)
 1.  [Description of a Factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories)
 1.  [Description of a Recipe](https://github.com/gmlaxfanatic/FactoryMod/wiki#recipes)
 1.  [List of Current Factories and Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list)
-
-
-
 
 ##What is FactoyMod?
 
@@ -31,9 +28,11 @@ The purpose of these changes is to minimize the effect factories have on vanilla
 
 The current implementation does not require the use of upgrade recipes, so you simply build the factory for the thing you want to produce.
 
+-  Old FactoryMod 1.1 [tech trees](https://github.com/gmlaxfanatic/FactoryMod/wiki/Old-Tech-Tree)
+
 ##Tutorial
 
-###[Click here for an image based guide.](http://imgur.com/a/LW3S8)
+###[Here is an outdated image based guide.](http://imgur.com/a/LW3S8) The in game mechanics remain the same, but the factories and recipes have since changed, so look [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for that information.
 
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
