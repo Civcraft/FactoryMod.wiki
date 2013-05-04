@@ -1,3 +1,4 @@
+**Visit the homepage for the newest Factory and Recipe List**
 
 ###Axe Smithy
 -  Input:2 Stone
