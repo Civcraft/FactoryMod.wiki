@@ -1,3 +1,4 @@
+**Visit the homepage for the newest Factory and Recipe List**
 
 [Metal Technology Tree](http://i5.minus.com/icCS9JiuiXspg.png)
 
