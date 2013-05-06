@@ -78,19 +78,19 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 **Diamond Cauldron** - 20 Diamond
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 2 Rotten Flesh, 1 Red Mushroom
+	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 1 Red Mushroom
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 2 Spider Eye, 1 Brown Mushroom
+	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 1 Brown Mushroom
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Carrot, 3 Melon Block, 1 Raw Beef, 2 Bone, 1 Nether Warts
+	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Carrot, 3 Melon Block, 1 Raw Beef, 1 Nether Warts
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 2 Spider Eye, 1 Brown Mushroom
+	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 1 Brown Mushroom
 
 **Emerald Cauldron** - 20 Emerald
 
-	4 Exp Bottle for 4 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 2 Rotten Flesh, 1 Red Mushroom, 4 Carrot, 3 Melon Block, 1 Raw Beef, 2 Bone, 1 Nether Warts
+	4 Exp Bottle for 4 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 1 Red Mushroom, 4 Carrot, 3 Melon Block, 1 Raw Beef, 1 Nether Warts
 
-	4 Exp Bottle for 4 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 2 Spider Eye, 1 Red Mushroom, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 2 Spider Eye, 1 Brown Mushroom
+	4 Exp Bottle for 4 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 1 Red Mushroom, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 1 Brown Mushroom
 
 **Wood Cauldron** - 64 Stick
 
