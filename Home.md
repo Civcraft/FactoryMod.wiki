@@ -72,124 +72,136 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 
 
-
-
 ##Factory List
 
 ###Enchanting
 
-**Cauldron** - 5 Stick
+**Diamond Cauldron** - 20 Diamond
 
-	5 Exp Bottle for 30 Wheat 
+	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 2 Rotten Flesh, 1 Red Mushroom
 
-	5 Exp Bottle for 30 Potato 
+	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 2 Spider Eye, 1 Brown Mushroom
 
-	5 Exp Bottle for 10 Wheat 10 Potato 
+	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Carrot, 3 Melon Block, 1 Raw Beef, 2 Bone, 1 Nether Warts
 
-	5 Exp Bottle for 5 Wheat 5 Potato 1 Cactus 1 Cocoa 
+	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 2 Spider Eye, 1 Brown Mushroom
 
-	5 Exp Bottle for 1 Nether Warts 1 Pumpkin 1 Cactus 1 Cocoa 
+**Emerald Cauldron** - 20 Emerald
+
+	4 Exp Bottle for 4 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 2 Rotten Flesh, 1 Red Mushroom, 4 Carrot, 3 Melon Block, 1 Raw Beef, 2 Bone, 1 Nether Warts
+
+	4 Exp Bottle for 4 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 2 Spider Eye, 1 Red Mushroom, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 2 Spider Eye, 1 Brown Mushroom
+
+**Wood Cauldron** - 64 Stick
+
+	1 Exp Bottle for 1 Glass Bottle, 30 Wheat
+
+	1 Exp Bottle for 1 Glass Bottle, 30 Carrot
+
+	1 Exp Bottle for 1 Glass Bottle, 30 Potato
+
+	1 Exp Bottle for 1 Glass Bottle, 30 Cocoa
 
 ###Food
 
 **Baked Potato Bakery** - 90 Potato
 
-	64 Baked Potato for 45 Potato 
+	64 Baked Potato for 45 Potato
 
 **Bread Bakery** - 270 Wheat
 
-	64 Bread for 135 Wheat 
+	64 Bread for 135 Wheat
 
 **Cooked Beef Bakery** - 90 Raw Beef
 
-	64 Cooked Beef for 45 Raw Beef 
+	64 Cooked Beef for 45 Raw Beef
 
 **Cooked Chicken Bakery** - 90 Raw Chicken
 
-	64 Cooked Chicken for 45 Raw Chicken 
+	64 Cooked Chicken for 45 Raw Chicken
 
 **Cooked Fish Bakery** - 90 Raw Fish
 
-	64 Cooked Fish for 45 Raw Fish 
+	64 Cooked Fish for 45 Raw Fish
 
 **Cookie Bakery** - 180 Wheat - 90 Cocoa(3)
 
-	512 Cookie for 90 Wheat 45 Cocoa 
+	512 Cookie for 90 Wheat, 45 Cocoa
 
 **Grilled Pork Bakery** - 90 Pork
 
-	64 Grilled Pork for 45 Pork 
+	64 Grilled Pork for 45 Pork
 
 ###Equipment
 
 **Diamond Axe Smithy** - 22 Diamond
 
-	10 Diamond Axe for 21 Diamond 
+	10 Diamond Axe for 21 Diamond
 
 **Diamond Boots Smithy** - 28 Diamond
 
-	10 Diamond Boots for 28 Diamond 
+	10 Diamond Boots for 28 Diamond
 
 **Diamond Chestplate Smithy** - 56 Diamond
 
-	10 Diamond Chestplate for 56 Diamond 
+	10 Diamond Chestplate for 56 Diamond
 
 **Diamond Helmet Smithy** - 35 Diamond
 
-	10 Diamond Helmet for 35 Diamond 
+	10 Diamond Helmet for 35 Diamond
 
 **Diamond Hoe Smithy** - 14 Diamond
 
-	10 Diamond Hoe for 14 Diamond 
+	10 Diamond Hoe for 14 Diamond
 
 **Diamond Leggings Smithy** - 49 Diamond
 
-	10 Diamond Leggings for 49 Diamond 
+	10 Diamond Leggings for 49 Diamond
 
 **Diamond Pickaxe Smithy** - 21 Diamond
 
-	10 Diamond Pickaxe for 21 Diamond 
+	10 Diamond Pickaxe for 21 Diamond
 
 **Diamond Spade Smithy** - 7 Diamond
 
-	10 Diamond Spade for 7 Diamond 
+	10 Diamond Spade for 7 Diamond
 
 **Diamond Sword Smithy** - 15 Diamond
 
-	10 Diamond Sword for 14 Diamond 
+	10 Diamond Sword for 14 Diamond
 
 **Iron Axe Smithy** - 22 Iron Ingot
 
-	10 Iron Axe for 21 Iron Ingot 
+	10 Iron Axe for 21 Iron Ingot
 
 **Iron Boots Smithy** - 28 Iron Ingot
 
-	10 Iron Boots for 28 Iron Ingot 
+	10 Iron Boots for 28 Iron Ingot
 
 **Iron Chestplate Smithy** - 56 Iron Ingot
 
-	10 Iron Chestplate for 56 Iron Ingot 
+	10 Iron Chestplate for 56 Iron Ingot
 
 **Iron Helmet Smithy** - 35 Iron Ingot
 
-	10 Iron Helmet for 35 Iron Ingot 
+	10 Iron Helmet for 35 Iron Ingot
 
 **Iron Hoe Smithy** - 14 Iron Ingot
 
-	10 Iron Hoe for 14 Iron Ingot 
+	10 Iron Hoe for 14 Iron Ingot
 
 **Iron Leggings Smithy** - 49 Iron Ingot
 
-	10 Iron Leggings for 49 Iron Ingot 
+	10 Iron Leggings for 49 Iron Ingot
 
 **Iron Pickaxe Smithy** - 21 Iron Ingot
 
-	10 Iron Pickaxe for 21 Iron Ingot 
+	10 Iron Pickaxe for 21 Iron Ingot
 
 **Iron Spade Smithy** - 7 Iron Ingot
 
-	10 Iron Spade for 7 Iron Ingot 
+	10 Iron Spade for 7 Iron Ingot
 
 **Iron Sword Smithy** - 15 Iron Ingot
 
-	10 Iron Sword for 14 Iron Ingot 
+	10 Iron Sword for 14 Iron Ingot
