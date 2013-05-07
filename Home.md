@@ -15,19 +15,24 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 -  A **endgame resource sink** in that high level recipes require maintenance to keep factories in a state of good repair.
 -  The possibility of **using alternatives to XP for enchanting.**
 
-##Summary of Current Iteration: FactoryMod 1.2.2
+##Summary of FactoryMod 1.3 (Live 5/7)
 
-A much simpler form of FactoryMod has been implemented for this round of testing. A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list). It contains the following features.
+A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list). It contains the following features.
 
 1.  No vanilla recipes were removed
-2.  There are efficient factories for all iron or diamond tools and armor. The building costs of these factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
-3.  There are efficient factories for many crafted food items. The building costs of these factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
-4.  To test run an idea from [this post](http://www.reddit.com/r/Civcraft/comments/1dhlnq/proposal_create_xp_bottles_from_food_and/) there are [factories](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting) which convert crops to XP bottles. Experience gain has been disabled from all regular sources. XP orbs appear to behave normally but you will not gain experience from them, you will only gain experience when XP bottles are thrown. This is a rough draft of what the final Crop->XP conversion will look like.
+2.  There are efficient factories for all iron, **gold** and diamond tools and armor.Gold factories produce items with unbreaking III and a varity of other enchantments of a more utilitarian variety, search [the config](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) for detailed information.
+3.  There are efficient factories for many crafted food items. 
+4.  There are factories which produce XP from crops, **baked goods**, and **mob drops**. Experience gain has been disabled from all regular sources. XP orbs appear to behave normally but you will not gain experience from them, you will only gain experience when XP bottles are thrown, and but you get 10 XP now!
+5.  To complement the removal of dying sheep there are factories for each kind of dye which **dye at a 1 dye:16 wool ratio**. Now wool traders can monopolize the market even more!
 
-The purpose of these changes is to minimize the effect factories have on vanilla playstyle while still achieving the goals set out for factories (outlined on wiki). This is because removing vanilla recipes was glitchy and unfriendly to new users (see ttk's morning updates on this).
+The building costs of all factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
+
+The purpose of these changes is to minimize the effect factories have on vanilla playstyle while still achieving the goals set out for factories (outlined on [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#what-is-factoymod)). This is because removing vanilla recipes was glitchy and unfriendly to new users (see ttk's morning updates on this).
 
 The current implementation does not require the use of upgrade recipes, so you simply build [the factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for the thing you want to produce.
 
+-  [Old FactoryMod 1.2.2](https://github.com/gmlaxfanatic/FactoryMod/wiki/Home/679aff5bf95b2ce2739686e0a8d6fde66024c80e#summary-of-current-iteration-factorymod-122)
+-  [Old FactoryMod 1.2](https://github.com/gmlaxfanatic/FactoryMod/wiki/Home/237809d8f7f834c9ac2dcc29932fdfa4c391a6a6#summary-of-current-iteration-factorymod-12)
 -  Old FactoryMod 1.1 [tech trees](https://github.com/gmlaxfanatic/FactoryMod/wiki/Old-Tech-Tree)
 
 ##Tutorial
@@ -71,36 +76,55 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 -  Inputs and upgrades both require items with full durability
 
 
-
 ##Factory List
 
 ###Enchanting
 
-**Diamond Cauldron** - 20 Diamond
+**Diamond Cauldron** - 2 Diamond
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 1 Red Mushroom
+	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 1 Bread, 3 Cactus, 1 Grilled Pork, 1 Red Mushroom, 1 Rotten Flesh
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 1 Brown Mushroom
+	64 Exp Bottle for 64 Glass Bottle, 64 Red Rose, 64 Bread, 192 Cactus, 64 Grilled Pork, 64 Red Mushroom, 64 Rotten Flesh
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Carrot, 3 Melon Block, 1 Raw Beef, 1 Nether Warts
+	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Baked Potato, 3 Sugar Cane, 1 Cooked Chicken, 1 Brown Mushroom, 1 Rotten Flesh
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 1 Brown Mushroom
+	64 Exp Bottle for 64 Glass Bottle, 64 Yellow Flower, 256 Baked Potato, 192 Sugar Cane, 64 Cooked Chicken, 64 Brown Mushroom, 64 Rotten Flesh
 
-**Emerald Cauldron** - 20 Emerald
+	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Carrot, 3 Melon Block, 1 Cooked Beef, 5 Nether Warts, 1 Spider Eye
 
-	4 Exp Bottle for 4 Glass Bottle, 1 Red Rose, 4 Wheat, 3 Cactus, 1 Pork, 1 Red Mushroom, 4 Carrot, 3 Melon Block, 1 Raw Beef, 1 Nether Warts
+	64 Exp Bottle for 64 Glass Bottle, 64 Red Rose, 256 Carrot, 192 Melon Block, 64 Cooked Beef, 320 Nether Warts, 64 Spider Eye
 
-	4 Exp Bottle for 4 Glass Bottle, 1 Yellow Flower, 4 Potato, 3 Sugar Cane, 1 Raw Chicken, 1 Red Mushroom, 4 Cocoa, 3 Pumpkin, 1 Raw Fish, 1 Brown Mushroom
+	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Cookie, 3 Pumpkin, 1 Cooked Fish, 1 Brown Mushroom, 1 Spider Eye
+
+	64 Exp Bottle for 64 Glass Bottle, 64 Yellow Flower, 256 Cookie, 192 Pumpkin, 64 Cooked Fish, 64 Brown Mushroom, 64 Spider Eye
+
+**Emerald Cauldron** - 2 Emerald
+
+	4 Exp Bottle for 4 Glass Bottle, 1 Red Rose, 1 Bread, 3 Cactus, 1 Grilled Pork, 1 Red Mushroom, 4 Carrot, 3 Melon Block, 1 Cooked Beef, 1 Nether Warts, 5 Grass, 1 Rotten Flesh, 1 Spider Eye
+
+	256 Exp Bottle for 256 Glass Bottle, 64 Red Rose, 64 Bread, 192 Cactus, 64 Grilled Pork, 64 Red Mushroom, 256 Carrot, 192 Melon Block, 64 Cooked Beef, 64 Nether Warts, 320 Grass, 64 Rotten Flesh, 64 Spider Eye
+
+	4 Exp Bottle for 4 Glass Bottle, 1 Yellow Flower, 4 Baked Potato, 3 Sugar Cane, 1 Cooked Chicken, 1 Red Mushroom, 4 Cookie, 3 Pumpkin, 1 Cooked Fish, 1 Brown Mushroom, 1 Vine, 1 Rotten Flesh, 1 Spider Eye
+
+	256 Exp Bottle for 256 Glass Bottle, 64 Yellow Flower, 256 Baked Potato, 192 Sugar Cane, 64 Cooked Chicken, 64 Red Mushroom, 256 Cookie, 192 Pumpkin, 64 Cooked Fish, 64 Brown Mushroom, 64 Vine, 64 Rotten Flesh, 64 Spider Eye
 
 **Wood Cauldron** - 64 Stick
 
-	1 Exp Bottle for 1 Glass Bottle, 30 Wheat
+	1 Exp Bottle for 1 Glass Bottle, 40 Wheat
 
-	1 Exp Bottle for 1 Glass Bottle, 30 Carrot
+	64 Exp Bottle for 64 Glass Bottle, 2560 Wheat
 
-	1 Exp Bottle for 1 Glass Bottle, 30 Potato
+	1 Exp Bottle for 1 Glass Bottle, 40 Carrot
 
-	1 Exp Bottle for 1 Glass Bottle, 30 Cocoa
+	64 Exp Bottle for 64 Glass Bottle, 2560 Carrot
+
+	1 Exp Bottle for 1 Glass Bottle, 40 Baked Potato
+
+	64 Exp Bottle for 64 Glass Bottle, 2560 Baked Potato
+
+	1 Exp Bottle for 1 Glass Bottle, 40 Cookie
+
+	64 Exp Bottle for 64 Glass Bottle, 2560 Cookie
 
 ###Food
 
@@ -124,7 +148,7 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 	64 Cooked Fish for 45 Raw Fish
 
-**Cookie Bakery** - 180 Wheat - 90 Cocoa(3)
+**Cookie Bakery** - 180 Wheat - 90 Cocoa
 
 	512 Cookie for 90 Wheat, 45 Cocoa
 
@@ -134,74 +158,312 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 ###Equipment
 
-**Diamond Axe Smithy** - 22 Diamond
+**Diamond Axe Smithy** - 16 Diamond
 
-	10 Diamond Axe for 21 Diamond
+	10 Diamond Axe for 15 Diamond
 
-**Diamond Boots Smithy** - 28 Diamond
+**Diamond Boots Smithy** - 20 Diamond
 
-	10 Diamond Boots for 28 Diamond
+	10 Diamond Boots for 20 Diamond
 
-**Diamond Chestplate Smithy** - 56 Diamond
+**Diamond Chestplate Smithy** - 40 Diamond
 
-	10 Diamond Chestplate for 56 Diamond
+	10 Diamond Chestplate for 40 Diamond
 
-**Diamond Helmet Smithy** - 35 Diamond
+**Diamond Helmet Smithy** - 25 Diamond
 
-	10 Diamond Helmet for 35 Diamond
+	10 Diamond Helmet for 25 Diamond
 
-**Diamond Hoe Smithy** - 14 Diamond
+**Diamond Hoe Smithy** - 10 Diamond
 
-	10 Diamond Hoe for 14 Diamond
+	10 Diamond Hoe for 10 Diamond
 
-**Diamond Leggings Smithy** - 49 Diamond
+**Diamond Leggings Smithy** - 35 Diamond
 
-	10 Diamond Leggings for 49 Diamond
+	10 Diamond Leggings for 35 Diamond
 
-**Diamond Pickaxe Smithy** - 21 Diamond
+**Diamond Pickaxe Smithy** - 15 Diamond
 
-	10 Diamond Pickaxe for 21 Diamond
+	10 Diamond Pickaxe for 15 Diamond
 
-**Diamond Spade Smithy** - 7 Diamond
+**Diamond Spade Smithy** - 5 Diamond
 
-	10 Diamond Spade for 7 Diamond
+	10 Diamond Spade for 5 Diamond
 
-**Diamond Sword Smithy** - 15 Diamond
+**Diamond Sword Smithy** - 11 Diamond
 
-	10 Diamond Sword for 14 Diamond
+	10 Diamond Sword for 10 Diamond
 
-**Iron Axe Smithy** - 22 Iron Ingot
+**Gold Axe Smithy** - 16 Gold Ingot
 
-	10 Iron Axe for 21 Iron Ingot
+	10 Gold Axe for 15 Gold Ingot
 
-**Iron Boots Smithy** - 28 Iron Ingot
+**Gold Boots Smithy** - 20 Gold Ingot
 
-	10 Iron Boots for 28 Iron Ingot
+	10 Gold Boots for 20 Gold Ingot
 
-**Iron Chestplate Smithy** - 56 Iron Ingot
+**Gold Chestplate Smithy** - 40 Gold Ingot
 
-	10 Iron Chestplate for 56 Iron Ingot
+	10 Gold Chestplate for 40 Gold Ingot
 
-**Iron Helmet Smithy** - 35 Iron Ingot
+**Gold Helmet Smithy** - 25 Gold Ingot
 
-	10 Iron Helmet for 35 Iron Ingot
+	10 Gold Helmet for 25 Gold Ingot
 
-**Iron Hoe Smithy** - 14 Iron Ingot
+**Gold Hoe Smithy** - 11 Gold Ingot
 
-	10 Iron Hoe for 14 Iron Ingot
+	10 Gold Hoe for 10 Gold Ingot
 
-**Iron Leggings Smithy** - 49 Iron Ingot
+**Gold Leggings Smithy** - 35 Gold Ingot
 
-	10 Iron Leggings for 49 Iron Ingot
+	10 Gold Leggings for 35 Gold Ingot
 
-**Iron Pickaxe Smithy** - 21 Iron Ingot
+**Gold Pickaxe Smithy** - 15 Gold Ingot
 
-	10 Iron Pickaxe for 21 Iron Ingot
+	10 Gold Pickaxe for 15 Gold Ingot
 
-**Iron Spade Smithy** - 7 Iron Ingot
+**Gold Spade Smithy** - 5 Gold Ingot
 
-	10 Iron Spade for 7 Iron Ingot
+	10 Gold Spade for 5 Gold Ingot
 
-**Iron Sword Smithy** - 15 Iron Ingot
+**Gold Sword Smithy** - 10 Gold Ingot
 
-	10 Iron Sword for 14 Iron Ingot
+	10 Gold Sword for 10 Gold Ingot
+
+**Iron Axe Smithy** - 16 Iron Ingot
+
+	10 Iron Axe for 15 Iron Ingot
+
+**Iron Boots Smithy** - 20 Iron Ingot
+
+	10 Iron Boots for 20 Iron Ingot
+
+**Iron Chestplate Smithy** - 40 Iron Ingot
+
+	10 Iron Chestplate for 40 Iron Ingot
+
+**Iron Helmet Smithy** - 25 Iron Ingot
+
+	10 Iron Helmet for 25 Iron Ingot
+
+**Iron Hoe Smithy** - 10 Iron Ingot
+
+	10 Iron Hoe for 10 Iron Ingot
+
+**Iron Leggings Smithy** - 35 Iron Ingot
+
+	10 Iron Leggings for 35 Iron Ingot
+
+**Iron Pickaxe Smithy** - 15 Iron Ingot
+
+	10 Iron Pickaxe for 15 Iron Ingot
+
+**Iron Spade Smithy** - 5 Iron Ingot
+
+	10 Iron Spade for 5 Iron Ingot
+
+**Iron Sword Smithy** - 11 Iron Ingot
+
+	10 Iron Sword for 10 Iron Ingot
+
+###Wool
+
+**Black Wool Processing** - 26 Ink Sack
+
+	64 Black Wool for 64 White Wool, 4 Ink Sack
+
+	64 Black Wool for 64 Light Gray Wool, 4 Ink Sack
+
+	64 Black Wool for 64 Gray Wool, 4 Ink Sack
+
+	64 Black Wool for 64 Brown Wool, 4 Ink Sack
+
+	64 Black Wool for 64 Pink Wool, 4 Ink Sack
+
+**Blue Wool Processing** - 26 Lapis Lazuli
+
+	64 Blue Wool for 64 White Wool, 4 Lapis Lazuli
+
+	64 Blue Wool for 64 Light Gray Wool, 4 Lapis Lazuli
+
+	64 Blue Wool for 64 Gray Wool, 4 Lapis Lazuli
+
+	64 Blue Wool for 64 Black Wool, 4 Lapis Lazuli
+
+	64 Blue Wool for 64 Brown Wool, 4 Lapis Lazuli
+
+	64 Blue Wool for 64 Pink Wool, 4 Lapis Lazuli
+
+**Brown Wool Processing** - 26 Cocoa
+
+	64 Brown Wool for 64 White Wool, 4 Cocoa
+
+	64 Brown Wool for 64 Light Gray Wool, 4 Cocoa
+
+	64 Brown Wool for 64 Gray Wool, 4 Cocoa
+
+	64 Brown Wool for 64 Black Wool, 4 Cocoa
+
+	64 Brown Wool for 64 Pink Wool, 4 Cocoa
+
+**Cyan Wool Processing** - 26 Cyan Dye
+
+	64 Cyan Wool for 64 White Wool, 4 Cyan Dye
+
+	64 Cyan Wool for 64 Light Gray Wool, 4 Cyan Dye
+
+	64 Cyan Wool for 64 Gray Wool, 4 Cyan Dye
+
+	64 Cyan Wool for 64 Black Wool, 4 Cyan Dye
+
+	64 Cyan Wool for 64 Brown Wool, 4 Cyan Dye
+
+	64 Cyan Wool for 64 Pink Wool, 4 Cyan Dye
+
+**Gray Wool Processing** - 26 Gray Dye
+
+	64 Gray Wool for 64 White Wool, 4 Gray Dye
+
+	64 Gray Wool for 64 Light Gray Wool, 4 Gray Dye
+
+	64 Gray Wool for 64 Black Wool, 4 Gray Dye
+
+	64 Gray Wool for 64 Brown Wool, 4 Gray Dye
+
+	64 Gray Wool for 64 Pink Wool, 4 Gray Dye
+
+**Green Wool Processing** - 26 Cactus Green
+
+	64 Green Wool for 64 White Wool, 4 Cactus Green
+
+	64 Green Wool for 64 Light Gray Wool, 4 Cactus Green
+
+	64 Green Wool for 64 Gray Wool, 4 Cactus Green
+
+	64 Green Wool for 64 Black Wool, 4 Cactus Green
+
+	64 Green Wool for 64 Brown Wool, 4 Cactus Green
+
+	64 Green Wool for 64 Pink Wool, 4 Cactus Green
+
+**Light Blue Wool Processing** - 26 Light Blue Dye
+
+	64 Light Blue Wool for 64 White Wool, 4 Light Blue Dye
+
+	64 Light Blue Wool for 64 Light Gray Wool, 4 Light Blue Dye
+
+	64 Light Blue Wool for 64 Gray Wool, 4 Light Blue Dye
+
+	64 Light Blue Wool for 64 Black Wool, 4 Light Blue Dye
+
+	64 Light Blue Wool for 64 Brown Wool, 4 Light Blue Dye
+
+	64 Light Blue Wool for 64 Pink Wool, 4 Light Blue Dye
+
+**Light Gray Wool Processing** - 26 Light Gray Dye
+
+	64 Light Gray Wool for 64 White Wool, 4 Light Gray Dye
+
+	64 Light Gray Wool for 64 Gray Wool, 4 Light Gray Dye
+
+	64 Light Gray Wool for 64 Black Wool, 4 Light Gray Dye
+
+	64 Light Gray Wool for 64 Brown Wool, 4 Light Gray Dye
+
+	64 Light Gray Wool for 64 Pink Wool, 4 Light Gray Dye
+
+**Lime Wool Processing** - 26 Lime Dye
+
+	64 Lime Wool for 64 White Wool, 4 Lime Dye
+
+	64 Lime Wool for 64 Light Gray Wool, 4 Lime Dye
+
+	64 Lime Wool for 64 Gray Wool, 4 Lime Dye
+
+	64 Lime Wool for 64 Black Wool, 4 Lime Dye
+
+	64 Lime Wool for 64 Brown Wool, 4 Lime Dye
+
+	64 Lime Wool for 64 Pink Wool, 4 Lime Dye
+
+**Magenta Wool Processing** - 26 Magenta Dye
+
+	64 Magenta Wool for 64 White Wool, 4 Magenta Dye
+
+	64 Magenta Wool for 64 Light Gray Wool, 4 Magenta Dye
+
+	64 Magenta Wool for 64 Gray Wool, 4 Magenta Dye
+
+	64 Magenta Wool for 64 Black Wool, 4 Magenta Dye
+
+	64 Magenta Wool for 64 Brown Wool, 4 Magenta Dye
+
+	64 Magenta Wool for 64 Pink Wool, 4 Magenta Dye
+
+**Orange Wool Processing** - 26 Orange Dye
+
+	64 Orange Wool for 64 White Wool, 4 Orange Dye
+
+	64 Orange Wool for 64 Light Gray Wool, 4 Orange Dye
+
+	64 Orange Wool for 64 Gray Wool, 4 Orange Dye
+
+	64 Orange Wool for 64 Black Wool, 4 Orange Dye
+
+	64 Orange Wool for 64 Brown Wool, 4 Orange Dye
+
+	64 Orange Wool for 64 Pink Wool, 4 Orange Dye
+
+**Pink Wool Processing** - 26 Pink Dye
+
+	64 Pink Wool for 64 White Wool, 4 Pink Dye
+
+	64 Pink Wool for 64 Light Gray Wool, 4 Pink Dye
+
+	64 Pink Wool for 64 Gray Wool, 4 Pink Dye
+
+	64 Pink Wool for 64 Black Wool, 4 Pink Dye
+
+	64 Pink Wool for 64 Brown Wool, 4 Pink Dye
+
+**Purple Wool Processing** - 26 Purple Dye
+
+	64 Purple Wool for 64 White Wool, 4 Purple Dye
+
+	64 Purple Wool for 64 Light Gray Wool, 4 Purple Dye
+
+	64 Purple Wool for 64 Gray Wool, 4 Purple Dye
+
+	64 Purple Wool for 64 Black Wool, 4 Purple Dye
+
+	64 Purple Wool for 64 Brown Wool, 4 Purple Dye
+
+	64 Purple Wool for 64 Pink Wool, 4 Purple Dye
+
+**Red Wool Processing** - 26 Rose Red
+
+	64 Red Wool for 64 White Wool, 4 Rose Red
+
+	64 Red Wool for 64 Light Gray Wool, 4 Rose Red
+
+	64 Red Wool for 64 Gray Wool, 4 Rose Red
+
+	64 Red Wool for 64 Black Wool, 4 Rose Red
+
+	64 Red Wool for 64 Brown Wool, 4 Rose Red
+
+	64 Red Wool for 64 Pink Wool, 4 Rose Red
+
+**Yellow Wool Processing** - 26 Dandelion Yellow
+
+	64 Yellow Wool for 64 White Wool, 4 Dandelion Yellow
+
+	64 Yellow Wool for 64 Light Gray Wool, 4 Dandelion Yellow
+
+	64 Yellow Wool for 64 Gray Wool, 4 Dandelion Yellow
+
+	64 Yellow Wool for 64 Black Wool, 4 Dandelion Yellow
+
+	64 Yellow Wool for 64 Brown Wool, 4 Dandelion Yellow
+
+	64 Yellow Wool for 64 Pink Wool, 4 Dandelion Yellow
