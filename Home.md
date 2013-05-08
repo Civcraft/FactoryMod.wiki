@@ -79,15 +79,15 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 ##Factory List
 
--  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#Enchanting)
+-  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
 
--  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wiki#Smelting)
+-  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wiki#smelting)
 
--  [Food](https://github.com/gmlaxfanatic/FactoryMod/wiki#Food)
+-  [Food](https://github.com/gmlaxfanatic/FactoryMod/wiki#food)
 
--  [Equipment](https://github.com/gmlaxfanatic/FactoryMod/wiki#Equipment)
+-  [Equipment](https://github.com/gmlaxfanatic/FactoryMod/wiki#equipment)
 
--  [Wool](https://github.com/gmlaxfanatic/FactoryMod/wiki#Wool)
+-  [Wool](https://github.com/gmlaxfanatic/FactoryMod/wiki#wool)
 
 ###Enchanting
 
