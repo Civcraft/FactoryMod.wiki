@@ -77,9 +77,17 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 -  Inputs and upgrades both require items with full durability
 
 
-
-
 ##Factory List
+
+-  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wikiEnchanting)
+
+-  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wikiSmelting)
+
+-  [Food](https://github.com/gmlaxfanatic/FactoryMod/wikiFood)
+
+-  [Equipment](https://github.com/gmlaxfanatic/FactoryMod/wikiEquipment)
+
+-  [Wool](https://github.com/gmlaxfanatic/FactoryMod/wikiWool)
 
 ###Enchanting
 
