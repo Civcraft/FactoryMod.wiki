@@ -15,7 +15,7 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 -  A **endgame resource sink** in that high level recipes require maintenance to keep factories in a state of good repair.
 -  The possibility of **using alternatives to XP for enchanting.**
 
-##Summary of FactoryMod 1.3 (Live 5/7)
+##Summary of FactoryMod 1.3.1 (Live 5/8)
 
 A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list). It contains the following features.
 
@@ -24,6 +24,7 @@ A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/Fa
 3.  There are efficient factories for many crafted food items. 
 4.  There are factories which produce XP from crops, **baked goods**, and **mob drops**. Experience gain has been disabled from all regular sources. XP orbs appear to behave normally but you will not gain experience from them, you will only gain experience when XP bottles are thrown, and but you get 10 XP now!
 5.  To complement the removal of dying sheep there are factories for each kind of dye which **dye at a 1 dye:16 wool ratio**. Now wool traders can monopolize the market even more!
+6.  Added in smelting factories for Stone, Coal, Iron, Gold and Diamond. Factories produce goods at 25% more than can be achieved otherwise, taking into account if the ore can be mined with fortune III or not.
 
 The building costs of all factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
 
@@ -76,6 +77,8 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 -  Inputs and upgrades both require items with full durability
 
 
+
+
 ##Factory List
 
 ###Enchanting
@@ -125,6 +128,28 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 	1 Exp Bottle for 1 Glass Bottle, 40 Cookie
 
 	64 Exp Bottle for 64 Glass Bottle, 2560 Cookie
+
+###Smelting
+
+**Coal Ore Smelter** - 30 Coal Ore
+
+	160 Coal for 64 Coal Ore
+
+**Diamond Ore Smelter** - 30 Diamond Ore
+
+	160 Diamond for 64 Diamond Ore
+
+**Gold Ore Smelter** - 30 Gold Ore
+
+	80 Gold Ingot for 64 Gold Ore
+
+**Iron Ore Smelter** - 30 Iron Ore
+
+	80 Iron Ingot for 64 Iron Ore
+
+**Stone Smelter** - 200 Stone
+
+	640 Stone for 560 Cobblestone
 
 ###Food
 
