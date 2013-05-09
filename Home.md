@@ -55,17 +55,17 @@ The current implementation does not require the use of upgrade recipes, so you s
 ## Factories
 Factories are constructed by placing a chest, a crafting table and a furnace sequentially, placing the **exact** number of items needed to build the factory into the chest, and then left clicking the crafting table with a stick. A factory will have several base recipes, often this will include upgrade recipes. Upgrade recipes upgrade the factory by enabling additional recipes to be produced.
 ### Fuel
-A factory requires fuel to be placed in its furnace before it can run. Each factory requires a single type of fuel to operate.
+A factory requires fuel to be placed in its furnace before it can run. Each factory requires a single type of fuel to operate. By defualt most factories will consume one fuel resource every 2 seconds, however this rate can be modified.
 ###Factory Destruction and Permissions
-When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory much be broken and replaced with blocks reinforced by you, this in effect transfers control of the factory.
-###Maintenance
-Complex factories will breakdown over time. This is a direct result of the recipes which a factory has, different recipes will impose different degradation costs on the factory. Degradation is imposed after set numbers of ticks have past, regardless of the use of the factory or presence of loaded chunks. A factory ceases to function if it degrades to 25% of its optimal condition. Furthermore, the degradation cost of a recipe is directly related to the total number of factories on the map which contain that recipe, so more common recipes will cost more to upkeep (this modifier is calculated with the function 1-0.9^#Recipes).  Once a factory breaks down it must be repaired before any complex recipes can be used, this is accomplished by running a repair recipe.
+When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory much be broken and replaced with blocks reinforced by you, this in effect transfers ownership of the factory.
+###Repairing Factories and Culling
+Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory become dysfunctional. After becoming dysfunctional a factory will disappear in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (currently repairing a factory from 0-100% costs 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block is replaced and the factory repaired within 14 days or it will disappear.
 
 ## Recipes
 ### Inputs
 Items consumed upon completion of the recipe, excess can exist in the chest and the recipe will still function. Left clicking on the furnace will tell you what additional items are needed in the chest to use that recipe, if everything is in the chest the recipe will start.
 ### Repairs
-Items consumed to repair the factory one unit, when a recipe with repairs is used as many multiples as possible of the repair materials will be consumed to repair the factory as much as possible.
+Items consumed to repair the factory one unit, when a recipe with repairs is used as many multiples as possible of the repair materials will be consumed to repair the factory as much as possible without exceeding 100% health.
 ### Upgrades
 Items that will not be consumed by the recipe and will receive any enchantments from the recipe, only one item is upgrade with each use of a recipe.
 ### Outputs
