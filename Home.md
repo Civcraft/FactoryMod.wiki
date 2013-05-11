@@ -73,8 +73,9 @@ Items produced by the recipe.
 ### Enchantments
 Enchantments are added to all of the upgrades and outputs where appropriate. Each particular type and level of an enchantment has a particular probability. The probability that any two enchantments are applied is independent.
 
-### Notes
--  Inputs and upgrades both require items with full durability
+## Crafting Recipes
+
+Vanilla crafting recipes can be disabled and new crafting recipes can be enabled via the config file. Currently double stone slab blocks and Exp Bottle to emerald recipes are enabled.
 
 
 ##Factory List
