@@ -90,20 +90,6 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 -  [Wool](https://github.com/gmlaxfanatic/FactoryMod/wiki#wool)
 
-
-
-##Factory List
-
--  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
-
--  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wiki#smelting)
-
--  [Food](https://github.com/gmlaxfanatic/FactoryMod/wiki#food)
-
--  [Equipment](https://github.com/gmlaxfanatic/FactoryMod/wiki#equipment)
-
--  [Wool](https://github.com/gmlaxfanatic/FactoryMod/wiki#wool)
-
 ###Enchanting
 
 **Diamond_Cauldron** - 2 Diamond
