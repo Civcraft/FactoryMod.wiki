@@ -24,7 +24,8 @@ A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/Fa
 3.  There are efficient factories for many crafted food items. 
 4.  There are factories which produce XP from crops, **baked goods**, and **mob drops**. Experience gain has been disabled from all regular sources. XP orbs appear to behave normally but you will not gain experience from them, you will only gain experience when XP bottles are thrown, and but you get 10 XP now!
 5.  To complement the removal of dying sheep there are factories for each kind of dye which **dye at a 1 dye:16 wool ratio**. Now wool traders can monopolize the market even more!
-6.  Added in smelting factories for Stone, Coal, Iron, Gold and Diamond. Factories produce goods at 25% more than can be achieved otherwise, taking into account if the ore can be mined with fortune III or not.
+6.  Added in smelting factories for **Charcoal, Quartz,** Stone, Coal, Iron, Gold and Diamond. Factories produce goods at 25% more than can be achieved otherwise, taking into account if the ore can be mined with fortune III or not.
+7.  All factories lose 1/2 their health each day and then are culled after 1 day in disrepair, these values are greatly increased for testing purposes. Read [the factory section](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories) for more details.
 
 The building costs of all factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
 
