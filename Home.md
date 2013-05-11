@@ -15,7 +15,7 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 -  A **endgame resource sink** since factories require repairing to keep functional.
 -  The possibility of **using alternatives to XP for enchanting.**
 
-##Summary of FactoryMod 1.3.1 (Live 5/8)
+##Summary of FactoryMod 1.3.1 (Live 5/11)
 
 A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list). It contains the following features.
 
