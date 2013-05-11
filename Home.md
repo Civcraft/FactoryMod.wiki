@@ -92,7 +92,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 ###Enchanting
 
-**Diamond_Cauldron** - 2 Diamond
+**Diamond Cauldron** - 2 Diamond
 
 	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 1 Bread, 3 Cactus, 1 Grilled Pork, 1 Red Mushroom, 1 Rotten Flesh
 
@@ -110,7 +110,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Exp Bottle for 64 Glass Bottle, 64 Yellow Flower, 256 Cookie, 192 Pumpkin, 64 Cooked Fish, 64 Brown Mushroom, 64 Spider Eye
 
-**Emerald_Cauldron** - 2 Emerald
+**Emerald Cauldron** - 2 Emerald
 
 	4 Exp Bottle for 4 Glass Bottle, 1 Red Rose, 1 Bread, 3 Cactus, 1 Grilled Pork, 1 Red Mushroom, 4 Carrot, 3 Melon Block, 1 Cooked Beef, 1 Nether Warts, 5 Grass, 1 Rotten Flesh, 1 Spider Eye
 
@@ -120,7 +120,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	256 Exp Bottle for 256 Glass Bottle, 64 Yellow Flower, 256 Baked Potato, 192 Sugar Cane, 64 Cooked Chicken, 64 Red Mushroom, 256 Cookie, 192 Pumpkin, 64 Cooked Fish, 64 Brown Mushroom, 64 Vine, 64 Rotten Flesh, 64 Spider Eye
 
-**Wood_Cauldron** - 64 Stick
+**Wood Cauldron** - 64 Stick
 
 	1 Exp Bottle for 1 Glass Bottle, 40 Wheat
 
@@ -140,7 +140,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 ###Smelting
 
-**Charcoal_Smelter** - 100 Charcoal
+**Charcoal Burner** - 100 Charcoal
 
 	320 Stone for 280 Oak Wood
 
@@ -150,173 +150,173 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	320 Stone for 280 Jungle Wood
 
-**Coal_Ore_Smelter** - 30 Coal Ore
+**Coal Ore Smelter** - 30 Coal Ore
 
 	160 Coal for 64 Coal Ore
 
-**Diamond_Ore_Smelter** - 30 Diamond Ore
+**Diamond Ore Smelter** - 30 Diamond Ore
 
 	160 Diamond for 64 Diamond Ore
 
-**Gold_Ore_Smelter** - 30 Gold Ore
+**Gold Ore Smelter** - 30 Gold Ore
 
 	80 Gold Ingot for 64 Gold Ore
 
-**Iron_Ore_Smelter** - 30 Iron Ore
+**Iron Ore Smelter** - 30 Iron Ore
 
 	80 Iron Ingot for 64 Iron Ore
 
-**Quartz_Ore_Smelter** - 30 Quartz Ore
+**Quartz Ore Smelter** - 30 Quartz Ore
 
 	160 Quartz for 64 Quartz Ore
 
-**Stone_Smelter** - 200 Stone
+**Stone Smelter** - 200 Stone
 
 	640 Stone for 560 Cobblestone
 
 ###Food
 
-**Baked_Potato_Bakery** - 90 Potato
+**Baked Potato Bakery** - 90 Potato
 
 	64 Baked Potato for 45 Potato
 
-**Bread_Bakery** - 270 Wheat
+**Bread Bakery** - 270 Wheat
 
 	64 Bread for 135 Wheat
 
-**Cooked_Beef_Bakery** - 90 Raw Beef
+**Cooked Beef Bakery** - 90 Raw Beef
 
 	64 Cooked Beef for 45 Raw Beef
 
-**Cooked_Chicken_Bakery** - 90 Raw Chicken
+**Cooked Chicken Bakery** - 90 Raw Chicken
 
 	64 Cooked Chicken for 45 Raw Chicken
 
-**Cooked_Fish_Bakery** - 90 Raw Fish
+**Cooked Fish Bakery** - 90 Raw Fish
 
 	64 Cooked Fish for 45 Raw Fish
 
-**Cookie_Bakery** - 180 Wheat - 90 Cocoa
+**Cookie Bakery** - 180 Wheat - 90 Cocoa
 
 	512 Cookie for 90 Wheat, 45 Cocoa
 
-**Grilled_Pork_Bakery** - 90 Pork
+**Grilled Pork Bakery** - 90 Pork
 
 	64 Grilled Pork for 45 Pork
 
 ###Equipment
 
-**Diamond_Axe_Smithy** - 16 Diamond
+**Diamond Axe Smithy** - 16 Diamond
 
 	10 Diamond Axe for 15 Diamond
 
-**Diamond_Boots_Smithy** - 20 Diamond
+**Diamond Boots Smithy** - 20 Diamond
 
 	10 Diamond Boots for 20 Diamond
 
-**Diamond_Chestplate_Smithy** - 40 Diamond
+**Diamond Chestplate Smithy** - 40 Diamond
 
 	10 Diamond Chestplate for 40 Diamond
 
-**Diamond_Helmet_Smithy** - 25 Diamond
+**Diamond Helmet Smithy** - 25 Diamond
 
 	10 Diamond Helmet for 25 Diamond
 
-**Diamond_Hoe_Smithy** - 10 Diamond
+**Diamond Hoe Smithy** - 10 Diamond
 
 	10 Diamond Hoe for 10 Diamond
 
-**Diamond_Leggings_Smithy** - 35 Diamond
+**Diamond Leggings Smithy** - 35 Diamond
 
 	10 Diamond Leggings for 35 Diamond
 
-**Diamond_Pickaxe_Smithy** - 15 Diamond
+**Diamond Pickaxe Smithy** - 15 Diamond
 
 	10 Diamond Pickaxe for 15 Diamond
 
-**Diamond_Spade_Smithy** - 5 Diamond
+**Diamond Spade Smithy** - 5 Diamond
 
 	10 Diamond Spade for 5 Diamond
 
-**Diamond_Sword_Smithy** - 11 Diamond
+**Diamond Sword Smithy** - 11 Diamond
 
 	10 Diamond Sword for 10 Diamond
 
-**Gold_Axe_Smithy** - 16 Gold Ingot
+**Gold Axe Smithy** - 16 Gold Ingot
 
 	10 Gold Axe for 15 Gold Ingot
 
-**Gold_Boots_Smithy** - 20 Gold Ingot
+**Gold Boots Smithy** - 20 Gold Ingot
 
 	10 Gold Boots for 20 Gold Ingot
 
-**Gold_Chestplate_Smithy** - 40 Gold Ingot
+**Gold Chestplate Smithy** - 40 Gold Ingot
 
 	10 Gold Chestplate for 40 Gold Ingot
 
-**Gold_Helmet_Smithy** - 25 Gold Ingot
+**Gold Helmet Smithy** - 25 Gold Ingot
 
 	10 Gold Helmet for 25 Gold Ingot
 
-**Gold_Hoe_Smithy** - 11 Gold Ingot
+**Gold Hoe Smithy** - 11 Gold Ingot
 
 	10 Gold Hoe for 10 Gold Ingot
 
-**Gold_Leggings_Smithy** - 35 Gold Ingot
+**Gold Leggings Smithy** - 35 Gold Ingot
 
 	10 Gold Leggings for 35 Gold Ingot
 
-**Gold_Pickaxe_Smithy** - 15 Gold Ingot
+**Gold Pickaxe Smithy** - 15 Gold Ingot
 
 	10 Gold Pickaxe for 15 Gold Ingot
 
-**Gold_Spade_Smithy** - 5 Gold Ingot
+**Gold Spade Smithy** - 5 Gold Ingot
 
 	10 Gold Spade for 5 Gold Ingot
 
-**Gold_Sword_Smithy** - 10 Gold Ingot
+**Gold Sword Smithy** - 10 Gold Ingot
 
 	10 Gold Sword for 10 Gold Ingot
 
-**Iron_Axe_Smithy** - 16 Iron Ingot
+**Iron Axe Smithy** - 16 Iron Ingot
 
 	10 Iron Axe for 15 Iron Ingot
 
-**Iron_Boots_Smithy** - 20 Iron Ingot
+**Iron Boots Smithy** - 20 Iron Ingot
 
 	10 Iron Boots for 20 Iron Ingot
 
-**Iron_Chestplate_Smithy** - 40 Iron Ingot
+**Iron Chestplate Smithy** - 40 Iron Ingot
 
 	10 Iron Chestplate for 40 Iron Ingot
 
-**Iron_Helmet_Smithy** - 25 Iron Ingot
+**Iron Helmet Smithy** - 25 Iron Ingot
 
 	10 Iron Helmet for 25 Iron Ingot
 
-**Iron_Hoe_Smithy** - 10 Iron Ingot
+**Iron Hoe Smithy** - 10 Iron Ingot
 
 	10 Iron Hoe for 10 Iron Ingot
 
-**Iron_Leggings_Smithy** - 35 Iron Ingot
+**Iron Leggings Smithy** - 35 Iron Ingot
 
 	10 Iron Leggings for 35 Iron Ingot
 
-**Iron_Pickaxe_Smithy** - 15 Iron Ingot
+**Iron Pickaxe Smithy** - 15 Iron Ingot
 
 	10 Iron Pickaxe for 15 Iron Ingot
 
-**Iron_Spade_Smithy** - 5 Iron Ingot
+**Iron Spade Smithy** - 5 Iron Ingot
 
 	10 Iron Spade for 5 Iron Ingot
 
-**Iron_Sword_Smithy** - 11 Iron Ingot
+**Iron Sword Smithy** - 11 Iron Ingot
 
 	10 Iron Sword for 10 Iron Ingot
 
 ###Wool
 
-**Black_Wool_Processing** - 26 Ink Sack
+**Black Wool Processing** - 26 Ink Sack
 
 	64 Black Wool for 64 White Wool, 4 Ink Sack
 
@@ -328,7 +328,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Black Wool for 64 Pink Wool, 4 Ink Sack
 
-**Blue_Wool_Processing** - 26 Lapis Lazuli
+**Blue Wool Processing** - 26 Lapis Lazuli
 
 	64 Blue Wool for 64 White Wool, 4 Lapis Lazuli
 
@@ -342,7 +342,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Blue Wool for 64 Pink Wool, 4 Lapis Lazuli
 
-**Brown_Wool_Processing** - 26 Cocoa
+**Brown Wool Processing** - 26 Cocoa
 
 	64 Brown Wool for 64 White Wool, 4 Cocoa
 
@@ -354,7 +354,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Brown Wool for 64 Pink Wool, 4 Cocoa
 
-**Cyan_Wool_Processing** - 26 Cyan Dye
+**Cyan Wool Processing** - 26 Cyan Dye
 
 	64 Cyan Wool for 64 White Wool, 4 Cyan Dye
 
@@ -368,7 +368,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Cyan Wool for 64 Pink Wool, 4 Cyan Dye
 
-**Gray_Wool_Processing** - 26 Gray Dye
+**Gray Wool Processing** - 26 Gray Dye
 
 	64 Gray Wool for 64 White Wool, 4 Gray Dye
 
@@ -380,7 +380,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Gray Wool for 64 Pink Wool, 4 Gray Dye
 
-**Green_Wool_Processing** - 26 Cactus Green
+**Green Wool Processing** - 26 Cactus Green
 
 	64 Green Wool for 64 White Wool, 4 Cactus Green
 
@@ -394,7 +394,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Green Wool for 64 Pink Wool, 4 Cactus Green
 
-**Light_Blue_Wool_Processing** - 26 Light Blue Dye
+**Light Blue Wool Processing** - 26 Light Blue Dye
 
 	64 Light Blue Wool for 64 White Wool, 4 Light Blue Dye
 
@@ -408,7 +408,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Light Blue Wool for 64 Pink Wool, 4 Light Blue Dye
 
-**Light_Gray_Wool_Processing** - 26 Light Gray Dye
+**Light Gray Wool Processing** - 26 Light Gray Dye
 
 	64 Light Gray Wool for 64 White Wool, 4 Light Gray Dye
 
@@ -420,7 +420,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Light Gray Wool for 64 Pink Wool, 4 Light Gray Dye
 
-**Lime_Wool_Processing** - 26 Lime Dye
+**Lime Wool Processing** - 26 Lime Dye
 
 	64 Lime Wool for 64 White Wool, 4 Lime Dye
 
@@ -434,7 +434,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Lime Wool for 64 Pink Wool, 4 Lime Dye
 
-**Magenta_Wool_Processing** - 26 Magenta Dye
+**Magenta Wool Processing** - 26 Magenta Dye
 
 	64 Magenta Wool for 64 White Wool, 4 Magenta Dye
 
@@ -448,7 +448,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Magenta Wool for 64 Pink Wool, 4 Magenta Dye
 
-**Orange_Wool_Processing** - 26 Orange Dye
+**Orange Wool Processing** - 26 Orange Dye
 
 	64 Orange Wool for 64 White Wool, 4 Orange Dye
 
@@ -462,7 +462,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Orange Wool for 64 Pink Wool, 4 Orange Dye
 
-**Pink_Wool_Processing** - 26 Pink Dye
+**Pink Wool Processing** - 26 Pink Dye
 
 	64 Pink Wool for 64 White Wool, 4 Pink Dye
 
@@ -474,7 +474,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Pink Wool for 64 Brown Wool, 4 Pink Dye
 
-**Purple_Wool_Processing** - 26 Purple Dye
+**Purple Wool Processing** - 26 Purple Dye
 
 	64 Purple Wool for 64 White Wool, 4 Purple Dye
 
@@ -488,7 +488,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Purple Wool for 64 Pink Wool, 4 Purple Dye
 
-**Red_Wool_Processing** - 26 Rose Red
+**Red Wool Processing** - 26 Rose Red
 
 	64 Red Wool for 64 White Wool, 4 Rose Red
 
@@ -502,7 +502,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Red Wool for 64 Pink Wool, 4 Rose Red
 
-**Yellow_Wool_Processing** - 26 Dandelion Yellow
+**Yellow Wool Processing** - 26 Dandelion Yellow
 
 	64 Yellow Wool for 64 White Wool, 4 Dandelion Yellow
 
