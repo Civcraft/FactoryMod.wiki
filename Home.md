@@ -142,13 +142,13 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 **Charcoal Burner** - 100 Charcoal
 
-	320 Stone for 280 Oak Wood
+	320 Charcoal for 280 Oak Wood
 
-	320 Stone for 280 Spruce Wood
+	320 Charcoal for 280 Spruce Wood
 
-	320 Stone for 280 Birch Wood
+	320 Charcoal for 280 Birch Wood
 
-	320 Stone for 280 Jungle Wood
+	320 Charcoal for 280 Jungle Wood
 
 **Coal Ore Smelter** - 30 Coal Ore
 
