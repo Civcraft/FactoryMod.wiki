@@ -1,5 +1,5 @@
 1.  [What is FactoryMod?](https://github.com/gmlaxfanatic/FactoryMod/wiki#what-is-factoymod)
-1.  [Summary of Current Iteration](https://github.com/gmlaxfanatic/FactoryMod/wiki#summary-of-factorymod-131-live-58)
+1.  [Summary of Current Iteration](https://github.com/gmlaxfanatic/FactoryMod/wiki#summary-of-factorymod-131-live-511)
 1.  [Tutorial](https://github.com/gmlaxfanatic/FactoryMod/wiki#tutorial)
 1.  [Description of a Factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories)
 1.  [Description of a Recipe](https://github.com/gmlaxfanatic/FactoryMod/wiki#recipes)
