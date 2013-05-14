@@ -93,51 +93,31 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 ###Enchanting
 
-**Diamond Cauldron** - 2 Diamond
+**Diamond Cauldron** - 5 Diamond
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 1 Bread, 3 Cactus, 1 Grilled Pork, 1 Red Mushroom, 1 Rotten Flesh
+	64 Exp Bottle for 64 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 64 Rotten Flesh, 32 Red Mushroom, 48 Vine, 128 Bread, 128 Grilled Pork
 
-	64 Exp Bottle for 64 Glass Bottle, 64 Red Rose, 64 Bread, 192 Cactus, 64 Grilled Pork, 64 Red Mushroom, 64 Rotten Flesh
+	64 Exp Bottle for 64 Glass Bottle, 64 Nether Warts, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 64 Vine, 128 Baked Potato, 128 Cooked Chicken
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Baked Potato, 3 Sugar Cane, 1 Cooked Chicken, 1 Brown Mushroom, 1 Rotten Flesh
+	64 Exp Bottle for 64 Glass Bottle, 512 Wheat, 32 Cocoa, 128 Pumpkin, 256 Cactus, 16 Red Rose, 64 Spider Eye, 128 Grass, 16 Cooked Fish
 
-	64 Exp Bottle for 64 Glass Bottle, 64 Yellow Flower, 256 Baked Potato, 192 Sugar Cane, 64 Cooked Chicken, 64 Brown Mushroom, 64 Rotten Flesh
+	64 Exp Bottle for 64 Glass Bottle, 128 Nether Warts, 128 Pumpkin, 192 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 128 Grass, 512 Cookie, 128 Cooked Beef
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Red Rose, 4 Carrot, 3 Melon Block, 1 Cooked Beef, 5 Nether Warts, 1 Spider Eye
+**Iron Cauldron** - 21 Iron Ingot
 
-	64 Exp Bottle for 64 Glass Bottle, 64 Red Rose, 256 Carrot, 192 Melon Block, 64 Cooked Beef, 320 Nether Warts, 64 Spider Eye
+	32 Exp Bottle for 32 Glass Bottle, 128 Carrot, 128 Cocoa, 64 Pumpkin, 384 Cactus, 64 Bread, 128 Cooked Beef
 
-	1 Exp Bottle for 1 Glass Bottle, 1 Yellow Flower, 4 Cookie, 3 Pumpkin, 1 Cooked Fish, 1 Brown Mushroom, 1 Spider Eye
+	32 Exp Bottle for 32 Glass Bottle, 128 Nether Warts, 32 Melon, 192 Sugar Cane, 256 Cookie, 64 Baked Potato, 128 Grilled Pork
 
-	64 Exp Bottle for 64 Glass Bottle, 64 Yellow Flower, 256 Cookie, 192 Pumpkin, 64 Cooked Fish, 64 Brown Mushroom, 64 Spider Eye
+**Wood Cauldron** - 103 Stick
 
-**Emerald Cauldron** - 2 Emerald
+	14 Exp Bottle for 14 Glass Bottle, 1280 Wheat
 
-	4 Exp Bottle for 4 Glass Bottle, 1 Red Rose, 1 Bread, 3 Cactus, 1 Grilled Pork, 1 Red Mushroom, 4 Carrot, 3 Melon Block, 1 Cooked Beef, 1 Nether Warts, 5 Grass, 1 Rotten Flesh, 1 Spider Eye
+	7 Exp Bottle for 7 Glass Bottle, 1280 Nether Warts
 
-	256 Exp Bottle for 256 Glass Bottle, 64 Red Rose, 64 Bread, 192 Cactus, 64 Grilled Pork, 64 Red Mushroom, 256 Carrot, 192 Melon Block, 64 Cooked Beef, 64 Nether Warts, 320 Grass, 64 Rotten Flesh, 64 Spider Eye
+	24 Exp Bottle for 24 Glass Bottle, 1280 Baked Potato
 
-	4 Exp Bottle for 4 Glass Bottle, 1 Yellow Flower, 4 Baked Potato, 3 Sugar Cane, 1 Cooked Chicken, 1 Red Mushroom, 4 Cookie, 3 Pumpkin, 1 Cooked Fish, 1 Brown Mushroom, 1 Vine, 1 Rotten Flesh, 1 Spider Eye
-
-	256 Exp Bottle for 256 Glass Bottle, 64 Yellow Flower, 256 Baked Potato, 192 Sugar Cane, 64 Cooked Chicken, 64 Red Mushroom, 256 Cookie, 192 Pumpkin, 64 Cooked Fish, 64 Brown Mushroom, 64 Vine, 64 Rotten Flesh, 64 Spider Eye
-
-**Wood Cauldron** - 64 Stick
-
-	1 Exp Bottle for 1 Glass Bottle, 40 Wheat
-
-	64 Exp Bottle for 64 Glass Bottle, 2560 Wheat
-
-	1 Exp Bottle for 1 Glass Bottle, 40 Carrot
-
-	64 Exp Bottle for 64 Glass Bottle, 2560 Carrot
-
-	1 Exp Bottle for 1 Glass Bottle, 40 Baked Potato
-
-	64 Exp Bottle for 64 Glass Bottle, 2560 Baked Potato
-
-	1 Exp Bottle for 1 Glass Bottle, 40 Cookie
-
-	64 Exp Bottle for 64 Glass Bottle, 2560 Cookie
+	6 Exp Bottle for 6 Glass Bottle, 1280 Cookie
 
 ###Smelting
 
@@ -235,7 +215,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	10 Diamond Pickaxe for 15 Diamond
 
-**Diamond Spade Smithy** - 5 Diamond
+**Diamond Spade Smithy** - 6 Diamond
 
 	10 Diamond Spade for 5 Diamond
 
@@ -317,202 +297,194 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 ###Wool
 
-**Black Wool Processing** - 26 Ink Sack
-
-	64 Black Wool for 64 White Wool, 4 Ink Sack
-
-	64 Black Wool for 64 Light Gray Wool, 4 Ink Sack
-
-	64 Black Wool for 64 Gray Wool, 4 Ink Sack
-
-	64 Black Wool for 64 Brown Wool, 4 Ink Sack
-
-	64 Black Wool for 64 Pink Wool, 4 Ink Sack
-
-**Blue Wool Processing** - 26 Lapis Lazuli
-
-	64 Blue Wool for 64 White Wool, 4 Lapis Lazuli
-
-	64 Blue Wool for 64 Light Gray Wool, 4 Lapis Lazuli
-
-	64 Blue Wool for 64 Gray Wool, 4 Lapis Lazuli
+**Black Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Black Wool
 
 	64 Blue Wool for 64 Black Wool, 4 Lapis Lazuli
 
-	64 Blue Wool for 64 Brown Wool, 4 Lapis Lazuli
-
-	64 Blue Wool for 64 Pink Wool, 4 Lapis Lazuli
-
-**Brown Wool Processing** - 26 Cocoa
-
-	64 Brown Wool for 64 White Wool, 4 Cocoa
-
-	64 Brown Wool for 64 Light Gray Wool, 4 Cocoa
-
-	64 Brown Wool for 64 Gray Wool, 4 Cocoa
+	64 Gray Wool for 64 Black Wool, 4 Gray Dye
 
 	64 Brown Wool for 64 Black Wool, 4 Cocoa
 
-	64 Brown Wool for 64 Pink Wool, 4 Cocoa
-
-**Cyan Wool Processing** - 26 Cyan Dye
-
-	64 Cyan Wool for 64 White Wool, 4 Cyan Dye
-
-	64 Cyan Wool for 64 Light Gray Wool, 4 Cyan Dye
-
-	64 Cyan Wool for 64 Gray Wool, 4 Cyan Dye
-
-	64 Cyan Wool for 64 Black Wool, 4 Cyan Dye
-
-	64 Cyan Wool for 64 Brown Wool, 4 Cyan Dye
-
-	64 Cyan Wool for 64 Pink Wool, 4 Cyan Dye
-
-**Gray Wool Processing** - 26 Gray Dye
-
-	64 Gray Wool for 64 White Wool, 4 Gray Dye
-
-	64 Gray Wool for 64 Light Gray Wool, 4 Gray Dye
-
-	64 Gray Wool for 64 Black Wool, 4 Gray Dye
-
-	64 Gray Wool for 64 Brown Wool, 4 Gray Dye
-
-	64 Gray Wool for 64 Pink Wool, 4 Gray Dye
-
-**Green Wool Processing** - 26 Cactus Green
-
-	64 Green Wool for 64 White Wool, 4 Cactus Green
-
-	64 Green Wool for 64 Light Gray Wool, 4 Cactus Green
-
-	64 Green Wool for 64 Gray Wool, 4 Cactus Green
-
-	64 Green Wool for 64 Black Wool, 4 Cactus Green
-
-	64 Green Wool for 64 Brown Wool, 4 Cactus Green
-
-	64 Green Wool for 64 Pink Wool, 4 Cactus Green
-
-**Light Blue Wool Processing** - 26 Light Blue Dye
-
-	64 Light Blue Wool for 64 White Wool, 4 Light Blue Dye
-
-	64 Light Blue Wool for 64 Light Gray Wool, 4 Light Blue Dye
-
-	64 Light Blue Wool for 64 Gray Wool, 4 Light Blue Dye
-
-	64 Light Blue Wool for 64 Black Wool, 4 Light Blue Dye
-
-	64 Light Blue Wool for 64 Brown Wool, 4 Light Blue Dye
-
-	64 Light Blue Wool for 64 Pink Wool, 4 Light Blue Dye
-
-**Light Gray Wool Processing** - 26 Light Gray Dye
-
-	64 Light Gray Wool for 64 White Wool, 4 Light Gray Dye
-
-	64 Light Gray Wool for 64 Gray Wool, 4 Light Gray Dye
-
-	64 Light Gray Wool for 64 Black Wool, 4 Light Gray Dye
-
-	64 Light Gray Wool for 64 Brown Wool, 4 Light Gray Dye
-
-	64 Light Gray Wool for 64 Pink Wool, 4 Light Gray Dye
-
-**Lime Wool Processing** - 26 Lime Dye
-
-	64 Lime Wool for 64 White Wool, 4 Lime Dye
-
-	64 Lime Wool for 64 Light Gray Wool, 4 Lime Dye
-
-	64 Lime Wool for 64 Gray Wool, 4 Lime Dye
-
-	64 Lime Wool for 64 Black Wool, 4 Lime Dye
-
-	64 Lime Wool for 64 Brown Wool, 4 Lime Dye
-
-	64 Lime Wool for 64 Pink Wool, 4 Lime Dye
-
-**Magenta Wool Processing** - 26 Magenta Dye
-
-	64 Magenta Wool for 64 White Wool, 4 Magenta Dye
-
-	64 Magenta Wool for 64 Light Gray Wool, 4 Magenta Dye
-
-	64 Magenta Wool for 64 Gray Wool, 4 Magenta Dye
-
-	64 Magenta Wool for 64 Black Wool, 4 Magenta Dye
-
-	64 Magenta Wool for 64 Brown Wool, 4 Magenta Dye
-
-	64 Magenta Wool for 64 Pink Wool, 4 Magenta Dye
-
-**Orange Wool Processing** - 26 Orange Dye
-
-	64 Orange Wool for 64 White Wool, 4 Orange Dye
-
-	64 Orange Wool for 64 Light Gray Wool, 4 Orange Dye
-
-	64 Orange Wool for 64 Gray Wool, 4 Orange Dye
-
-	64 Orange Wool for 64 Black Wool, 4 Orange Dye
-
-	64 Orange Wool for 64 Brown Wool, 4 Orange Dye
-
-	64 Orange Wool for 64 Pink Wool, 4 Orange Dye
-
-**Pink Wool Processing** - 26 Pink Dye
-
-	64 Pink Wool for 64 White Wool, 4 Pink Dye
-
-	64 Pink Wool for 64 Light Gray Wool, 4 Pink Dye
-
-	64 Pink Wool for 64 Gray Wool, 4 Pink Dye
-
-	64 Pink Wool for 64 Black Wool, 4 Pink Dye
-
-	64 Pink Wool for 64 Brown Wool, 4 Pink Dye
-
-**Purple Wool Processing** - 26 Purple Dye
-
-	64 Purple Wool for 64 White Wool, 4 Purple Dye
-
-	64 Purple Wool for 64 Light Gray Wool, 4 Purple Dye
-
-	64 Purple Wool for 64 Gray Wool, 4 Purple Dye
-
 	64 Purple Wool for 64 Black Wool, 4 Purple Dye
-
-	64 Purple Wool for 64 Brown Wool, 4 Purple Dye
-
-	64 Purple Wool for 64 Pink Wool, 4 Purple Dye
-
-**Red Wool Processing** - 26 Rose Red
-
-	64 Red Wool for 64 White Wool, 4 Rose Red
-
-	64 Red Wool for 64 Light Gray Wool, 4 Rose Red
-
-	64 Red Wool for 64 Gray Wool, 4 Rose Red
-
-	64 Red Wool for 64 Black Wool, 4 Rose Red
-
-	64 Red Wool for 64 Brown Wool, 4 Rose Red
-
-	64 Red Wool for 64 Pink Wool, 4 Rose Red
-
-**Yellow Wool Processing** - 26 Dandelion Yellow
-
-	64 Yellow Wool for 64 White Wool, 4 Dandelion Yellow
-
-	64 Yellow Wool for 64 Light Gray Wool, 4 Dandelion Yellow
-
-	64 Yellow Wool for 64 Gray Wool, 4 Dandelion Yellow
 
 	64 Yellow Wool for 64 Black Wool, 4 Dandelion Yellow
 
+	64 Magenta Wool for 64 Black Wool, 4 Magenta Dye
+
+	64 Pink Wool for 64 Black Wool, 4 Pink Dye
+
+	64 Cyan Wool for 64 Black Wool, 4 Cyan Dye
+
+	64 Orange Wool for 64 Black Wool, 4 Orange Dye
+
+	64 Green Wool for 64 Black Wool, 4 Cactus Green
+
+	64 White Wool for 64 Black Wool, 4 Bone Meal
+
+	64 Light Gray Wool for 64 Black Wool, 4 Light Gray Dye
+
+	64 Light Blue Wool for 64 Black Wool, 4 Light Blue Dye
+
+	64 Red Wool for 64 Black Wool, 4 Rose Red
+
+	64 Lime Wool for 64 Black Wool, 4 Lime Dye
+
+**Brown Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Brown Wool
+
+	64 Blue Wool for 64 Brown Wool, 4 Lapis Lazuli
+
+	64 Gray Wool for 64 Brown Wool, 4 Gray Dye
+
+	64 Purple Wool for 64 Brown Wool, 4 Purple Dye
+
 	64 Yellow Wool for 64 Brown Wool, 4 Dandelion Yellow
 
+	64 Black Wool for 64 Brown Wool, 4 Ink Sack
+
+	64 Magenta Wool for 64 Brown Wool, 4 Magenta Dye
+
+	64 Pink Wool for 64 Brown Wool, 4 Pink Dye
+
+	64 Cyan Wool for 64 Brown Wool, 4 Cyan Dye
+
+	64 Orange Wool for 64 Brown Wool, 4 Orange Dye
+
+	64 Green Wool for 64 Brown Wool, 4 Cactus Green
+
+	64 White Wool for 64 Brown Wool, 4 Bone Meal
+
+	64 Light Gray Wool for 64 Brown Wool, 4 Light Gray Dye
+
+	64 Light Blue Wool for 64 Brown Wool, 4 Light Blue Dye
+
+	64 Red Wool for 64 Brown Wool, 4 Rose Red
+
+	64 Lime Wool for 64 Brown Wool, 4 Lime Dye
+
+**Gray Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Gray Wool
+
+	64 Blue Wool for 64 Gray Wool, 4 Lapis Lazuli
+
+	64 Brown Wool for 64 Gray Wool, 4 Cocoa
+
+	64 Purple Wool for 64 Gray Wool, 4 Purple Dye
+
+	64 Yellow Wool for 64 Gray Wool, 4 Dandelion Yellow
+
+	64 Black Wool for 64 Gray Wool, 4 Ink Sack
+
+	64 Magenta Wool for 64 Gray Wool, 4 Magenta Dye
+
+	64 Pink Wool for 64 Gray Wool, 4 Pink Dye
+
+	64 Cyan Wool for 64 Gray Wool, 4 Cyan Dye
+
+	64 Orange Wool for 64 Gray Wool, 4 Orange Dye
+
+	64 Green Wool for 64 Gray Wool, 4 Cactus Green
+
+	64 White Wool for 64 Gray Wool, 4 Bone Meal
+
+	64 Light Gray Wool for 64 Gray Wool, 4 Light Gray Dye
+
+	64 Light Blue Wool for 64 Gray Wool, 4 Light Blue Dye
+
+	64 Red Wool for 64 Gray Wool, 4 Rose Red
+
+	64 Lime Wool for 64 Gray Wool, 4 Lime Dye
+
+**Light Gray Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Light Gray Wool
+
+	64 Blue Wool for 64 Light Gray Wool, 4 Lapis Lazuli
+
+	64 Gray Wool for 64 Light Gray Wool, 4 Gray Dye
+
+	64 Brown Wool for 64 Light Gray Wool, 4 Cocoa
+
+	64 Purple Wool for 64 Light Gray Wool, 4 Purple Dye
+
+	64 Yellow Wool for 64 Light Gray Wool, 4 Dandelion Yellow
+
+	64 Black Wool for 64 Light Gray Wool, 4 Ink Sack
+
+	64 Magenta Wool for 64 Light Gray Wool, 4 Magenta Dye
+
+	64 Pink Wool for 64 Light Gray Wool, 4 Pink Dye
+
+	64 Cyan Wool for 64 Light Gray Wool, 4 Cyan Dye
+
+	64 Orange Wool for 64 Light Gray Wool, 4 Orange Dye
+
+	64 Green Wool for 64 Light Gray Wool, 4 Cactus Green
+
+	64 White Wool for 64 Light Gray Wool, 4 Bone Meal
+
+	64 Light Blue Wool for 64 Light Gray Wool, 4 Light Blue Dye
+
+	64 Red Wool for 64 Light Gray Wool, 4 Rose Red
+
+	64 Lime Wool for 64 Light Gray Wool, 4 Lime Dye
+
+**Pink Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Pink Wool
+
+	64 Blue Wool for 64 Pink Wool, 4 Lapis Lazuli
+
+	64 Gray Wool for 64 Pink Wool, 4 Gray Dye
+
+	64 Brown Wool for 64 Pink Wool, 4 Cocoa
+
+	64 Purple Wool for 64 Pink Wool, 4 Purple Dye
+
 	64 Yellow Wool for 64 Pink Wool, 4 Dandelion Yellow
+
+	64 Black Wool for 64 Pink Wool, 4 Ink Sack
+
+	64 Magenta Wool for 64 Pink Wool, 4 Magenta Dye
+
+	64 Cyan Wool for 64 Pink Wool, 4 Cyan Dye
+
+	64 Orange Wool for 64 Pink Wool, 4 Orange Dye
+
+	64 Green Wool for 64 Pink Wool, 4 Cactus Green
+
+	64 White Wool for 64 Pink Wool, 4 Bone Meal
+
+	64 Light Gray Wool for 64 Pink Wool, 4 Light Gray Dye
+
+	64 Light Blue Wool for 64 Pink Wool, 4 Light Blue Dye
+
+	64 Red Wool for 64 Pink Wool, 4 Rose Red
+
+	64 Lime Wool for 64 Pink Wool, 4 Lime Dye
+
+**White Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 White Wool
+
+	64 Blue Wool for 64 White Wool, 4 Lapis Lazuli
+
+	64 Gray Wool for 64 White Wool, 4 Gray Dye
+
+	64 Brown Wool for 64 White Wool, 4 Cocoa
+
+	64 Purple Wool for 64 White Wool, 4 Purple Dye
+
+	64 Yellow Wool for 64 White Wool, 4 Dandelion Yellow
+
+	64 Black Wool for 64 White Wool, 4 Ink Sack
+
+	64 Magenta Wool for 64 White Wool, 4 Magenta Dye
+
+	64 Pink Wool for 64 White Wool, 4 Pink Dye
+
+	64 Cyan Wool for 64 White Wool, 4 Cyan Dye
+
+	64 Orange Wool for 64 White Wool, 4 Orange Dye
+
+	64 Green Wool for 64 White Wool, 4 Cactus Green
+
+	64 Light Gray Wool for 64 White Wool, 4 Light Gray Dye
+
+	64 Light Blue Wool for 64 White Wool, 4 Light Blue Dye
+
+	64 Red Wool for 64 White Wool, 4 Rose Red
+
+	64 Lime Wool for 64 White Wool, 4 Lime Dye
