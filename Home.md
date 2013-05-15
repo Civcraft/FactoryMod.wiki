@@ -39,7 +39,7 @@ The current implementation does not require the use of upgrade recipes, so you s
 
 ##Tutorial
 
-###[Here is an outdated image based guide.](http://imgur.com/a/LW3S8) The in game mechanics remain the same, but the factories and recipes have since changed, so look [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for that information.
+###[Here is a video tutorial of the mod.](https://www.youtube.com/watch?v=hA-7g1q7gsk&feature=youtu.be) The in game mechanics remain the same, but the factories and recipes may have changed, so look [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for that information.
 
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
