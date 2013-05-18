@@ -15,27 +15,15 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 -  A **endgame resource sink** since factories require repairing to keep functional.
 -  The possibility of **using alternatives to XP for enchanting.**
 
-##Summary of FactoryMod 1.3.1 (Live 5/11)
+##Summary of FactoryMod Configuration 2.0
 
 A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list). It contains the following features.
 
-1.  No vanilla recipes were removed
-2.  There are efficient factories for all iron, **gold** and diamond tools and armor.Gold factories produce items with unbreaking III and a varity of other enchantments of a more utilitarian variety, search [the config](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) for detailed information.
-3.  There are efficient factories for many crafted food items. 
-4.  There are factories which produce XP from crops, **baked goods**, and **mob drops**. Experience gain has been disabled from all regular sources. XP orbs appear to behave normally but you will not gain experience from them, you will only gain experience when XP bottles are thrown, and but you get 10 XP now!
-5.  To complement the removal of dying sheep there are factories for each kind of dye which **dye at a 1 dye:16 wool ratio**. Now wool traders can monopolize the market even more!
-6.  Added in smelting factories for **Charcoal, Quartz,** Stone, Coal, Iron, Gold and Diamond. Factories produce goods at 25% more than can be achieved otherwise, taking into account if the ore can be mined with fortune III or not.
-7.  All factories lose 1/2 their health each day and then are culled after 1 day in disrepair, these values are greatly increased for testing purposes. Read [the factory section](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories) for more details.
-
-The building costs of all factories are decreased 10-fold from what would be implemented for 2.0 in order to speed up testing.
-
-The purpose of these changes is to minimize the effect factories have on vanilla playstyle while still achieving the goals set out for factories (outlined on [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#what-is-factoymod)). This is because removing vanilla recipes was glitchy and unfriendly to new users (see ttk's morning updates on this).
-
-The current implementation does not require the use of upgrade recipes, so you simply build [the factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for the thing you want to produce.
-
--  [Old FactoryMod 1.2.2](https://github.com/gmlaxfanatic/FactoryMod/wiki/Home/679aff5bf95b2ce2739686e0a8d6fde66024c80e#summary-of-current-iteration-factorymod-122)
--  [Old FactoryMod 1.2](https://github.com/gmlaxfanatic/FactoryMod/wiki/Home/237809d8f7f834c9ac2dcc29932fdfa4c391a6a6#summary-of-current-iteration-factorymod-12)
--  Old FactoryMod 1.1 [tech trees](https://github.com/gmlaxfanatic/FactoryMod/wiki/Old-Tech-Tree)
+1.  There are efficient factories for stone, charcoal, iron, gold and diamond production.
+1.  There are efficient factories for all iron, gold and diamond tools and armor. Gold factories produce items with unbreaking III and a variety of other enchantments of a more utilitarian variety, search [the config](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) for detailed information.
+1.  There is an efficient factory for crafted foods and one for cooked meat.
+1.  There are factories for the efficient dyeing of natural wool colors.
+(https://github.com/gmlaxfanatic/FactoryMod/wiki#factories) for more details.
 
 ##Tutorial
 
@@ -56,7 +44,7 @@ The current implementation does not require the use of upgrade recipes, so you s
 ## Factories
 Factories are constructed by placing a chest, a crafting table and a furnace sequentially, placing the **exact** number of items needed to build the factory into the chest, and then left clicking the crafting table with a stick. A factory will have several base recipes, often this will include upgrade recipes. Upgrade recipes upgrade the factory by enabling additional recipes to be produced.
 ### Fuel
-A factory requires fuel to be placed in its furnace before it can run. Each factory requires a single type of fuel to operate. By defualt most factories will consume one fuel resource every 2 seconds, however this rate can be modified.
+A factory requires fuel to be placed in its furnace before it can run. Each factory requires a single type of fuel to operate. Most factories require charcoal to operate and will consume one charcoal every 2 seconds.
 ###Factory Destruction and Permissions
 When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory much be broken and replaced with blocks reinforced by you, this in effect transfers ownership of the factory.
 ###Factory Repair and Removal
@@ -67,8 +55,6 @@ Factories can break down over time becoming nonfunctional and eventually disappe
 Items consumed upon completion of the recipe, excess can exist in the chest and the recipe will still function. Left clicking on the furnace will tell you what additional items are needed in the chest to use that recipe, if everything is in the chest the recipe will start.
 ### Repairs
 Items consumed to repair the factory one unit, when a recipe with repairs is used as many multiples as possible of the repair materials will be consumed to repair the factory as much as possible without exceeding 100% health.
-### Upgrades
-Items that will not be consumed by the recipe and will receive any enchantments from the recipe, only one item is upgrade with each use of a recipe.
 ### Outputs
 Items produced by the recipe.
 ### Enchantments
