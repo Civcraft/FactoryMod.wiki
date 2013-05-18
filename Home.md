@@ -83,6 +83,11 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 -  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
 
+
+##Factory List
+
+-  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
+
 -  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wiki#smelting)
 
 -  [Food](https://github.com/gmlaxfanatic/FactoryMod/wiki#food)
@@ -93,398 +98,378 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 ###Enchanting
 
-**Diamond Cauldron** - 5 Diamond
+**Diamond Cauldron** - 50 Diamond
 
-	64 Exp Bottle for 64 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 64 Rotten Flesh, 32 Red Mushroom, 48 Vine, 128 Bread, 128 Grilled Pork
+	64 Exp Bottle for 64 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 64 Rotten Flesh, 32 Red Mushroom, 48 Vine, 128 Bread, 128 Grilled Pork using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 64 Nether Warts, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 64 Vine, 128 Baked Potato, 128 Cooked Chicken
+	64 Exp Bottle for 64 Glass Bottle, 64 Nether Warts, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 64 Vine, 128 Baked Potato, 128 Cooked Chicken using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 512 Wheat, 32 Cocoa, 128 Pumpkin, 256 Cactus, 16 Red Rose, 64 Spider Eye, 128 Grass, 16 Cooked Fish
+	64 Exp Bottle for 64 Glass Bottle, 512 Wheat, 32 Cocoa, 128 Pumpkin, 256 Cactus, 16 Red Rose, 64 Spider Eye, 128 Grass, 16 Cooked Fish using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 128 Nether Warts, 128 Pumpkin, 192 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 128 Grass, 512 Cookie, 128 Cooked Beef
+	64 Exp Bottle for 64 Glass Bottle, 128 Nether Warts, 128 Pumpkin, 192 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 128 Grass, 512 Cookie, 128 Cooked Beef using 1 Charcoal
 
-**Iron Cauldron** - 21 Iron Ingot
+**Iron Cauldron** - 200 Iron Ingot
 
-	32 Exp Bottle for 32 Glass Bottle, 128 Carrot, 128 Cocoa, 64 Pumpkin, 384 Cactus, 64 Bread, 128 Cooked Beef
+	32 Exp Bottle for 32 Glass Bottle, 128 Carrot, 128 Cocoa, 64 Pumpkin, 384 Cactus, 64 Bread, 128 Cooked Beef using 1 Charcoal
 
-	32 Exp Bottle for 32 Glass Bottle, 128 Nether Warts, 32 Melon, 192 Sugar Cane, 256 Cookie, 64 Baked Potato, 128 Grilled Pork
+	32 Exp Bottle for 32 Glass Bottle, 128 Nether Warts, 32 Melon, 192 Sugar Cane, 256 Cookie, 64 Baked Potato, 128 Grilled Pork using 1 Charcoal
 
-**Wood Cauldron** - 103 Stick
+**Wood Cauldron** - 1024 Stick
 
-	14 Exp Bottle for 14 Glass Bottle, 1280 Wheat
+	14 Exp Bottle for 14 Glass Bottle, 1280 Wheat using 1 Charcoal
 
-	7 Exp Bottle for 7 Glass Bottle, 1280 Nether Warts
+	7 Exp Bottle for 7 Glass Bottle, 1280 Nether Warts using 1 Charcoal
 
-	24 Exp Bottle for 24 Glass Bottle, 1280 Baked Potato
+	24 Exp Bottle for 24 Glass Bottle, 1280 Baked Potato using 1 Charcoal
 
-	6 Exp Bottle for 6 Glass Bottle, 1280 Cookie
+	6 Exp Bottle for 6 Glass Bottle, 1280 Cookie using 1 Charcoal
 
 ###Smelting
 
-**Charcoal Burner** - 100 Charcoal
+**Charcoal Burner** - 300 Charcoal
 
-	320 Charcoal for 280 Oak Wood
+	342 Charcoal for 256 Oak Wood using 24 Charcoal
 
-	320 Charcoal for 280 Spruce Wood
+	342 Charcoal for 256 Spruce Wood using 24 Charcoal
 
-	320 Charcoal for 280 Birch Wood
+	342 Charcoal for 256 Birch Wood using 24 Charcoal
 
-	320 Charcoal for 280 Jungle Wood
+	342 Charcoal for 256 Jungle Wood using 24 Charcoal
 
-**Coal Ore Smelter** - 30 Coal Ore
+**Ore Smelter** - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond
 
-	160 Coal for 64 Coal Ore
+	384 Coal for 128 Coal Ore using 12 Charcoal
 
-**Diamond Ore Smelter** - 30 Diamond Ore
+	224 Iron Ingot for 128 Iron Ore using 12 Charcoal
 
-	160 Diamond for 64 Diamond Ore
+	112 Gold Ingot for 64 Gold Ore using 6 Charcoal
 
-**Gold Ore Smelter** - 30 Gold Ore
+	48 Diamond for 16 Diamond Ore using 1 Charcoal
 
-	80 Gold Ingot for 64 Gold Ore
+**Stone Smelter** - 2048 Stone
 
-**Iron Ore Smelter** - 30 Iron Ore
-
-	80 Iron Ingot for 64 Iron Ore
-
-**Quartz Ore Smelter** - 30 Quartz Ore
-
-	160 Quartz for 64 Quartz Ore
-
-**Stone Smelter** - 200 Stone
-
-	640 Stone for 560 Cobblestone
+	854 Stone for 640 Cobblestone using 120 Charcoal
 
 ###Food
 
-**Baked Potato Bakery** - 90 Potato
+**Bakery** - 512 Baked Potato, 1024 Cookie, 256 Bread
 
-	64 Baked Potato for 45 Potato
+	384 Baked Potato for 192 Potato using 24 Charcoal
 
-**Bread Bakery** - 270 Wheat
+	2048 Cookie for 256 Wheat, 128 Cocoa using 24 Charcoal
 
-	64 Bread for 135 Wheat
+	256 Bread for 384 Wheat using 24 Charcoal
 
-**Cooked Beef Bakery** - 90 Raw Beef
+**Bakery** - 192 Cooked Chicken, 16 Cooked Fish, 160 Grilled Pork, 64 Cooked Beef
 
-	64 Cooked Beef for 45 Raw Beef
+	128 Cooked Chicken for 64 Raw Chicken using 6 Charcoal
 
-**Cooked Chicken Bakery** - 90 Raw Chicken
+	128 Cooked Fish for 64 Raw Fish using 6 Charcoal
 
-	64 Cooked Chicken for 45 Raw Chicken
+	128 Grilled Pork for 64 Pork using 6 Charcoal
 
-**Cooked Fish Bakery** - 90 Raw Fish
-
-	64 Cooked Fish for 45 Raw Fish
-
-**Cookie Bakery** - 180 Wheat - 90 Cocoa
-
-	512 Cookie for 90 Wheat, 45 Cocoa
-
-**Grilled Pork Bakery** - 90 Pork
-
-	64 Grilled Pork for 45 Pork
+	128 Cooked Beef for 64 Raw Beef using 6 Charcoal
 
 ###Equipment
 
-**Diamond Axe Smithy** - 16 Diamond
+**Diamond Axe Smithy** - 64 Diamond
 
-	10 Diamond Axe for 15 Diamond
+	30 Diamond Axe for 15 Diamond using 1 Charcoal
 
-**Diamond Boots Smithy** - 20 Diamond
+**Diamond Boots Smithy** - 160 Diamond
 
-	10 Diamond Boots for 20 Diamond
+	15 Diamond Boots for 20 Diamond using 1 Charcoal
 
-**Diamond Chestplate Smithy** - 40 Diamond
+**Diamond Chestplate Smithy** - 320 Diamond
 
-	10 Diamond Chestplate for 40 Diamond
+	15 Diamond Chestplate for 40 Diamond using 1 Charcoal
 
-**Diamond Helmet Smithy** - 25 Diamond
+**Diamond Helmet Smithy** - 192 Diamond
 
-	10 Diamond Helmet for 25 Diamond
+	15 Diamond Helmet for 25 Diamond using 1 Charcoal
 
-**Diamond Hoe Smithy** - 10 Diamond
+**Diamond Hoe Smithy** - 32 Diamond
 
-	10 Diamond Hoe for 10 Diamond
+	30 Diamond Hoe for 10 Diamond using 1 Charcoal
 
-**Diamond Leggings Smithy** - 35 Diamond
+**Diamond Leggings Smithy** - 256 Diamond
 
-	10 Diamond Leggings for 35 Diamond
+	15 Diamond Leggings for 35 Diamond using 1 Charcoal
 
-**Diamond Pickaxe Smithy** - 15 Diamond
+**Diamond Pickaxe Smithy** - 96 Diamond
 
-	10 Diamond Pickaxe for 15 Diamond
+	15 Diamond Pickaxe for 15 Diamond using 1 Charcoal
 
-**Diamond Spade Smithy** - 6 Diamond
+**Diamond Spade Smithy** - 48 Diamond
 
-	10 Diamond Spade for 5 Diamond
+	15 Diamond Spade for 5 Diamond using 1 Charcoal
 
-**Diamond Sword Smithy** - 11 Diamond
+**Diamond Sword Smithy** - 80 Diamond
 
-	10 Diamond Sword for 10 Diamond
+	15 Diamond Sword for 10 Diamond using 1 Charcoal
 
-**Gold Axe Smithy** - 16 Gold Ingot
+**Gold Axe Smithy** - 64 Gold Ingot
 
-	10 Gold Axe for 15 Gold Ingot
+	30 Gold Axe for 15 Gold Ingot using 1 Charcoal
 
-**Gold Boots Smithy** - 20 Gold Ingot
+**Gold Boots Smithy** - 160 Gold Ingot
 
-	10 Gold Boots for 20 Gold Ingot
+	15 Gold Boots for 20 Gold Ingot using 1 Charcoal
 
-**Gold Chestplate Smithy** - 40 Gold Ingot
+**Gold Chestplate Smithy** - 320 Gold Ingot
 
-	10 Gold Chestplate for 40 Gold Ingot
+	15 Gold Chestplate for 40 Gold Ingot using 1 Charcoal
 
-**Gold Helmet Smithy** - 25 Gold Ingot
+**Gold Helmet Smithy** - 192 Gold Ingot
 
-	10 Gold Helmet for 25 Gold Ingot
+	15 Gold Helmet for 25 Gold Ingot using 1 Charcoal
 
-**Gold Hoe Smithy** - 11 Gold Ingot
+**Gold Hoe Smithy** - 32 Gold Ingot
 
-	10 Gold Hoe for 10 Gold Ingot
+	30 Gold Hoe for 10 Gold Ingot using 1 Charcoal
 
-**Gold Leggings Smithy** - 35 Gold Ingot
+**Gold Leggings Smithy** - 256 Gold Ingot
 
-	10 Gold Leggings for 35 Gold Ingot
+	15 Gold Leggings for 35 Gold Ingot using 1 Charcoal
 
-**Gold Pickaxe Smithy** - 15 Gold Ingot
+**Gold Pickaxe Smithy** - 96 Gold Ingot
 
-	10 Gold Pickaxe for 15 Gold Ingot
+	15 Gold Pickaxe for 15 Gold Ingot using 1 Charcoal
 
-**Gold Spade Smithy** - 5 Gold Ingot
+**Gold Spade Smithy** - 48 Gold Ingot
 
-	10 Gold Spade for 5 Gold Ingot
+	15 Gold Spade for 5 Gold Ingot using 1 Charcoal
 
-**Gold Sword Smithy** - 10 Gold Ingot
+**Gold Sword Smithy** - 80 Gold Ingot
 
-	10 Gold Sword for 10 Gold Ingot
+	15 Gold Sword for 10 Gold Ingot using 1 Charcoal
 
-**Iron Axe Smithy** - 16 Iron Ingot
+**Iron Axe Smithy** - 64 Iron Ingot
 
-	10 Iron Axe for 15 Iron Ingot
+	30 Iron Axe for 15 Iron Ingot using 1 Charcoal
 
-**Iron Boots Smithy** - 20 Iron Ingot
+**Iron Boots Smithy** - 160 Iron Ingot
 
-	10 Iron Boots for 20 Iron Ingot
+	15 Iron Boots for 20 Iron Ingot using 1 Charcoal
 
-**Iron Chestplate Smithy** - 40 Iron Ingot
+**Iron Chestplate Smithy** - 320 Iron Ingot
 
-	10 Iron Chestplate for 40 Iron Ingot
+	15 Iron Chestplate for 40 Iron Ingot using 1 Charcoal
 
-**Iron Helmet Smithy** - 25 Iron Ingot
+**Iron Helmet Smithy** - 192 Iron Ingot
 
-	10 Iron Helmet for 25 Iron Ingot
+	15 Iron Helmet for 25 Iron Ingot using 1 Charcoal
 
-**Iron Hoe Smithy** - 10 Iron Ingot
+**Iron Hoe Smithy** - 32 Iron Ingot
 
-	10 Iron Hoe for 10 Iron Ingot
+	30 Iron Hoe for 10 Iron Ingot using 1 Charcoal
 
-**Iron Leggings Smithy** - 35 Iron Ingot
+**Iron Leggings Smithy** - 256 Iron Ingot
 
-	10 Iron Leggings for 35 Iron Ingot
+	15 Iron Leggings for 35 Iron Ingot using 1 Charcoal
 
-**Iron Pickaxe Smithy** - 15 Iron Ingot
+**Iron Pickaxe Smithy** - 96 Iron Ingot
 
-	10 Iron Pickaxe for 15 Iron Ingot
+	15 Iron Pickaxe for 15 Iron Ingot using 1 Charcoal
 
-**Iron Spade Smithy** - 5 Iron Ingot
+**Iron Spade Smithy** - 48 Iron Ingot
 
-	10 Iron Spade for 5 Iron Ingot
+	15 Iron Spade for 5 Iron Ingot using 1 Charcoal
 
-**Iron Sword Smithy** - 11 Iron Ingot
+**Iron Sword Smithy** - 80 Iron Ingot
 
-	10 Iron Sword for 10 Iron Ingot
+	15 Iron Sword for 10 Iron Ingot using 1 Charcoal
 
 ###Wool
 
-**Black Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Black Wool
+**Black Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Black Wool
 
-	64 Blue Wool for 64 Black Wool, 4 Lapis Lazuli
+	64 Blue Wool for 64 Black Wool, 4 Lapis Lazuli using 1 Charcoal
 
-	64 Gray Wool for 64 Black Wool, 4 Gray Dye
+	64 Gray Wool for 64 Black Wool, 4 Gray Dye using 1 Charcoal
 
-	64 Brown Wool for 64 Black Wool, 4 Cocoa
+	64 Brown Wool for 64 Black Wool, 4 Cocoa using 1 Charcoal
 
-	64 Purple Wool for 64 Black Wool, 4 Purple Dye
+	64 Purple Wool for 64 Black Wool, 4 Purple Dye using 1 Charcoal
 
-	64 Yellow Wool for 64 Black Wool, 4 Dandelion Yellow
+	64 Yellow Wool for 64 Black Wool, 4 Dandelion Yellow using 1 Charcoal
 
-	64 Magenta Wool for 64 Black Wool, 4 Magenta Dye
+	64 Magenta Wool for 64 Black Wool, 4 Magenta Dye using 1 Charcoal
 
-	64 Pink Wool for 64 Black Wool, 4 Pink Dye
+	64 Pink Wool for 64 Black Wool, 4 Pink Dye using 1 Charcoal
 
-	64 Cyan Wool for 64 Black Wool, 4 Cyan Dye
+	64 Cyan Wool for 64 Black Wool, 4 Cyan Dye using 1 Charcoal
 
-	64 Orange Wool for 64 Black Wool, 4 Orange Dye
+	64 Orange Wool for 64 Black Wool, 4 Orange Dye using 1 Charcoal
 
-	64 Green Wool for 64 Black Wool, 4 Cactus Green
+	64 Green Wool for 64 Black Wool, 4 Cactus Green using 1 Charcoal
 
-	64 White Wool for 64 Black Wool, 4 Bone Meal
+	64 White Wool for 64 Black Wool, 4 Bone Meal using 1 Charcoal
 
-	64 Light Gray Wool for 64 Black Wool, 4 Light Gray Dye
+	64 Light Gray Wool for 64 Black Wool, 4 Light Gray Dye using 1 Charcoal
 
-	64 Light Blue Wool for 64 Black Wool, 4 Light Blue Dye
+	64 Light Blue Wool for 64 Black Wool, 4 Light Blue Dye using 1 Charcoal
 
-	64 Red Wool for 64 Black Wool, 4 Rose Red
+	64 Red Wool for 64 Black Wool, 4 Rose Red using 1 Charcoal
 
-	64 Lime Wool for 64 Black Wool, 4 Lime Dye
+	64 Lime Wool for 64 Black Wool, 4 Lime Dye using 1 Charcoal
 
-**Brown Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Brown Wool
+**Brown Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Brown Wool
 
-	64 Blue Wool for 64 Brown Wool, 4 Lapis Lazuli
+	64 Blue Wool for 64 Brown Wool, 4 Lapis Lazuli using 1 Charcoal
 
-	64 Gray Wool for 64 Brown Wool, 4 Gray Dye
+	64 Gray Wool for 64 Brown Wool, 4 Gray Dye using 1 Charcoal
 
-	64 Purple Wool for 64 Brown Wool, 4 Purple Dye
+	64 Purple Wool for 64 Brown Wool, 4 Purple Dye using 1 Charcoal
 
-	64 Yellow Wool for 64 Brown Wool, 4 Dandelion Yellow
+	64 Yellow Wool for 64 Brown Wool, 4 Dandelion Yellow using 1 Charcoal
 
-	64 Black Wool for 64 Brown Wool, 4 Ink Sack
+	64 Black Wool for 64 Brown Wool, 4 Ink Sack using 1 Charcoal
 
-	64 Magenta Wool for 64 Brown Wool, 4 Magenta Dye
+	64 Magenta Wool for 64 Brown Wool, 4 Magenta Dye using 1 Charcoal
 
-	64 Pink Wool for 64 Brown Wool, 4 Pink Dye
+	64 Pink Wool for 64 Brown Wool, 4 Pink Dye using 1 Charcoal
 
-	64 Cyan Wool for 64 Brown Wool, 4 Cyan Dye
+	64 Cyan Wool for 64 Brown Wool, 4 Cyan Dye using 1 Charcoal
 
-	64 Orange Wool for 64 Brown Wool, 4 Orange Dye
+	64 Orange Wool for 64 Brown Wool, 4 Orange Dye using 1 Charcoal
 
-	64 Green Wool for 64 Brown Wool, 4 Cactus Green
+	64 Green Wool for 64 Brown Wool, 4 Cactus Green using 1 Charcoal
 
-	64 White Wool for 64 Brown Wool, 4 Bone Meal
+	64 White Wool for 64 Brown Wool, 4 Bone Meal using 1 Charcoal
 
-	64 Light Gray Wool for 64 Brown Wool, 4 Light Gray Dye
+	64 Light Gray Wool for 64 Brown Wool, 4 Light Gray Dye using 1 Charcoal
 
-	64 Light Blue Wool for 64 Brown Wool, 4 Light Blue Dye
+	64 Light Blue Wool for 64 Brown Wool, 4 Light Blue Dye using 1 Charcoal
 
-	64 Red Wool for 64 Brown Wool, 4 Rose Red
+	64 Red Wool for 64 Brown Wool, 4 Rose Red using 1 Charcoal
 
-	64 Lime Wool for 64 Brown Wool, 4 Lime Dye
+	64 Lime Wool for 64 Brown Wool, 4 Lime Dye using 1 Charcoal
 
-**Gray Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Gray Wool
+**Gray Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Gray Wool
 
-	64 Blue Wool for 64 Gray Wool, 4 Lapis Lazuli
+	64 Blue Wool for 64 Gray Wool, 4 Lapis Lazuli using 1 Charcoal
 
-	64 Brown Wool for 64 Gray Wool, 4 Cocoa
+	64 Brown Wool for 64 Gray Wool, 4 Cocoa using 1 Charcoal
 
-	64 Purple Wool for 64 Gray Wool, 4 Purple Dye
+	64 Purple Wool for 64 Gray Wool, 4 Purple Dye using 1 Charcoal
 
-	64 Yellow Wool for 64 Gray Wool, 4 Dandelion Yellow
+	64 Yellow Wool for 64 Gray Wool, 4 Dandelion Yellow using 1 Charcoal
 
-	64 Black Wool for 64 Gray Wool, 4 Ink Sack
+	64 Black Wool for 64 Gray Wool, 4 Ink Sack using 1 Charcoal
 
-	64 Magenta Wool for 64 Gray Wool, 4 Magenta Dye
+	64 Magenta Wool for 64 Gray Wool, 4 Magenta Dye using 1 Charcoal
 
-	64 Pink Wool for 64 Gray Wool, 4 Pink Dye
+	64 Pink Wool for 64 Gray Wool, 4 Pink Dye using 1 Charcoal
 
-	64 Cyan Wool for 64 Gray Wool, 4 Cyan Dye
+	64 Cyan Wool for 64 Gray Wool, 4 Cyan Dye using 1 Charcoal
 
-	64 Orange Wool for 64 Gray Wool, 4 Orange Dye
+	64 Orange Wool for 64 Gray Wool, 4 Orange Dye using 1 Charcoal
 
-	64 Green Wool for 64 Gray Wool, 4 Cactus Green
+	64 Green Wool for 64 Gray Wool, 4 Cactus Green using 1 Charcoal
 
-	64 White Wool for 64 Gray Wool, 4 Bone Meal
+	64 White Wool for 64 Gray Wool, 4 Bone Meal using 1 Charcoal
 
-	64 Light Gray Wool for 64 Gray Wool, 4 Light Gray Dye
+	64 Light Gray Wool for 64 Gray Wool, 4 Light Gray Dye using 1 Charcoal
 
-	64 Light Blue Wool for 64 Gray Wool, 4 Light Blue Dye
+	64 Light Blue Wool for 64 Gray Wool, 4 Light Blue Dye using 1 Charcoal
 
-	64 Red Wool for 64 Gray Wool, 4 Rose Red
+	64 Red Wool for 64 Gray Wool, 4 Rose Red using 1 Charcoal
 
-	64 Lime Wool for 64 Gray Wool, 4 Lime Dye
+	64 Lime Wool for 64 Gray Wool, 4 Lime Dye using 1 Charcoal
 
-**Light Gray Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Light Gray Wool
+**Light Gray Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Light Gray Wool
 
-	64 Blue Wool for 64 Light Gray Wool, 4 Lapis Lazuli
+	64 Blue Wool for 64 Light Gray Wool, 4 Lapis Lazuli using 1 Charcoal
 
-	64 Gray Wool for 64 Light Gray Wool, 4 Gray Dye
+	64 Gray Wool for 64 Light Gray Wool, 4 Gray Dye using 1 Charcoal
 
-	64 Brown Wool for 64 Light Gray Wool, 4 Cocoa
+	64 Brown Wool for 64 Light Gray Wool, 4 Cocoa using 1 Charcoal
 
-	64 Purple Wool for 64 Light Gray Wool, 4 Purple Dye
+	64 Purple Wool for 64 Light Gray Wool, 4 Purple Dye using 1 Charcoal
 
-	64 Yellow Wool for 64 Light Gray Wool, 4 Dandelion Yellow
+	64 Yellow Wool for 64 Light Gray Wool, 4 Dandelion Yellow using 1 Charcoal
 
-	64 Black Wool for 64 Light Gray Wool, 4 Ink Sack
+	64 Black Wool for 64 Light Gray Wool, 4 Ink Sack using 1 Charcoal
 
-	64 Magenta Wool for 64 Light Gray Wool, 4 Magenta Dye
+	64 Magenta Wool for 64 Light Gray Wool, 4 Magenta Dye using 1 Charcoal
 
-	64 Pink Wool for 64 Light Gray Wool, 4 Pink Dye
+	64 Pink Wool for 64 Light Gray Wool, 4 Pink Dye using 1 Charcoal
 
-	64 Cyan Wool for 64 Light Gray Wool, 4 Cyan Dye
+	64 Cyan Wool for 64 Light Gray Wool, 4 Cyan Dye using 1 Charcoal
 
-	64 Orange Wool for 64 Light Gray Wool, 4 Orange Dye
+	64 Orange Wool for 64 Light Gray Wool, 4 Orange Dye using 1 Charcoal
 
-	64 Green Wool for 64 Light Gray Wool, 4 Cactus Green
+	64 Green Wool for 64 Light Gray Wool, 4 Cactus Green using 1 Charcoal
 
-	64 White Wool for 64 Light Gray Wool, 4 Bone Meal
+	64 White Wool for 64 Light Gray Wool, 4 Bone Meal using 1 Charcoal
 
-	64 Light Blue Wool for 64 Light Gray Wool, 4 Light Blue Dye
+	64 Light Blue Wool for 64 Light Gray Wool, 4 Light Blue Dye using 1 Charcoal
 
-	64 Red Wool for 64 Light Gray Wool, 4 Rose Red
+	64 Red Wool for 64 Light Gray Wool, 4 Rose Red using 1 Charcoal
 
-	64 Lime Wool for 64 Light Gray Wool, 4 Lime Dye
+	64 Lime Wool for 64 Light Gray Wool, 4 Lime Dye using 1 Charcoal
 
-**Pink Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 Pink Wool
+**Pink Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Pink Wool
 
-	64 Blue Wool for 64 Pink Wool, 4 Lapis Lazuli
+	64 Blue Wool for 64 Pink Wool, 4 Lapis Lazuli using 1 Charcoal
 
-	64 Gray Wool for 64 Pink Wool, 4 Gray Dye
+	64 Gray Wool for 64 Pink Wool, 4 Gray Dye using 1 Charcoal
 
-	64 Brown Wool for 64 Pink Wool, 4 Cocoa
+	64 Brown Wool for 64 Pink Wool, 4 Cocoa using 1 Charcoal
 
-	64 Purple Wool for 64 Pink Wool, 4 Purple Dye
+	64 Purple Wool for 64 Pink Wool, 4 Purple Dye using 1 Charcoal
 
-	64 Yellow Wool for 64 Pink Wool, 4 Dandelion Yellow
+	64 Yellow Wool for 64 Pink Wool, 4 Dandelion Yellow using 1 Charcoal
 
-	64 Black Wool for 64 Pink Wool, 4 Ink Sack
+	64 Black Wool for 64 Pink Wool, 4 Ink Sack using 1 Charcoal
 
-	64 Magenta Wool for 64 Pink Wool, 4 Magenta Dye
+	64 Magenta Wool for 64 Pink Wool, 4 Magenta Dye using 1 Charcoal
 
-	64 Cyan Wool for 64 Pink Wool, 4 Cyan Dye
+	64 Cyan Wool for 64 Pink Wool, 4 Cyan Dye using 1 Charcoal
 
-	64 Orange Wool for 64 Pink Wool, 4 Orange Dye
+	64 Orange Wool for 64 Pink Wool, 4 Orange Dye using 1 Charcoal
 
-	64 Green Wool for 64 Pink Wool, 4 Cactus Green
+	64 Green Wool for 64 Pink Wool, 4 Cactus Green using 1 Charcoal
 
-	64 White Wool for 64 Pink Wool, 4 Bone Meal
+	64 White Wool for 64 Pink Wool, 4 Bone Meal using 1 Charcoal
 
-	64 Light Gray Wool for 64 Pink Wool, 4 Light Gray Dye
+	64 Light Gray Wool for 64 Pink Wool, 4 Light Gray Dye using 1 Charcoal
 
-	64 Light Blue Wool for 64 Pink Wool, 4 Light Blue Dye
+	64 Light Blue Wool for 64 Pink Wool, 4 Light Blue Dye using 1 Charcoal
 
-	64 Red Wool for 64 Pink Wool, 4 Rose Red
+	64 Red Wool for 64 Pink Wool, 4 Rose Red using 1 Charcoal
 
-	64 Lime Wool for 64 Pink Wool, 4 Lime Dye
+	64 Lime Wool for 64 Pink Wool, 4 Lime Dye using 1 Charcoal
 
-**White Wool Processing** - 2 Lapis Lazuli - 2 Gray Dye - 2 Cocoa - 2 Purple Dye - 2 Dandelion Yellow - 2 Ink Sack - 2 Magenta Dye - 2 Pink Dye - 2 Cyan Dye - 2 Orange Dye - 2 Cactus Green - 2 Bone Meal - 2 Light Gray Dye - 2 Light Blue Dye - 2 Rose Red - 2 Lime Dye - 20 White Wool
+**White Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 White Wool
 
-	64 Blue Wool for 64 White Wool, 4 Lapis Lazuli
+	64 Blue Wool for 64 White Wool, 4 Lapis Lazuli using 1 Charcoal
 
-	64 Gray Wool for 64 White Wool, 4 Gray Dye
+	64 Gray Wool for 64 White Wool, 4 Gray Dye using 1 Charcoal
 
-	64 Brown Wool for 64 White Wool, 4 Cocoa
+	64 Brown Wool for 64 White Wool, 4 Cocoa using 1 Charcoal
 
-	64 Purple Wool for 64 White Wool, 4 Purple Dye
+	64 Purple Wool for 64 White Wool, 4 Purple Dye using 1 Charcoal
 
-	64 Yellow Wool for 64 White Wool, 4 Dandelion Yellow
+	64 Yellow Wool for 64 White Wool, 4 Dandelion Yellow using 1 Charcoal
 
-	64 Black Wool for 64 White Wool, 4 Ink Sack
+	64 Black Wool for 64 White Wool, 4 Ink Sack using 1 Charcoal
 
-	64 Magenta Wool for 64 White Wool, 4 Magenta Dye
+	64 Magenta Wool for 64 White Wool, 4 Magenta Dye using 1 Charcoal
 
-	64 Pink Wool for 64 White Wool, 4 Pink Dye
+	64 Pink Wool for 64 White Wool, 4 Pink Dye using 1 Charcoal
 
-	64 Cyan Wool for 64 White Wool, 4 Cyan Dye
+	64 Cyan Wool for 64 White Wool, 4 Cyan Dye using 1 Charcoal
 
-	64 Orange Wool for 64 White Wool, 4 Orange Dye
+	64 Orange Wool for 64 White Wool, 4 Orange Dye using 1 Charcoal
 
-	64 Green Wool for 64 White Wool, 4 Cactus Green
+	64 Green Wool for 64 White Wool, 4 Cactus Green using 1 Charcoal
 
-	64 Light Gray Wool for 64 White Wool, 4 Light Gray Dye
+	64 Light Gray Wool for 64 White Wool, 4 Light Gray Dye using 1 Charcoal
 
-	64 Light Blue Wool for 64 White Wool, 4 Light Blue Dye
+	64 Light Blue Wool for 64 White Wool, 4 Light Blue Dye using 1 Charcoal
 
-	64 Red Wool for 64 White Wool, 4 Rose Red
+	64 Red Wool for 64 White Wool, 4 Rose Red using 1 Charcoal
 
-	64 Lime Wool for 64 White Wool, 4 Lime Dye
+	64 Lime Wool for 64 White Wool, 4 Lime Dye using 1 Charcoal
