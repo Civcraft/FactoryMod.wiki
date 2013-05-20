@@ -69,11 +69,6 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 -  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
 
-
-##Factory List
-
--  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
-
 -  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wiki#smelting)
 
 -  [Food](https://github.com/gmlaxfanatic/FactoryMod/wiki#food)
