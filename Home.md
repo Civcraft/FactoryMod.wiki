@@ -31,7 +31,7 @@ A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/Fa
 
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
-1.  Place a furnace, crafting table and chest in a line like above.
+1.  Place a furnace, crafting table and chest in a line like above (the chest and furnace positions may be switched).
 2.  Insert the **exact** amount of materials required for the factory into the chest, shown in [the factory list](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list).
 3.  Use left click the crafting table while holding the **stick**. By poking it you have created a factory.
 4.  Left click on the crafting table with a stick to cycle through the recipes available to the factory.
