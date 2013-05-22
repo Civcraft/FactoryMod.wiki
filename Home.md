@@ -23,7 +23,8 @@ A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/Fa
 1.  There are efficient factories for all iron, gold and diamond tools and armor. Gold factories produce items with unbreaking III and a variety of other enchantments of a more utilitarian variety, search [the config](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) for detailed information.
 1.  There is an efficient factory for crafted foods and one for cooked meat.
 1.  There are factories for the efficient dyeing of natural wool colors.
-(https://github.com/gmlaxfanatic/FactoryMod/wiki#factories) for more details.
+
+[Click here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories) for more details.
 
 ##Tutorial
 
