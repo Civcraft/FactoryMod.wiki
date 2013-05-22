@@ -24,7 +24,7 @@ A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/Fa
 1.  There is an efficient factory for crafted foods and one for cooked meat.
 1.  There are factories for the efficient dyeing of natural wool colors.
 
-[Click here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories) for more details.
+[Click here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for more details.
 
 ##Tutorial
 
