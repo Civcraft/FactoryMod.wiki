@@ -84,23 +84,23 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 	64 Exp Bottle for 64 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 64 Rotten Flesh, 32 Red Mushroom, 48 Vine, 128 Bread, 128 Grilled Pork using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 64 Nether Warts, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 64 Vine, 128 Baked Potato, 128 Cooked Chicken using 1 Charcoal
+	64 Exp Bottle for 64 Glass Bottle, 64 Nether Wart, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 64 Vine, 128 Baked Potato, 128 Cooked Chicken using 1 Charcoal
 
 	64 Exp Bottle for 64 Glass Bottle, 512 Wheat, 32 Cocoa, 128 Pumpkin, 256 Cactus, 16 Red Rose, 64 Spider Eye, 128 Grass, 16 Cooked Fish using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 128 Nether Warts, 128 Pumpkin, 192 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 128 Grass, 512 Cookie, 128 Cooked Beef using 1 Charcoal
+	64 Exp Bottle for 64 Glass Bottle, 128 Nether Wart, 128 Pumpkin, 192 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 128 Grass, 512 Cookie, 128 Cooked Beef using 1 Charcoal
 
 **Iron Cauldron** - 200 Iron Ingot
 
 	32 Exp Bottle for 32 Glass Bottle, 128 Carrot, 128 Cocoa, 64 Pumpkin, 384 Cactus, 64 Bread, 128 Cooked Beef using 1 Charcoal
 
-	32 Exp Bottle for 32 Glass Bottle, 128 Nether Warts, 32 Melon, 192 Sugar Cane, 256 Cookie, 64 Baked Potato, 128 Grilled Pork using 1 Charcoal
+	32 Exp Bottle for 32 Glass Bottle, 128 Nether Wart, 32 Melon, 192 Sugar Cane, 256 Cookie, 64 Baked Potato, 128 Grilled Pork using 1 Charcoal
 
 **Wood Cauldron** - 1024 Stick
 
 	14 Exp Bottle for 14 Glass Bottle, 1280 Wheat using 1 Charcoal
 
-	7 Exp Bottle for 7 Glass Bottle, 1280 Nether Warts using 1 Charcoal
+	7 Exp Bottle for 7 Glass Bottle, 1280 Nether Wart using 1 Charcoal
 
 	24 Exp Bottle for 24 Glass Bottle, 1280 Baked Potato using 1 Charcoal
 
@@ -110,47 +110,47 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 **Charcoal Burner** - 300 Charcoal
 
-	342 Charcoal for 256 Oak Wood using 24 Charcoal
+	342 Charcoal for 256 Oak Wood using 12 Charcoal
 
-	342 Charcoal for 256 Spruce Wood using 24 Charcoal
+	342 Charcoal for 256 Spruce Wood using 12 Charcoal
 
-	342 Charcoal for 256 Birch Wood using 24 Charcoal
+	342 Charcoal for 256 Birch Wood using 12 Charcoal
 
-	342 Charcoal for 256 Jungle Wood using 24 Charcoal
+	342 Charcoal for 256 Jungle Wood using 12 Charcoal
 
 **Ore Smelter** - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond
 
-	384 Coal for 128 Coal Ore using 12 Charcoal
+	384 Coal for 128 Coal Ore using 6 Charcoal
 
-	224 Iron Ingot for 128 Iron Ore using 12 Charcoal
+	224 Iron Ingot for 128 Iron Ore using 6 Charcoal
 
-	112 Gold Ingot for 64 Gold Ore using 6 Charcoal
+	112 Gold Ingot for 64 Gold Ore using 3 Charcoal
 
-	48 Diamond for 16 Diamond Ore using 1 Charcoal
+	48 Diamond for 16 Diamond Ore using 0 Charcoal
 
 **Stone Smelter** - 2048 Stone
 
-	854 Stone for 640 Cobblestone using 120 Charcoal
+	854 Stone for 640 Cobblestone using 60 Charcoal
 
 ###Food
 
 **Bakery** - 512 Baked Potato, 1024 Cookie, 256 Bread
 
-	384 Baked Potato for 192 Potato using 24 Charcoal
+	384 Baked Potato for 192 Potato using 12 Charcoal
 
-	2048 Cookie for 256 Wheat, 128 Cocoa using 24 Charcoal
+	2048 Cookie for 256 Wheat, 128 Cocoa using 12 Charcoal
 
-	256 Bread for 384 Wheat using 24 Charcoal
+	256 Bread for 384 Wheat using 12 Charcoal
 
 **Bakery** - 192 Cooked Chicken, 16 Cooked Fish, 160 Grilled Pork, 64 Cooked Beef
 
-	128 Cooked Chicken for 64 Raw Chicken using 6 Charcoal
+	128 Cooked Chicken for 64 Raw Chicken using 3 Charcoal
 
-	128 Cooked Fish for 64 Raw Fish using 6 Charcoal
+	128 Cooked Fish for 64 Raw Fish using 3 Charcoal
 
-	128 Grilled Pork for 64 Pork using 6 Charcoal
+	128 Grilled Pork for 64 Pork using 3 Charcoal
 
-	128 Cooked Beef for 64 Raw Beef using 6 Charcoal
+	128 Cooked Beef for 64 Raw Beef using 3 Charcoal
 
 ###Equipment
 
