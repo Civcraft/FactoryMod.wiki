@@ -51,6 +51,8 @@ A factory requires fuel to be placed in its furnace before it can run. Each fact
 When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory much be broken and replaced with blocks reinforced by you, this in effect transfers ownership of the factory.
 ###Factory Repair and Removal
 Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory becomes nonfunctional and will be removed in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (currently repairing a factory from 0-100% costs 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block is replaced and the factory repaired within 14 days or it will be removed.
+###Redstone Control of Factories
+Factories can be setup so that they can be controlled via a redstone input, [see this page for more information](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
 
 ## Recipes
 ### Inputs
