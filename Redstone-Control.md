@@ -8,7 +8,7 @@ Normally, factories are insensitive to redstone and can only be activated by a p
 
 ## Activating the factory with redstone
 
-Once the right materials are in the factory for the current recipe, it can be started by activating any redstone wire, lever, or button adjacent to the furnace. Due to some fiddly redstone mechanics, repeaters and comparators don't work at present.
+Once the right materials are in the factory for the current recipe, it can be started by activating any redstone wire, lever, or button adjacent to the furnace. Due to some fiddly redstone mechanics, repeaters, comparators and direct redstone torches don't work at present.
 
 ![Using redstone to turn on factory](http://mcfiles.e4u1.net/rsfactorymod/2013-05-31_16.37.57.png)
 
