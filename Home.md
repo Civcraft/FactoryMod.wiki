@@ -65,6 +65,9 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 Vanilla crafting recipes can be disabled and new crafting recipes can be enabled via the config file. Currently double stone slab blocks and Exp Bottle to emerald recipes are enabled.
 
+## Redstone Control
+
+Factories can be controlled with redstone. See [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
 
 ##Factory List
 
