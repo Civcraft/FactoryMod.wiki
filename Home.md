@@ -72,6 +72,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 Factories can be controlled with redstone. See [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
 
+
 ##Factory List
 
 -  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
@@ -82,7 +83,7 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 -  [Equipment](https://github.com/gmlaxfanatic/FactoryMod/wiki#equipment)
 
--  [Wool](https://github.com/gmlaxfanatic/FactoryMod/wiki#wool)
+-  [Items](https://github.com/gmlaxfanatic/FactoryMod/wiki#items)
 
 ###Enchanting
 
@@ -124,15 +125,27 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 	342 Charcoal for 256 Jungle Wood using 12 Charcoal
 
+**Glass Smelter** - 2048 Sand, 256 Charcoal
+
+	768 Glass for 256 Sand using 24 Charcoal
+
 **Ore Smelter** - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond
 
 	384 Coal for 128 Coal Ore using 6 Charcoal
 
 	224 Iron Ingot for 128 Iron Ore using 6 Charcoal
 
-	112 Gold Ingot for 64 Gold Ore using 3 Charcoal
+	224 Gold Ingot for 32 Gold Ore using 2 Charcoal
 
-	48 Diamond for 16 Diamond Ore using 0 Charcoal
+	48 Diamond for 16 Diamond Ore using 1 Charcoal
+
+**Fancy Stone Brick Smelter** - 512 Stone Brick, 256 Lapis Lazuli
+
+	64 Cracked Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Flint using 32 Charcoal
+
+	64 Mossy Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Vine using 32 Charcoal
+
+	64 Chiseled Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Gravel using 32 Charcoal
 
 **Stone Smelter** - 2048 Stone
 
@@ -268,7 +281,7 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 	15 Iron Sword for 10 Iron Ingot using 1 Charcoal
 
-###Wool
+###Items
 
 **Black Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Black Wool
 
@@ -429,6 +442,12 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 	64 Red Wool for 64 Pink Wool, 4 Rose Red using 1 Charcoal
 
 	64 Lime Wool for 64 Pink Wool, 4 Lime Dye using 1 Charcoal
+
+**Rail Factory** - 256 Iron Ingot, 96 Stick, 192 Gold Ingot, 32 Redstone
+
+	528 Rail for 128 Iron Ingot, 32 Stick using 1 Charcoal
+
+	102 Powered Rail for 64 Gold Ingot, 10 Redstone, 10 Stick using 1 Charcoal
 
 **White Wool Processing** - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 White Wool
 
