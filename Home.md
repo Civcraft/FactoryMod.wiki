@@ -73,6 +73,7 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 Factories can be controlled with redstone. See [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
 
 
+
 ##Factory List
 
 -  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
@@ -115,15 +116,17 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 ###Smelting
 
-**Charcoal Burner** - 300 Charcoal
+**Charcoal Burner** - 600 Charcoal
 
-	342 Charcoal for 256 Oak Wood using 12 Charcoal
+	512 Charcoal for 256 Oak Wood using 12 Charcoal
 
-	342 Charcoal for 256 Spruce Wood using 12 Charcoal
+	512 Charcoal for 256 Spruce Wood using 12 Charcoal
 
-	342 Charcoal for 256 Birch Wood using 12 Charcoal
+	512 Charcoal for 256 Birch Wood using 12 Charcoal
 
-	342 Charcoal for 256 Jungle Wood using 12 Charcoal
+	512 Charcoal for 256 Jungle Wood using 12 Charcoal
+
+	512 Charcoal for 256 Coal using 12 Charcoal
 
 **Glass Smelter** - 2048 Sand, 256 Charcoal
 
@@ -149,7 +152,7 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 **Stone Smelter** - 2048 Stone
 
-	854 Stone for 640 Cobblestone using 60 Charcoal
+	854 Stone for 640 Cobblestone using 40 Charcoal
 
 ###Food
 
@@ -175,111 +178,111 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 **Diamond Axe Smithy** - 64 Diamond
 
-	30 Diamond Axe for 15 Diamond using 1 Charcoal
+	30 Diamond Axe for 15 Diamond using 8 Charcoal
 
 **Diamond Boots Smithy** - 160 Diamond
 
-	15 Diamond Boots for 20 Diamond using 1 Charcoal
+	15 Diamond Boots for 20 Diamond using 10 Charcoal
 
 **Diamond Chestplate Smithy** - 320 Diamond
 
-	15 Diamond Chestplate for 40 Diamond using 1 Charcoal
+	15 Diamond Chestplate for 40 Diamond using 20 Charcoal
 
 **Diamond Helmet Smithy** - 192 Diamond
 
-	15 Diamond Helmet for 25 Diamond using 1 Charcoal
+	15 Diamond Helmet for 25 Diamond using 13 Charcoal
 
 **Diamond Hoe Smithy** - 32 Diamond
 
-	30 Diamond Hoe for 10 Diamond using 1 Charcoal
+	30 Diamond Hoe for 10 Diamond using 5 Charcoal
 
 **Diamond Leggings Smithy** - 256 Diamond
 
-	15 Diamond Leggings for 35 Diamond using 1 Charcoal
+	15 Diamond Leggings for 35 Diamond using 18 Charcoal
 
 **Diamond Pickaxe Smithy** - 96 Diamond
 
-	15 Diamond Pickaxe for 15 Diamond using 1 Charcoal
+	15 Diamond Pickaxe for 15 Diamond using 8 Charcoal
 
 **Diamond Spade Smithy** - 48 Diamond
 
-	15 Diamond Spade for 5 Diamond using 1 Charcoal
+	15 Diamond Spade for 5 Diamond using 3 Charcoal
 
 **Diamond Sword Smithy** - 80 Diamond
 
-	15 Diamond Sword for 10 Diamond using 1 Charcoal
+	15 Diamond Sword for 10 Diamond using 5 Charcoal
 
 **Gold Axe Smithy** - 64 Gold Ingot
 
-	30 Gold Axe for 15 Gold Ingot using 1 Charcoal
+	30 Gold Axe for 15 Gold Ingot using 8 Charcoal
 
 **Gold Boots Smithy** - 160 Gold Ingot
 
-	15 Gold Boots for 20 Gold Ingot using 1 Charcoal
+	15 Gold Boots for 20 Gold Ingot using 10 Charcoal
 
 **Gold Chestplate Smithy** - 320 Gold Ingot
 
-	15 Gold Chestplate for 40 Gold Ingot using 1 Charcoal
+	15 Gold Chestplate for 40 Gold Ingot using 20 Charcoal
 
 **Gold Helmet Smithy** - 192 Gold Ingot
 
-	15 Gold Helmet for 25 Gold Ingot using 1 Charcoal
+	15 Gold Helmet for 25 Gold Ingot using 13 Charcoal
 
 **Gold Hoe Smithy** - 32 Gold Ingot
 
-	30 Gold Hoe for 10 Gold Ingot using 1 Charcoal
+	30 Gold Hoe for 10 Gold Ingot using 5 Charcoal
 
 **Gold Leggings Smithy** - 256 Gold Ingot
 
-	15 Gold Leggings for 35 Gold Ingot using 1 Charcoal
+	15 Gold Leggings for 35 Gold Ingot using 18 Charcoal
 
 **Gold Pickaxe Smithy** - 96 Gold Ingot
 
-	15 Gold Pickaxe for 15 Gold Ingot using 1 Charcoal
+	15 Gold Pickaxe for 15 Gold Ingot using 8 Charcoal
 
 **Gold Spade Smithy** - 48 Gold Ingot
 
-	15 Gold Spade for 5 Gold Ingot using 1 Charcoal
+	15 Gold Spade for 5 Gold Ingot using 3 Charcoal
 
 **Gold Sword Smithy** - 80 Gold Ingot
 
-	15 Gold Sword for 10 Gold Ingot using 1 Charcoal
+	15 Gold Sword for 10 Gold Ingot using 5 Charcoal
 
 **Iron Axe Smithy** - 64 Iron Ingot
 
-	30 Iron Axe for 15 Iron Ingot using 1 Charcoal
+	30 Iron Axe for 15 Iron Ingot using 8 Charcoal
 
 **Iron Boots Smithy** - 160 Iron Ingot
 
-	15 Iron Boots for 20 Iron Ingot using 1 Charcoal
+	15 Iron Boots for 20 Iron Ingot using 10 Charcoal
 
 **Iron Chestplate Smithy** - 320 Iron Ingot
 
-	15 Iron Chestplate for 40 Iron Ingot using 1 Charcoal
+	15 Iron Chestplate for 40 Iron Ingot using 20 Charcoal
 
 **Iron Helmet Smithy** - 192 Iron Ingot
 
-	15 Iron Helmet for 25 Iron Ingot using 1 Charcoal
+	15 Iron Helmet for 25 Iron Ingot using 13 Charcoal
 
 **Iron Hoe Smithy** - 32 Iron Ingot
 
-	30 Iron Hoe for 10 Iron Ingot using 1 Charcoal
+	30 Iron Hoe for 10 Iron Ingot using 5 Charcoal
 
 **Iron Leggings Smithy** - 256 Iron Ingot
 
-	15 Iron Leggings for 35 Iron Ingot using 1 Charcoal
+	15 Iron Leggings for 35 Iron Ingot using 18 Charcoal
 
 **Iron Pickaxe Smithy** - 96 Iron Ingot
 
-	15 Iron Pickaxe for 15 Iron Ingot using 1 Charcoal
+	15 Iron Pickaxe for 15 Iron Ingot using 8 Charcoal
 
 **Iron Spade Smithy** - 48 Iron Ingot
 
-	15 Iron Spade for 5 Iron Ingot using 1 Charcoal
+	15 Iron Spade for 5 Iron Ingot using 3 Charcoal
 
 **Iron Sword Smithy** - 80 Iron Ingot
 
-	15 Iron Sword for 10 Iron Ingot using 1 Charcoal
+	15 Iron Sword for 10 Iron Ingot using 5 Charcoal
 
 ###Items
 
