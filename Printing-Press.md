@@ -16,7 +16,7 @@ Instead of configurable recipes, the printing press has a series of modes fixed 
 
 ## Setting plates
 
-The first step to printing anything is to create a set of plates. You do this by putting your source book in the chest. Hitting the chest with a stick will tell you the cost - by default 2 iron ingots per page in the book. You run the factory to create the plates.
+The first step to printing anything is to create a set of plates. You do this by putting your source book in the chest and choosing the "Set plates" mode. Hitting the chest with a stick will then tell you the cost - by default 2 iron ingots per page in the book. You run the factory to create the plates.
 
 Plates appear as a book, but the lore will contain "Printing plates #XXXX", where XXXX is a random number. Plates must be put in the press before you can print. Once made, you can use the plates to print.
 
