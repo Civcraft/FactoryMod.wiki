@@ -42,6 +42,6 @@ The pamphlets are simplest, by default only taking 16 paper and 2 ink per 24 pam
 
 ### Security notes
 
-Security notes are similar to pamphlets take extra materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per lot of 24. These have a watermark on them, shown by the plate number in the lore. Since plate numbers cannot be chosen, but are randomly selected, you cannot copy a security note without producing thousands of plates until you happen on the same number by chance. You need the original, uncopyable plates to produce copies of a note.
+Security notes are similar to pamphlets but take extra materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per lot of 24. These have a watermark on them, shown by the plate number in the lore. Since plate numbers cannot be chosen, but are randomly selected, you cannot copy a security note without producing thousands of plates until you happen on the same number by chance. You need the original, uncopyable plates to produce copies of a note.
 
 These could be used for tickets, currency, bearer bonds, or any other application where copy-resistance is important.
