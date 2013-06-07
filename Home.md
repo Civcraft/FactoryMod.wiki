@@ -74,6 +74,7 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 
 
+
 ##Factory List
 
 -  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
@@ -90,29 +91,37 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 **Diamond Cauldron** - 50 Diamond
 
-	64 Exp Bottle for 64 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 64 Rotten Flesh, 32 Red Mushroom, 48 Vine, 128 Bread, 128 Grilled Pork using 1 Charcoal
+	384 Exp Bottle for 384 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 64 Rotten Flesh, 32 Red Mushroom, 32 Vine, 128 Bread, 32 Grilled Pork using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 64 Nether Wart, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 64 Vine, 128 Baked Potato, 128 Cooked Chicken using 1 Charcoal
+	384 Exp Bottle for 384 Glass Bottle, 64 Nether Wart, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 32 Rotten Flesh, 64 Brown Mushroom, 32 Vine, 256 Baked Potato, 32 Cooked Chicken using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 512 Wheat, 32 Cocoa, 128 Pumpkin, 256 Cactus, 16 Red Rose, 64 Spider Eye, 128 Grass, 16 Cooked Fish using 1 Charcoal
+	384 Exp Bottle for 384 Glass Bottle, 196 Wheat, 16 Cocoa, 128 Pumpkin, 256 Cactus, 8 Red Rose, 32 Spider Eye, 64 Grass, 2 Cooked Fish using 1 Charcoal
 
-	64 Exp Bottle for 64 Glass Bottle, 128 Nether Wart, 128 Pumpkin, 192 Sugar Cane, 16 Yellow Flower, 64 Spider Eye, 64 Brown Mushroom, 128 Grass, 512 Cookie, 128 Cooked Beef using 1 Charcoal
+	384 Exp Bottle for 384 Glass Bottle, 128 Nether Wart, 128 Pumpkin, 128 Sugar Cane, 8 Yellow Flower, 32 Spider Eye, 16 Brown Mushroom, 64 Grass, 512 Cookie, 32 Cooked Beef using 1 Charcoal
 
 **Iron Cauldron** - 200 Iron Ingot
 
-	32 Exp Bottle for 32 Glass Bottle, 128 Carrot, 128 Cocoa, 64 Pumpkin, 384 Cactus, 64 Bread, 128 Cooked Beef using 1 Charcoal
+	70 Exp Bottle for 70 Glass Bottle, 256 Carrot, 256 Cactus, 64 Pumpkin, 256 Bread using 1 Charcoal
 
-	32 Exp Bottle for 32 Glass Bottle, 128 Nether Wart, 32 Melon, 192 Sugar Cane, 256 Cookie, 64 Baked Potato, 128 Grilled Pork using 1 Charcoal
+	26 Exp Bottle for 26 Glass Bottle, 256 Carrot, 256 Nether Wart, 64 Baked Potato, 256 Bread using 1 Charcoal
+
+	83 Exp Bottle for 83 Glass Bottle, 128 Carrot, 64 Cocoa, 64 Pumpkin, 64 Cactus, 64 Bread, 32 Cooked Beef using 1 Charcoal
+
+	83 Exp Bottle for 83 Glass Bottle, 64 Nether Wart, 256 Melon, 64 Sugar Cane, 128 Cookie, 32 Baked Potato, 32 Grilled Pork using 1 Charcoal
 
 **Wood Cauldron** - 1024 Stick
 
-	14 Exp Bottle for 14 Glass Bottle, 1280 Wheat using 1 Charcoal
+	64 Exp Bottle for 64 Glass Bottle, 1280 Wheat using 1 Charcoal
 
-	7 Exp Bottle for 7 Glass Bottle, 1280 Nether Wart using 1 Charcoal
+	20 Exp Bottle for 20 Glass Bottle, 1280 Nether Wart using 1 Charcoal
 
-	24 Exp Bottle for 24 Glass Bottle, 1280 Baked Potato using 1 Charcoal
+	20 Exp Bottle for 20 Glass Bottle, 1280 Baked Potato using 1 Charcoal
 
-	6 Exp Bottle for 6 Glass Bottle, 1280 Cookie using 1 Charcoal
+	16 Exp Bottle for 16 Glass Bottle, 1280 Cookie using 1 Charcoal
+
+	28 Exp Bottle for 28 Glass Bottle, 1280 Carrot using 1 Charcoal
+
+	64 Exp Bottle for 64 Glass Bottle, 1280 Cookie using 1 Charcoal
 
 ###Smelting
 
