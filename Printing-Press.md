@@ -1,0 +1,47 @@
+**This is about a yet-to-be released feature. Don't expect it on Civcraft yet.**
+
+## Purpose
+
+The printing press is used for duplicating books and printing a couple of other types of pages.
+
+## Construction
+
+The printing press in set out and constructed in exactly the same way as the production factories.
+
+The default cost is 100 iron blocks. These should be placed in the chest and the central block hit with a stick, as normal.
+
+## Recipes
+
+Instead of configurable recipes, the printing press has a series of modes fixed in the code. The costs are configurable, but the tasks themselves produce different outputs depending on what you feed in. Hit the central block with a stick to cycle through the modes.
+
+## Setting plates
+
+The first step to printing anything is to create a set of plates. You do this by putting your source book in the chest. Hitting the chest with a stick will tell you the cost - by default 2 iron ingots per page in the book. You run the factory to create the plates.
+
+Plates appear as a book, but the lore will contain "Printing plates #XXXX", where XXXX is a random number. Plates must be put in the press before you can print. Once made, you can use the plates to print.
+
+## Printing
+
+There are three print modes - books, pamphlets and security notes.
+
+Unlike the production factories, the printing press doesn't have a fixed lot size. It will try to take paper (in lots of 16) and other materials (in proportion to paper) every few seconds, and has a continuous line of production. After a period of time (about 1 minute by default), the results will begin to emerge. This continuous production line is most fuel and material efficient when run for a long period of time.
+
+The press will shut itself off when it runs out of materials and no pages are still making their way through it. When the machine shuts off, any materials already taken are lost. To get the most efficiency in stopping it, take the paper out of the chest and wait for pages already in the press to emerge.
+
+The feed for paper and ink and ink is rather inflexible. if it has paper and ink in the feed and not enough other materials (leather for bindings, gold nuggets and cactus green for security notes) it may waste them, so be careful not to lose a few stacks of paper because you ran out of something else!
+
+Above all, do not remove or change the plates while running. The press will shut off, and all half-finished pages in the machine will be lost.
+
+### Books
+
+Books will be duplicates of the original, with a default cost of 16 paper + 2 ink sacks per 16 pages and 1 leather per book (binding). Books have the original title, author and content of the source book.
+
+### Pamphlets
+
+The pamphlets are simplest, by default only taking 16 paper and 2 ink per 24 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book.
+
+### Security notes
+
+Security notes are similar to pamphlets take extra materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per lot of 24. These have a watermark on them, shown by the plate number in the lore. Since plate numbers cannot be chosen, but are randomly selected, you cannot copy a security note without producing thousands of plates until you happen on the same number by chance. You need the original, uncopyable plates to produce copies of a note.
+
+These could be used for tickets, currency, bearer bonds, or any other application where copy-resistance is important.
