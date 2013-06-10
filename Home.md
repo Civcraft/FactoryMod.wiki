@@ -4,7 +4,7 @@
 1.  [Description of a Factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories)
 1.  [Description of a Recipe](https://github.com/gmlaxfanatic/FactoryMod/wiki#recipes)
 1.  [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki#redstone-control)
-1.  [Printing Presses](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press)
+1.  [Printing Presses](https://github.com/gmlaxfanatic/FactoryMod/wiki#printing-presses)
 1.  [List of Current Factories and Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list)
 
 ##What is FactoyMod?
