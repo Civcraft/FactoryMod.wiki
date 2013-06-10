@@ -4,7 +4,7 @@
 
 ## Purpose
 
-The printing press is used for duplicating books and printing a couple of other types of pages.
+The printing press is used for duplicating books and printing pamphlets and watermarked notes.
 
 ## Construction
 
