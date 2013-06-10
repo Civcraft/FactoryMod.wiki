@@ -1,5 +1,7 @@
 **This is about a yet-to-be released feature. Don't expect it on Civcraft yet.**
 
+**Screenshots reflect old costs. Take instructions from the text.**
+
 ## Purpose
 
 The printing press is used for duplicating books and printing a couple of other types of pages.
@@ -8,17 +10,42 @@ The printing press is used for duplicating books and printing a couple of other 
 
 The printing press in set out and constructed in exactly the same way as the production factories.
 
-The default cost is 100 iron blocks. These should be placed in the chest and the central block hit with a stick, as normal.
+![Factory setup](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.22.png)
+
+The default cost is 100 iron blocks. These should be placed in the chest.
+
+![100 iron blocks](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.29.png)
+
+Hit the central block with a stick:
+
+![Press created!](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.34.png)
 
 ## Recipes
+
+To do anything, the press needs to be fuelled with charcoal in the furnace.
+
+![Charcoal fuel in the furnace](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.41.png)
 
 Instead of configurable recipes, the printing press has a series of modes fixed in the code. The costs are configurable, but the tasks themselves produce different outputs depending on what you feed in. Hit the central block with a stick to cycle through the modes.
 
 ## Setting plates
 
-The first step to printing anything is to create a set of plates. You do this by putting your source book in the chest and choosing the "Set plates" mode. Hitting the chest with a stick will then tell you the cost - by default 2 iron ingots per page in the book. You run the factory to create the plates.
+The first step to printing anything is to create a set of plates. You do this by putting your source book in the chest.
+
+![Source book and cost](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.53.png)
+
+You will also need to add the cost of setting the plates. In the default config this is 2 iron ingots and a gold nugget per page. The screenshot only shows the iron - gold was added later.
+
+![Cost to set plates](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.54.png)
+Choose the "Set plates" mode by hitting the central block with a stick.
+
+![Choose "Set plates"](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.34.01.png)
+
+Hitting the chest with a stick will tell you the cost if unsure. The cost is per-page - a long book will be much more expensive to create plates for. You run the factory to create the plates by hitting the furnace with a stick.
 
 Plates appear as a book, but the lore will contain "Printing plates #XXXX", where XXXX is a random number. Plates must be put in the press before you can print. Once made, you can use the plates to print.
+
+![Plates](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.34.26.png)
 
 ## Printing
 
