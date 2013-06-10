@@ -73,7 +73,9 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 Factories can be controlled with redstone. See [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
 
-##Printing Presses (Not yet implemented on CivCraft)
+##Printing Presses 
+
+###(Not yet implemented on CivCraft)
 
 Printing Presses are a unique type of factory which allows for mass produced and watermarked books and phamphlets. (Read here for more details)[https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press].
 
