@@ -12,9 +12,9 @@ The printing press in set out and constructed in exactly the same way as the pro
 
 ![Factory setup](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.22.png)
 
-The default cost is 100 iron blocks. These should be placed in the chest.
+The default cost is 50 iron blocks. These should be placed in the chest.
 
-![100 iron blocks](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.29.png)
+![50 iron blocks](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.29.png)
 
 Hit the central block with a stick:
 
@@ -36,7 +36,7 @@ To begin, put your source book in the chest. You can use a signed book, or can u
 
 ![Source book and cost](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.53.png)
 
-You will also need to add the cost of setting the plates. In the default config this is 2 iron ingots and a gold nugget per page. The screenshot only shows the iron - gold was added later.
+You will also need to add the cost of setting the plates. In the default config this is four iron ingots and a gold nugget per page. The screenshot only shows the iron - gold was added later.
 
 ![Cost to set plates](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.54.png)
 
