@@ -30,7 +30,9 @@ Instead of configurable recipes, the printing press has a series of modes fixed 
 
 ## Setting plates
 
-The first step to printing anything is to create a set of plates. You do this by putting your source book in the chest.
+The first step to printing anything is to create a set of plates. These allow you to then mass-produce the book you have plates for.
+
+To begin, put your source book in the chest.
 
 ![Source book and cost](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.53.png)
 
@@ -50,19 +52,21 @@ Plates appear as a book, but the lore will contain "Print plates #XXXX", where X
 
 ## Printing
 
-There are three print modes - books, pamphlets and security notes.
+There are three print modes - books, pamphlets and security notes. To print anything, you need to put a single set of plates in the press for what you want to print.
 
-Unlike the production factories, the printing press doesn't have a fixed lot size. It will try to take paper (in lots of 16) and other materials (in proportion to paper) every few seconds, and has a continuous line of production. After a period of time, the results will begin to emerge. This continuous production line is most fuel and material efficient when run for a long period of time.
+Unlike the production factories, the printing press doesn't have a fixed lot size. It takes inputs continuously, and after a delay produces the outputs.
+
+It will try to take paper (in lots of 16) and other materials (in proportion to paper) every few seconds. These enter the production line, and after a period of time the results will begin to emerge. This continuous production line is most fuel efficient when run for a long period of time.
 
 The press will shut itself off when it runs out of materials and no pages are still making their way through it. If turned off early, any materials already taken are lost. To get the most efficiency in stopping it, take the paper out of the chest and wait for pages already in the press to emerge.
 
-The feed for paper and ink is rather inflexible. if it has paper and ink in the feed and not enough other materials (leather for bindings, gold nuggets and cactus green for security notes) it may waste them, so be careful not to lose a few stacks of paper because you ran out of something else!
+The feed for paper and ink is rather greedy. If it has paper and ink in the feed and not enough other materials (leather for bindings, gold nuggets and cactus green for security notes) it may waste them, so be careful not to lose a few stacks of paper because you ran out of something else!
 
 Above all, do not remove or change the plates while running. The press will shut off, and all half-finished pages in the machine will be lost.
 
 ### Pamphlets
 
-The pamphlets are simplest, by default only taking 16 paper and 2 ink per 24 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited, but they can be cheaply produced in bulk.
+The pamphlets are the cheapest thing to print, by default only taking 16 paper and 2 ink per 24 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited, but they can be cheaply produced in bulk.
 
 ![Materials for pamphlets](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.35.11.png)
 
@@ -72,7 +76,7 @@ Materials drain away:
 
 ![Draining materials](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.35.23.png)
 
-After a while, the pamphlets emerge:
+After a couple of minutes, the pamphlets emerge:
 
 ![Pamphlets emerge](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.35.37.png)
 
