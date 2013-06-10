@@ -4,6 +4,7 @@
 1.  [Description of a Factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories)
 1.  [Description of a Recipe](https://github.com/gmlaxfanatic/FactoryMod/wiki#recipes)
 1.  [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki#redstone-control)
+1.  [Printing Presses](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press)
 1.  [List of Current Factories and Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list)
 
 ##What is FactoyMod?
@@ -72,7 +73,9 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 Factories can be controlled with redstone. See [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
 
+##Printing Presses (Not yet implemented on CivCraft)
 
+Printing Presses are a unique type of factory which allows for mass produced and watermarked books and phamphlets. (Read here for more details)[https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press].
 
 ##Factory List
 
