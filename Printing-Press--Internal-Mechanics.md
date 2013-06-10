@@ -1,6 +1,6 @@
 ## Load and save
 
-Because the printing press stores a lot more state, and because I hate custom text formats, printing presses are stored as serialised Java objects using Object{Input,Output}Stream. The serialisation and deserialisation is handled by the manager. Because some context is needed, the standard Externalizable interface is not used.
+Because the printing press stores a lot more state, and because I hate custom text formats, printing presses are stored as serialised Java primitives using Object{Input,Output}Stream. Because some context is needed to deserialise, the standard Externalizable interface is not used - the serialisation and deserialisation is handled by the manager.
 
 The stream begins with a version number - 1 in this instance. This should be incremented whenever the format is changed. Each release should write its own version number and be able to read at least the version before so that an upgrade path is available.
 
