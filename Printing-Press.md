@@ -32,7 +32,7 @@ Instead of configurable recipes, the printing press has a series of modes fixed 
 
 The first step to printing anything is to create a set of plates. These allow you to then mass-produce the book you have plates for.
 
-To begin, put your source book in the chest.
+To begin, put your source book in the chest. You can use a signed book, or can use an unsigned book if you want the printed books to have no author.
 
 ![Source book and cost](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.53.png)
 
