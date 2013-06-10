@@ -44,7 +44,7 @@ Choose the "Set plates" mode by hitting the central block with a stick.
 
 Hitting the chest with a stick will tell you the cost if unsure. The cost is per-page - a long book will be much more expensive to create plates for. You run the factory to create the plates by hitting the furnace with a stick.
 
-Plates appear as a book, but the lore will contain "Printing plates #XXXX", where XXXX is a random number. Plates must be put in the press before you can print. Once made, you can use the plates to print.
+Plates appear as a book, but the lore will contain "Print plates #XXXX", where XXXX is a random number. Plates must be put in the press before you can print. Once made, you can use the plates to print.
 
 ![Plates](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.34.26.png)
 
