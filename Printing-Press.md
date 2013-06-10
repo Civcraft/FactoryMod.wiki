@@ -90,7 +90,7 @@ Be extremely careful to take the books as they emerge as they don't stack. If th
 
 ### Security notes
 
-Security notes are similar to pamphlets but with anti-duplication features. For this they take extra materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per lot of 24.
+Security notes are similar to pamphlets but with anti-duplication features. For this they take more materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per lot of 24.
 
 ![Materials for security notes](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.37.42.png)
 
