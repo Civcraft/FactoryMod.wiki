@@ -110,4 +110,4 @@ In the default configuration the press burns 12 fuel before the first results st
 
 If P is the number of stacks of paper the press uses in a run, efficiency is P / (P + 3). A run of only one stack will print at 25% fuel efficiency, a run of 3 stacks is 50% efficient and a double chest of paper fed in (52) is 94.7% of the maximum possible time and fuel efficiency.
 
-The larger the run the less overhead you have in the production line.
+The larger the run the less overhead you have in the production line. The fuel consumption will be 1 charcoal per 16 paper consumed + 12 for start up.
