@@ -58,15 +58,13 @@ Unlike the production factories, the printing press doesn't have a fixed lot siz
 
 It will try to take paper (in lots of 16) and other materials (in proportion to paper) every few seconds. These enter the production line, and after a period of time the results will begin to emerge. This continuous production line is most fuel efficient when run for a long period of time.
 
-The press will shut itself off when it runs out of materials and no pages are still making their way through it. If turned off early, any materials already taken are lost. To get the most efficiency in stopping it, take the paper out of the chest and wait for pages already in the press to emerge.
-
-The feed for paper and ink is rather greedy. If it has paper and ink in the feed and not enough other materials (leather for bindings, gold nuggets and cactus green for security notes) it may waste them, so be careful not to lose a few stacks of paper because you ran out of something else!
+The press will shut itself off when it runs out of materials and no pages are still making their way through it. If turned off early, any materials already taken are lost. To stop it and avoid wasting materials, take the paper out of the chest and wait for pages already in the press to emerge.
 
 Above all, do not remove or change the plates while running. The press will shut off, and all half-finished pages in the machine will be lost.
 
 ### Pamphlets
 
-The pamphlets are the cheapest thing to print, by default only taking 16 paper and 2 ink per 24 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited, but they can be cheaply produced in bulk.
+The pamphlets are the cheapest thing to print, by default only taking 16 paper and 2 ink per 24 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited (140 characters), but they can be cheaply produced in bulk.
 
 ![Materials for pamphlets](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.35.11.png)
 
@@ -102,7 +100,7 @@ Security notes are similar to pamphlets but with anti-duplication features. For 
 
 ![Output](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.38.18.png)
 
-These have a watermark on them, shown by the name and number in the lore. Since plate numbers cannot be chosen, but are randomly selected, they are very hard to forge. Even the original author needs the original, uncopyable plates to produce copies of a note. Anyone else would have to both get a signed book by the author, then produce thousands of plates until the number matched by chance (on average 9,000).
+These have a watermark on them, shown by the name and number in the lore. Since plate numbers cannot be chosen, but are randomly selected, they are very hard to forge. Even the original author needs the original plates to produce copies of a note. To get the same watermark number will take an average of 9,000 attempts, and the source book also has to be identical and have the same author.
 
 These could be used for tickets, currency, bearer bonds, or any other application where copy-resistance is important. If the plates are burned, you can be pretty sure there will only ever be a set number of notes.
 
