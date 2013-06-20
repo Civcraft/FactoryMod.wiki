@@ -105,3 +105,11 @@ Security notes are similar to pamphlets but with anti-duplication features. For 
 These have a watermark on them, shown by the name and number in the lore. Since plate numbers cannot be chosen, but are randomly selected, they are very hard to forge. Even the original author needs the original, uncopyable plates to produce copies of a note. Anyone else would have to both get a signed book by the author, then produce thousands of plates until the number matched by chance (on average 9,000).
 
 These could be used for tickets, currency, bearer bonds, or any other application where copy-resistance is important. If the plates are burned, you can be pretty sure there will only ever be a set number of notes.
+
+## Calculating efficiency
+
+In the default configuration the press burns 12 fuel before the first results start emerging, taking 2 minutes to do so. This is the time to process 3 stacks of paper during continuous production (assuming all other necessary materials are available).
+
+If P is the number of stacks of paper the press uses in a run, efficiency is P / (P + 3). A run of only one stack will print at 25% fuel efficiency, a run of 3 stacks is 50% efficient and a double chest of paper fed in (52) is 94.7% of the maximum possible time and fuel efficiency.
+
+The larger the run the less overhead you have in the production line.
