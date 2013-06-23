@@ -308,7 +308,7 @@ Run short of fuel:
       When we wait until it turns off
       Then the chest will contain the plate
        And the chest will contain 72 pamphlets
-       And the chest will contain 96 paper and 16 ink sacks
+       And the chest will contain 80 paper and 10 ink sacks
        And the furnace will be empty
 
 In this case we're cut off mid-run. Pamphlets have started emerging and not all inputs have been consumed when we run out but all of those in the pipeline are lost.
@@ -331,7 +331,7 @@ Deliberately stop press:
        And we hit the furnace with the stick to interrupt it
       Then the chest will contain the plate
        And the chest will contain 72 pamphlets
-       And the chest will contain 96 paper and 16 ink sacks
+       And the chest will contain 80 paper and 10 ink sacks
        And the furnace will contain 17 charcoal
 
 This has the same effect as the fuel running out - all pamphlets in the pipeline are lost.
