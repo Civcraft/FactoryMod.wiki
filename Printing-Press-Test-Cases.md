@@ -292,7 +292,7 @@ Run with extra ink sacks:
        And the chest will contain no paper and two ink sacks
        And the furnace will be empty
 
-Run short of fuel before loaded all inputs:
+Run short of fuel:
 
      Given that we have a printing press
        And it is in print pamphlets mode
@@ -312,6 +312,29 @@ Run short of fuel before loaded all inputs:
        And the furnace will be empty
 
 In this case we're cut off mid-run. Pamphlets have started emerging and not all inputs have been consumed when we run out but all of those in the pipeline are lost.
+
+Deliberately stop press:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 32 charcoal
+       And we have a single-page plate
+       And we have 320 (5 stacks) paper
+       And we have 40 ink sacks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper and ink sacks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we watch the furnace
+       And wait until there is exactly 17 charcoal left
+       And we hit the furnace with the stick to interrupt it
+      Then the chest will contain the plate
+       And the chest will contain 72 pamphlets
+       And the chest will contain 96 paper and 16 ink sacks
+       And the furnace will contain 17 charcoal
+
+This has the same effect as the fuel running out - all pamphlets in the pipeline are lost.
 
 Three-page plate as pamphlet source uses only first page:
 
