@@ -577,3 +577,49 @@ Limited by gold nuggets:
        And the chest will contain 48 security notes
        And the chest will contain 32 paper, 4 ink sacks, 12 cactus green and no gold nuggets
        And the furnace will contain 2 charcoal
+
+
+## Repair
+
+Getting in to disrepair:
+
+     Given that we have a printing press
+      When I break the workbench
+       And then replace it
+       And I hit the chest with the stick
+      Then I receive the message "Printing press: Off with 0% health."
+       Now I have a broken printing press
+
+Partial repair:
+
+     Given that we have a broken printing press
+       And it is in repair mode
+       And we have 2 charcoal
+       And we have 3 iron blocks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the iron blocks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+       And we hit the chest with the stick
+      Then we receive the message "Printing press: Off with 60% health."
+       And the chest will contain nothing
+       And the furnace will contain 1 charcoal
+
+Full repair:
+
+     Given that we have a broken printing press
+       And it is in repair mode
+       And we have 2 charcoal
+       And we have 5 iron blocks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the iron blocks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+       And we hit the chest with the stick
+      Then we receive the message "Printing press: Off with 100% health."
+       And the chest will contain nothing
+       And the furnace will contain 1 charcoal
