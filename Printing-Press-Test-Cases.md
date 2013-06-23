@@ -19,12 +19,16 @@
 
 ## Changing modes
 
+Change to set plates
+
      Given that we have a factory
        And it is in repair mode
        And we have a stick
       When we hit the workbench with the stick
       Then we receive the message "Set mode to: Set plates"
        Now it is in set plates mode
+
+Change to print books
 
      Given that we have a factory
        And it is in set plates mode
@@ -33,6 +37,8 @@
       Then we receive the message "Set mode to: Print books"
        Now it is in print books mode
 
+Change to print pamphlets
+
      Given that we have a factory
        And it is in print books mode
        And we have a stick
@@ -40,12 +46,16 @@
       Then we receive the message "Set mode to: Print pamphlets"
        Now it is in print pamphlets mode
 
+Change to print security notes
+
      Given that we have a factory
        And it is in print pamphlets mode
        And we have a stick
       When we hit the workbench with the stick
       Then we receive the message "Set mode to: Print security notes"
        Now we are in print security notes mode
+
+Change back to repair
 
      Given that we have a factory
        And it is in print security notes mode
