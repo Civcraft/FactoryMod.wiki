@@ -470,3 +470,87 @@ Bare minimum security note run:
        And the security notes should have up to 140 characters of the book content as their lore
        And the chest will contain no paper, ink sacks, cactus green or gold nuggets
        And the furnace will be empty
+
+Stack of paper security note run:
+
+     Given that we have a printing press
+       And it is in print security notes mode
+       And we have 16 charcoal
+       And we have a single-page plate
+       And we have 64 paper
+       And we have 8 ink sacks
+       And we have 24 cactus green
+       And we have 4 gold nuggets
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks, cactus green and gold nuggets in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 96 security notes
+       And the chest will contain no paper, ink sacks, cactus green or gold nuggets
+       And the furnace will be empty
+
+Larger security note run:
+
+     Given that we have a printing press
+       And it is in print security notes mode
+       And we have 16 charcoal
+       And we have a single-page plate
+       And we have 320 (5 stacks) paper
+       And we have 40 ink sacks
+       And we have 120 cactus green
+       And we have 20 gold nuggets
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks, cactus green and gold nuggets in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 480 security notes
+       And the chest will contain no paper, ink sacks, cactus green or gold nuggets
+       And the furnace will be empty
+
+Limited by cactus green:
+
+     Given that we have a printing press
+       And it is in print security notes mode
+       And we have 16 charcoal
+       And we have a single-page plate
+       And we have 64 paper
+       And we have 8 ink sacks
+       And we have 17 cactus green
+       And we have 4 gold nuggets
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks, cactus green and gold nuggets in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 48 security notes
+       And the chest will contain 32 paper, 4 ink sacks, 5 cactus green and 2 gold nuggets
+       And the furnace will contain 2 charcoal
+
+Limited by gold nuggets:
+
+     Given that we have a printing press
+       And it is in print security notes mode
+       And we have 16 charcoal
+       And we have a single-page plate
+       And we have 64 paper
+       And we have 8 ink sacks
+       And we have 24 cactus green
+       And we have 2 gold nuggets
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks, cactus green and gold nuggets in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 48 security notes
+       And the chest will contain 32 paper, 4 ink sacks, 12 cactus green and no gold nuggets
+       And the furnace will contain 2 charcoal
