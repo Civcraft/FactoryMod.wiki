@@ -251,3 +251,62 @@ Larger run:
        And the chest will contain 480 pamphlets
        And the chest will contain no paper or ink sacks
        And the furnace will be empty
+
+Run when short on ink sacks:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 15 charcoal
+       And we have a single-page plate
+       And we have 64 paper
+       And we have 6 ink sacks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper and ink sacks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 72 pamphlets
+       And the chest will contain 16 paper and no ink sacks
+       And the furnace will contain 1 charcoal
+
+Run with extra ink sacks:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 15 charcoal
+       And we have a single-page plate
+       And we have 64 paper
+       And we have 10 ink sacks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper and ink sacks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 96 pamphlets
+       And the chest will contain no paper and two ink sacks
+       And the furnace will be empty
+
+Run short of fuel before loaded all inputs:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 14 charcoal
+       And we have a single-page plate
+       And we have 320 (5 stacks) paper
+       And we have 40 ink sacks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper and ink sacks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 72 pamphlets
+       And the chest will contain 96 paper and 16 ink sacks
+       And the furnace will be empty
+
+In this case we're cut off mid-run. Pamphlets have started emerging and not all inputs have been consumed when we run out but all of those in the pipeline are lost.
