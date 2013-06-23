@@ -66,16 +66,23 @@ Change back to repair
 
 ## Setting plates
 
+Writing single-page book:
+
+     Given that we have a book and quill
+      When we write one page in the book
+       And sign it
+      Then we have a signed book
+       And the author contains our username
+       Now we have a single-page signed book
+
+Set single page plates:
+
      Given that we have a printing press
        And it is in set plates mode
-       And we have a book and quill
+       And we have a single-page signed book
        And we have two charcoal
        And we have four iron ingots
        And we have one gold nugget
-      When we write one page in the book
-       And sign it
-      Then we have a single-page signed book
-       And the author contains our username
       When we put the charcoal in the furnace
        And we put the signed book in the chest
        And we put the iron ingots and gold nugget in the chest
@@ -108,18 +115,23 @@ Setting a plate without an author:
 
 This isn't an ideal case - need to see if we can set the title on a plate without an author. Not worth holding back for as we can add in future, just to support anonymous authoring.
 
+Multi-page book:
+
+     Given that we have a book and quill
+      When we write three pages in the book
+       And sign it
+      Then we have a signed book
+       And the author contains our username
+       Now we have a three-page signed book
+
 Setting a multi-page plate:
 
      Given that we have a printing press
        And it is in set plates mode
-       And we have a book and quill
+       And we have a three-page signed book
        And we have six charcoal
        And we have twelve iron ingots
        And we have three gold nuggets
-      When we write three pages in the book
-       And sign it
-      Then we have a three-page signed book
-       And the author contains our username
       When we put the charcoal in the furnace
        And we put the signed book in the chest
        And we put the iron ingots and gold nuggets in the chest
@@ -130,16 +142,67 @@ Setting a multi-page plate:
        And the signed plate will have our username as the author
        Now we have a three-page plate
 
+Short on iron ingots:
+
+     Given that we have a printing press
+       And it is in set plates mode
+       And we have a three-page signed book
+       And we have six charcoal
+       And we have ten iron ingots
+       And we have three gold nuggets
+      When we put the charcoal in the furnace
+       And we put the signed book in the chest
+       And we put the iron ingots and gold nuggets in the chest
+       And we hit the furnace with the stick
+      Then we receive a message saying that we need 2 more iron ingots
+       And the furnace does not light up
+       And the chest contents are unchanged
+       And the furnace contents are unchanged
+
+Short on gold nuggets:
+
+     Given that we have a printing press
+       And it is in set plates mode
+       And we have a three-page signed book
+       And we have six charcoal
+       And we have 12 iron ingots
+       And we have one gold nugget
+      When we put the charcoal in the furnace
+       And we put the signed book in the chest
+       And we put the iron ingots and gold nuggets in the chest
+       And we hit the furnace with the stick
+      Then we receive a message saying that we need 2 more gold nuggets
+       And the furnace does not light up
+       And the chest contents are unchanged
+       And the furnace contents are unchanged
+
+Run out of fuel while setting plate:
+
+     Given that we have a printing press
+       And it is in set plates mode
+       And we have a three-page signed book
+       And we have four charcoal
+       And we have twelve iron ingots
+       And we have three gold nuggets
+      When we put the charcoal in the furnace
+       And we put the signed book in the chest
+       And we put the iron ingots and gold nuggets in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest contents will be unchanged
+       And the furnace will be empty
+
 ## Printing pamphlets
 
-Bare minimum pamphlet run
+Bare minimum pamphlet run:
 
      Given that we have a printing press
        And it is in print pamphlets mode
        And we have 12 charcoal
        And we have a single-page plate
        And we have 16 paper
-       And we have 2 ink sack
+       And we have 2 ink sacks
        And we have a stick
       When we put the charcoal in the furnace
        And we put the plate, paper and ink sacks in the chest
@@ -148,5 +211,43 @@ Bare minimum pamphlet run
       When we wait until it turns off
       Then the chest will contain the plate
        And the chest will contain 24 pamphlets
+       And the chest will contain no paper or ink sacks
+       And the furnace will be empty
+
+Stack of paper run:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 15 charcoal
+       And we have a single-page plate
+       And we have 64 paper
+       And we have 8 ink sacks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper and ink sacks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 96 pamphlets
+       And the chest will contain no paper or ink sacks
+       And the furnace will be empty
+
+Larger run:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 31 charcoal
+       And we have a single-page plate
+       And we have 320 (5 stacks) paper
+       And we have 40 ink sacks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper and ink sacks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 480 pamphlets
        And the chest will contain no paper or ink sacks
        And the furnace will be empty
