@@ -211,6 +211,8 @@ Bare minimum pamphlet run:
       When we wait until it turns off
       Then the chest will contain the plate
        And the chest will contain 24 pamphlets
+       And the pamphlets should have the title of the book as their display name
+       And the pamphlets should have up to 140 characters of the book content as their lore
        And the chest will contain no paper or ink sacks
        And the furnace will be empty
 
@@ -310,3 +312,138 @@ Run short of fuel before loaded all inputs:
        And the furnace will be empty
 
 In this case we're cut off mid-run. Pamphlets have started emerging and not all inputs have been consumed when we run out but all of those in the pipeline are lost.
+
+Three-page plate as pamphlet source uses only first page:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 13 charcoal
+       And we have a three-page plate
+       And we have 16 paper
+       And we have 2 ink sacks
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper and ink sacks in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 24 pamphlets
+       And the pamphlets should have the title of the book as their display name
+       And the pamphlets should have up to 140 characters of the first page of the book content as their lore
+       And the chest will contain no paper or ink sacks
+       And the furnace will be empty
+
+
+## Printing books
+
+Bare minimum single-page book run:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 13 charcoal
+       And we have a single-page plate
+       And we have 16 paper
+       And we have 2 ink sacks
+       And we have 16 leather
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks and leather in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 16 books
+       And the books should have the same title, author and content as the original
+       And the chest will contain no paper, ink sacks or leather
+       And the furnace will be empty
+
+Bare minimum three-page book run:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 13 charcoal
+       And we have a three-page plate
+       And we have 16 paper
+       And we have 2 ink sacks
+       And we have 5 leather
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks and leather in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 5 books
+       And the books should have the same title, author and content as the original
+       And the chest will contain no paper, ink sacks or leather
+       And the furnace will be empty
+
+Larger three-page book run:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 16 charcoal
+       And we have a three-page plate
+       And we have 64 paper
+       And we have 10 ink sacks
+       And we have 21 leather
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks and leather in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 21 books
+       And the books should have the same title, author and content as the original
+       And the chest will contain no paper, ink sacks or leather
+       And the furnace will be empty
+
+Big three-page book run:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 32 charcoal
+       And we have a three-page plate
+       And we have 320 (5 stacks) paper
+       And we have 40 ink sacks
+       And we have 106 leather
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks and leather in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we continuously collect any books that emerge, storing them
+       And we wait until it turns off
+      Then the chest will contain the plate
+       And we will have 106 books
+       And the books should have the same title, author and content as the original
+       And the chest will contain no paper, ink sacks or leather
+       And the furnace will be empty
+
+Note - counting this requires the operator to continuously remove books as too many would be printed to fit in even a double chest
+
+Limited by bindings:
+
+     Given that we have a printing press
+       And it is in print pamphlets mode
+       And we have 32 charcoal
+       And we have a three-page plate
+       And we have 320 (5 stacks) paper
+       And we have 40 ink sacks
+       And we have 20 leather
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks and leather in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+       And we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 20 books
+       And the books should have the same title, author and content as the original
+       And the chest will contain 4 stacks of paper and 32 ink sacks
+       And the chest will contain no leather
+       And the furnace will contain 16 charcoal
+
+## Printing security notes
