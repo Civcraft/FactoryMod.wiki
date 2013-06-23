@@ -199,7 +199,7 @@ Bare minimum pamphlet run:
 
      Given that we have a printing press
        And it is in print pamphlets mode
-       And we have 12 charcoal
+       And we have 13 charcoal
        And we have a single-page plate
        And we have 16 paper
        And we have 2 ink sacks
@@ -218,7 +218,7 @@ Stack of paper run:
 
      Given that we have a printing press
        And it is in print pamphlets mode
-       And we have 15 charcoal
+       And we have 16 charcoal
        And we have a single-page plate
        And we have 64 paper
        And we have 8 ink sacks
@@ -237,7 +237,7 @@ Larger run:
 
      Given that we have a printing press
        And it is in print pamphlets mode
-       And we have 31 charcoal
+       And we have 32 charcoal
        And we have a single-page plate
        And we have 320 (5 stacks) paper
        And we have 40 ink sacks
@@ -256,7 +256,7 @@ Run when short on ink sacks:
 
      Given that we have a printing press
        And it is in print pamphlets mode
-       And we have 15 charcoal
+       And we have 16 charcoal
        And we have a single-page plate
        And we have 64 paper
        And we have 6 ink sacks
@@ -275,7 +275,7 @@ Run with extra ink sacks:
 
      Given that we have a printing press
        And it is in print pamphlets mode
-       And we have 15 charcoal
+       And we have 16 charcoal
        And we have a single-page plate
        And we have 64 paper
        And we have 10 ink sacks
@@ -294,7 +294,7 @@ Run short of fuel before loaded all inputs:
 
      Given that we have a printing press
        And it is in print pamphlets mode
-       And we have 14 charcoal
+       And we have 15 charcoal
        And we have a single-page plate
        And we have 320 (5 stacks) paper
        And we have 40 ink sacks
