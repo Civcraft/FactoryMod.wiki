@@ -340,7 +340,7 @@ Three-page plate as pamphlet source uses only first page:
 Bare minimum single-page book run:
 
      Given that we have a printing press
-       And it is in print pamphlets mode
+       And it is in print books mode
        And we have 13 charcoal
        And we have a single-page plate
        And we have 16 paper
@@ -361,7 +361,7 @@ Bare minimum single-page book run:
 Bare minimum three-page book run:
 
      Given that we have a printing press
-       And it is in print pamphlets mode
+       And it is in print books mode
        And we have 13 charcoal
        And we have a three-page plate
        And we have 16 paper
@@ -379,10 +379,10 @@ Bare minimum three-page book run:
        And the chest will contain no paper, ink sacks or leather
        And the furnace will be empty
 
-Larger three-page book run:
+Stack of paper three-page book run:
 
      Given that we have a printing press
-       And it is in print pamphlets mode
+       And it is in print books mode
        And we have 16 charcoal
        And we have a three-page plate
        And we have 64 paper
@@ -403,7 +403,7 @@ Larger three-page book run:
 Big three-page book run:
 
      Given that we have a printing press
-       And it is in print pamphlets mode
+       And it is in print books mode
        And we have 32 charcoal
        And we have a three-page plate
        And we have 320 (5 stacks) paper
@@ -427,7 +427,7 @@ Note - counting this requires the operator to continuously remove books as too m
 Limited by bindings:
 
      Given that we have a printing press
-       And it is in print pamphlets mode
+       And it is in print books mode
        And we have 32 charcoal
        And we have a three-page plate
        And we have 320 (5 stacks) paper
@@ -447,3 +447,26 @@ Limited by bindings:
        And the furnace will contain 16 charcoal
 
 ## Printing security notes
+
+Bare minimum security note run:
+
+     Given that we have a printing press
+       And it is in print security notes mode
+       And we have 13 charcoal
+       And we have a single-page plate
+       And we have 16 paper
+       And we have 2 ink sacks
+       And we have 6 cactus green
+       And we have 1 gold nugget
+       And we have a stick
+      When we put the charcoal in the furnace
+       And we put the plate, paper, ink sacks, cactus green and gold nugget in the chest
+       And we hit the furnace with the stick
+      Then the furnace lights up
+      When we wait until it turns off
+      Then the chest will contain the plate
+       And the chest will contain 24 security notes
+       And the security notes should have the title of the book as their display name
+       And the security notes should have up to 140 characters of the book content as their lore
+       And the chest will contain no paper, ink sacks, cactus green or gold nuggets
+       And the furnace will be empty
