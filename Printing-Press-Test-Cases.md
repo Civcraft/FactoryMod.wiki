@@ -4,11 +4,11 @@
        And we have a workbench
        And we have a chest
       When we place the furnace, workbench and chest in a line (in that order)
-       Now we have a factory layout
+       Now we have a printing press layout
 
 ## Setting up press
 
-     Given that we have a factory layout
+     Given that we have a printing press layout
        And we have 50 iron blocks
        And we have a stick
       When we place the 50 iron blocks in the chest
@@ -21,7 +21,7 @@
 
 Change to set plates
 
-     Given that we have a factory
+     Given that we have a printing press
        And it is in repair mode
        And we have a stick
       When we hit the workbench with the stick
@@ -30,7 +30,7 @@ Change to set plates
 
 Change to print books
 
-     Given that we have a factory
+     Given that we have a printing press
        And it is in set plates mode
        And we have a stick
       When we hit the workbench with the stick
@@ -39,7 +39,7 @@ Change to print books
 
 Change to print pamphlets
 
-     Given that we have a factory
+     Given that we have a printing press
        And it is in print books mode
        And we have a stick
       When we hit the workbench with the stick
@@ -48,18 +48,20 @@ Change to print pamphlets
 
 Change to print security notes
 
-     Given that we have a factory
+     Given that we have a printing press
        And it is in print pamphlets mode
        And we have a stick
       When we hit the workbench with the stick
       Then we receive the message "Set mode to: Print security notes"
-       Now we are in print security notes mode
+       Now it is in print security notes mode
 
 Change back to repair
 
-     Given that we have a factory
+     Given that we have a printing press
        And it is in print security notes mode
        And we have a stick
       When we hit the workbench with the stick
       Then we receive the message "Set mode to: Repair"
-       Now we are in repair mode
+       Now it is in repair mode
+
+## Printing pamphlets
