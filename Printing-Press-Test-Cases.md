@@ -402,7 +402,7 @@ Bare minimum three-page book run:
        And the chest will contain no paper, ink sacks or leather
        And the furnace will be empty
 
-**Test failed - will actually require 6 leather since it rounds up. Will change this to round down to the number of complete books' worth of paper loaded. This will select paper loss over leather loss.**
+**Test failed - will actually require 6 leather since it rounds up. Will change this to round down to the number of complete books' worth of paper loaded. This will avoid loss of a binding when total pages not divisible by 16.**
 
 Stack of paper three-page book run:
 
