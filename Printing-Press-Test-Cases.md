@@ -521,7 +521,7 @@ Larger security note run:
 
      Given that we have a printing press
        And it is in print security notes mode
-       And we have 16 charcoal
+       And we have 32 charcoal
        And we have a single-page plate
        And we have 320 (5 stacks) paper
        And we have 40 ink sacks
