@@ -445,6 +445,8 @@ Big three-page book run:
        And the chest will contain no paper, ink sacks or leather
        And the furnace will be empty
 
+**Test failed. Produces 99 books, leaving 5 leather, 16 paper, 2 ink and 1 charcoal unused. Two extra leather consumed?**
+
 Note - counting this requires the operator to continuously remove books as too many would be printed to fit in even a double chest
 
 Limited by bindings:
