@@ -409,7 +409,7 @@ Stack of paper three-page book run:
        And we have 16 charcoal
        And we have a three-page plate
        And we have 64 paper
-       And we have 10 ink sacks
+       And we have 8 ink sacks
        And we have 21 leather
        And we have a stick
       When we put the charcoal in the furnace
