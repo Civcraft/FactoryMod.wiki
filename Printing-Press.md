@@ -6,6 +6,15 @@
 
 The printing press is used for duplicating books and printing pamphlets and watermarked notes.
 
+## Important Notes
+
+Be aware when constructing/using the press:
+
+* The press starts taking inputs immediately when turned on, and can run continuously if fed enough materials.
+* The press takes time for pages to pass through. At full tick rate, it takes 2 minutes for the first printed results to emerge. At 10 tps (during high server load) it would take 4 minutes.
+* Shutting off the factory or running out of fuel will destroy any materials inside it at the time. This is deliberate.
+* The press is primarily for bulk printing. It only loads paper in multiples of 16 and ink in multiples of 2.
+
 ## Construction
 
 The printing press in set out and constructed in exactly the same way as the production factories.
