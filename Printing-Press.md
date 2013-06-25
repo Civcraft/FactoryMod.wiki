@@ -8,7 +8,9 @@
 1.  [Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#recipes)
 1.  [Setting Plates](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#setting-plates)
 1.  [Printing](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#printing)
-1.  1.  [Pamphlets](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#pamphlets)
+1.1. [Pamphlets](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#pamphlets)
+1.1. [Books](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#books)
+1.1. [Security notes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#security-notes)
 1.  [Calculating Efficiency](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#calculating-efficiency)
 
 ## Purpose
