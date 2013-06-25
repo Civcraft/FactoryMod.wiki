@@ -14,6 +14,7 @@ Be aware when constructing/using the press:
 * The press takes time for pages to pass through. At full tick rate, it takes 2 minutes for the first printed results to emerge. At 10 tps (during high server load) it would take 4 minutes.
 * Shutting off the factory or running out of fuel will destroy any materials inside it at the time. This is deliberate.
 * The press is primarily for bulk printing. It only loads paper in multiples of 16 and ink in multiples of 2.
+* If the chest fills up, any emerging results will be destroyed. This is the case is all factories, but continuous production makes it a real risk when printing books, which don't stack.
 
 ## Construction
 
