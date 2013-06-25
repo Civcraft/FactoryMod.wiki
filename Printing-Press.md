@@ -2,6 +2,8 @@
 
 **Screenshots reflect old costs. Additional material costs have since been added. The costs are described in the text.**
 
+Those helping to test please see [Test cases](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press-Test-Cases)
+
 1.  [Purpose](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#purpose)
 1.  [Important Notes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#important-notes)
 1.  [Construction](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#construction)
