@@ -2,6 +2,15 @@
 
 **Screenshots reflect old costs. Additional material costs have since been added. The costs are described in the text.**
 
+1.  [Purpose](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#purpose)
+1.  [Important Notes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#important-notes)
+1.  [Construction](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#construction)
+1.  [Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#recipes)
+1.  [Setting Plates](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#setting-plates)
+1.  [Printing](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#printing)
+2.  [Pamphlets](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#pamplets)
+1.  [Calculating Efficiency](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#calculating-efficiency)
+
 ## Purpose
 
 The printing press is used for duplicating books and printing pamphlets and watermarked notes.
