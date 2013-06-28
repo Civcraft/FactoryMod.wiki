@@ -35,7 +35,7 @@ The printing press in set out and constructed in exactly the same way as the pro
 
 ![Factory setup](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.22.png)
 
-The default cost is 50 iron blocks. These should be placed in the chest.
+The default cost is 60 iron blocks, 4 stacks redstone dust, 1 stack quartz, 20 pistons, 20 gold pressure plates. These should be placed in the chest.
 
 ![50 iron blocks](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.32.29.png)
 
