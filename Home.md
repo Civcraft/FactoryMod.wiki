@@ -75,8 +75,6 @@ Factories can be controlled with redstone. See [Redstone Control](https://github
 
 ##Printing Presses 
 
-###(Not yet implemented on CivCraft)
-
 Printing Presses are a unique type of factory which allows for mass produced and watermarked books and phamphlets. [Read here for more details](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press)
 
 
