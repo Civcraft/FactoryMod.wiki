@@ -1,5 +1,3 @@
-**This is about a yet-to-be released feature. Don't expect it on Civcraft yet.**
-
 **Screenshots reflect old costs. Additional material costs have since been added. The costs are described in the text.**
 
 Those helping to test please see [Test cases](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press-Test-Cases)
