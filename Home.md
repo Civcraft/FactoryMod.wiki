@@ -85,6 +85,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 -  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wiki#smelting)
 
+- [Mechanisms](https://github.com/gmlaxfanatic/FactoryMod/wiki#mechanism)
+
 -  [Food](https://github.com/gmlaxfanatic/FactoryMod/wiki#food)
 
 -  [Equipment](https://github.com/gmlaxfanatic/FactoryMod/wiki#equipment)
@@ -137,9 +139,11 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 	512 Charcoal for 256 Coal using 12 Charcoal
 
-**Glass Smelter** - 2048 Sand, 256 Charcoal
+**Sand Smelter** - 2048 Sand, 256 Charcoal
 
 	768 Glass for 256 Sand using 24 Charcoal
+
+	384 Sandstone for 512 Sand using 16 Charcoal
 
 **Ore Smelter** - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond
 
@@ -150,6 +154,18 @@ Printing Presses are a unique type of factory which allows for mass produced and
 	224 Gold Ingot for 32 Gold Ore using 2 Charcoal
 
 	48 Diamond for 16 Diamond Ore using 1 Charcoal
+
+**Fancy Ore Smelter** - 1536 Lapis Lazuli, 1152 Redstone, 576 Netherquartz
+
+	512 Lapis Lazuli Ore for 32 Lapis Lazuli Ore using 3 Charcoal
+
+	1024 Redstone for 128 Redstone Ore using 8 Charcoal
+
+	192 Netherquartz for 64 Netherquartz Ore using 3 Charcoal
+
+**Netherbrick Factory** - 2048 Netherrack, 256 Charcoal
+
+	1024 Netherbrick for 512 Netherrack using 16 Charcoal
 
 **Fancy Stone Brick Smelter** - 512 Stone Brick, 256 Lapis Lazuli
 
@@ -162,6 +178,28 @@ Printing Presses are a unique type of factory which allows for mass produced and
 **Stone Smelter** - 2048 Stone
 
 	854 Stone for 640 Cobblestone using 40 Charcoal
+
+##Mechanism
+
+**Basic Redstone Mechanism Factory** - 960 Redstone, 576 Stone, 256 Netherquartz, 512 Sticks, 128 Glass
+
+	256 Redstone Torches for 128 Redstone, 128 Sticks for 1 Charcoal
+
+	96 Redstone Repeaters for 128 Redstone, 128 Stone for 1 Charcoal
+
+	32 Comparators for 32 Redstone, 128 Stone, 24 Netherquartz for 1 Charcoal
+
+	32 Daylight Sensor for 8 Chests, 64 Netherquartz, 64 Glass for 1 Charcoal
+
+**Advanced Redstone Mechanism Factory** - 960 Redstone, 256 Glowstone, 72 Chests, 576 Iron Ingot, 128 Slimeballs
+
+	64 Noteblocks for 32 Redstone, 48 Chests for 1 Charcoal
+
+	64 Dispensers for 32 Redstone, 320 Cobblestone, 128 String, 8 Chests for 1 Charcoal
+
+	128 Pistons for 48 Redstone, 320 Cobblestone, 128 Iron Ingot, 32 Chests for 1 Charcoal
+
+	128 Sticky Pistons for 48 Redstone, 320 Cobblestone, 128 Iron Ingot, 32 Chests, 128 Slimeballs for 1 Charcoal
 
 ###Food
 
