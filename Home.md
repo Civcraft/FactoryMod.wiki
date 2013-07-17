@@ -157,7 +157,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 **Fancy Ore Smelter** - 1536 Lapis Lazuli, 1152 Redstone, 576 Netherquartz
 
-	512 Lapis Lazuli Ore for 32 Lapis Lazuli Ore using 3 Charcoal
+	512 Lapis Lazuli for 32 Lapis Lazuli Ore using 3 Charcoal
 
 	1024 Redstone for 128 Redstone Ore using 8 Charcoal
 
