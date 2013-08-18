@@ -57,7 +57,7 @@ To begin, put your source book in the chest. You can use a signed book, or can u
 
 ![Source book and cost](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.53.png)
 
-You will also need to add the cost of setting the plates. In the default config this is four iron ingots and a gold nugget per page. The screenshot only shows the iron - gold was added later.
+You will also need to add the cost of setting the plates. In the default config this is 20 iron ingots and 5 gold nuggets. The screenshot only shows the iron - gold was added later.
 
 ![Cost to set plates](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.54.png)
 
