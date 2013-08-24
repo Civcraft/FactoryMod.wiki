@@ -532,3 +532,13 @@ Printing Presses are a unique type of factory which allows for mass produced and
 	64 Red Wool for 64 White Wool, 4 Rose Red using 1 Charcoal
 
 	64 Lime Wool for 64 White Wool, 4 Lime Dye using 1 Charcoal
+
+**Animal Husbandry factory** - 64 Hay Bales, 64 Iron Blocks, 64 Golden Apples
+
+	8 Saddles for 64 White Wool, 64 Leather, 16 Diamonds using 10 Charcoal
+
+	1 Diamond Horse Armor for 64 Diamonds using 10 Charcoal
+
+	1 Iron Horse Armor for 64 Iron using 10 Charcoal
+
+	1 Gold Horse Armor for 64 Gold using 10 Charcoal
