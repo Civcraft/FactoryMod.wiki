@@ -119,6 +119,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 	24 Exp Bottle for 24 Glass Bottle, 1280 Wheat using 1 Charcoal
 
+	24 Exp Bottle for 24 Glass Bottle, 143 Hay Bales using 1 Charcoal
+
 	10 Exp Bottle for 10 Glass Bottle, 1280 Nether Wart using 1 Charcoal
 
 	10 Exp Bottle for 10 Glass Bottle, 1280 Baked Potato using 1 Charcoal
@@ -162,6 +164,14 @@ Printing Presses are a unique type of factory which allows for mass produced and
 	1024 Redstone for 128 Redstone Ore using 8 Charcoal
 
 	192 Netherquartz for 64 Netherquartz Ore using 3 Charcoal
+
+**Kiln** - 1280 Clay, 256 Charcoal
+
+	1024 Hardened Clay for 512 Clay Blocks
+
+	1024 Brick items for 512 Clay Balls
+
+	64 Flowerpot for 64 Clay Balls
 
 **Netherbrick Factory** - 2048 Netherrack, 256 Charcoal
 
