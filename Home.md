@@ -167,11 +167,11 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 **Kiln** - 1280 Clay, 256 Charcoal
 
-	1024 Hardened Clay for 512 Clay Blocks
+	1024 Hardened Clay for 512 Clay Blocks using 16 Charcoal
 
-	1024 Brick items for 512 Clay Balls
+	1024 Brick items for 512 Clay Balls using 16 Charcoal
 
-	64 Flowerpot for 64 Clay Balls
+	64 Flowerpot for 64 Clay Balls using 2 Charcoal
 
 **Netherbrick Factory** - 2048 Netherrack, 256 Charcoal
 
