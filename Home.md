@@ -165,7 +165,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 	192 Netherquartz for 64 Netherquartz Ore using 3 Charcoal
 
-**Kiln** - 1280 Clay, 256 Charcoal
+**Kiln** - 1280 Clay Blocks, 256 Charcoal
 
 	1024 Hardened Clay for 512 Clay Blocks using 16 Charcoal
 
