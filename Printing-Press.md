@@ -123,7 +123,7 @@ Security notes are similar to pamphlets but with anti-duplication features. For 
 
 These have a watermark on them, shown by the name and number in the lore. Since plate numbers cannot be chosen, but are randomly selected, they are very hard to forge. Even the original author needs the original plates to produce copies of a note. To get the same watermark number will take an average of 9,000 attempts, and the source book also has to be identical and have the same author.
 
-These could be used for tickets, currency, bearer bonds, or any other application where copy-resistance is important. If the plates are burned, you can be pretty sure there will only ever be a set number of notes.
+These could be used for tickets, currency, bearer bonds, or any other application where copy-resistance is important. If the original plates are destroyed, you can be pretty sure there will never be more identical security notes created.
 
 ## Calculating efficiency
 
