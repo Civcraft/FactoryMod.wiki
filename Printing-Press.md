@@ -127,7 +127,7 @@ These could be used for tickets, currency, bearer bonds, or any other applicatio
 
 ## Calculating efficiency
 
-In the default configuration the press burns 12 fuel before the first results start emerging, taking 2 minutes to do so. This adds a constant extra fuel cost of 12 to each run, so large runs will be more fuel efficient than short ones.
+In the default configuration the press burns 12 fuel before the first results start emerging, taking 2 minutes to do so. This adds a constant extra fuel cost of 12 to each run, so large runs will be more fuel and time efficient than short ones.
 
 For books, if P is the number of stacks of paper the press uses in a run, it will take 16P + 12 fuel. Efficiency is 16P / (16P + 12). A run of one stack will print at 57% fuel efficiency, a run of 3 stacks is 80% efficient and a double chest of paper fed in (52) is 98.6% of the maximum possible time and fuel efficiency.
 
