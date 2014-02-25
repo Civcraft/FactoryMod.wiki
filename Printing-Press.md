@@ -127,8 +127,8 @@ These could be used for tickets, currency, bearer bonds, or any other applicatio
 
 ## Calculating efficiency
 
-In the default configuration the press burns 12 fuel before the first results start emerging, taking 2 minutes to do so. This is the time to process 3 stacks of paper during continuous production (assuming all other necessary materials are available).
+In the default configuration the press burns 12 fuel before the first results start emerging, taking 2 minutes to do so. This adds a constant extra fuel cost of 12 to each run, so large runs will be more fuel efficient than short ones.
 
-If P is the number of stacks of paper the press uses in a run, efficiency is P / (P + 3). A run of only one stack will print at 25% fuel efficiency, a run of 3 stacks is 50% efficient and a double chest of paper fed in (52) is 94.7% of the maximum possible time and fuel efficiency.
+For books, if P is the number of stacks of paper the press uses in a run, it will take 16P + 12 fuel. Efficiency is 16P / (16P + 12). A run of one stack will print at 57% fuel efficiency, a run of 3 stacks is 80% efficient and a double chest of paper fed in (52) is 98.6% of the maximum possible time and fuel efficiency.
 
-The larger the run the less overhead you have in the production line. The fuel consumption will be 1 charcoal per 16 paper consumed + 12 for start up.
+Pamphlets and security notes process double the paper per tick. Efficiency is 8P / (8P + 12). A run of one stack will print at 40% fuel efficiency, a run of 3 stacks is 67% efficient and a double chest of paper fed in (52) is 97.2% of the maximum possible time and fuel efficiency.
