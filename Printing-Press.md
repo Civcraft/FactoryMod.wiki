@@ -77,7 +77,7 @@ There are three print modes - books, pamphlets and security notes. To print anyt
 
 Unlike the production factories, the printing press doesn't have a fixed lot size. It takes inputs continuously, and after a delay produces the outputs.
 
-It will try to take paper (in lots of 16) and other materials (in proportion to paper) every few seconds. These enter the production line, and after a period of time the results will begin to emerge. This continuous production line is most fuel efficient when run for a long period of time.
+It will try to take paper (in lots of 4) and other materials (in proportion to paper) every few seconds. These enter the production line, and after a period of time the results will begin to emerge. This continuous production line is most fuel efficient when run for a long period of time.
 
 The press will shut itself off when it runs out of materials and no pages are still making their way through it. If turned off early, any materials already taken are lost. To stop it and avoid wasting materials, take the paper out of the chest and wait for pages already in the press to emerge.
 
@@ -85,7 +85,7 @@ Above all, do not remove or change the plates while running. The press will shut
 
 ### Pamphlets
 
-The pamphlets are the cheapest thing to print, by default only taking 16 paper and 2 ink per 24 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited (140 characters), but they can be cheaply produced in bulk.
+The pamphlets are the cheapest thing to print, by default only taking 8 paper and 1 ink per 32 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited (140 characters), but they can be cheaply produced in bulk.
 
 ![Materials for pamphlets](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.35.11.png)
 
@@ -101,7 +101,7 @@ After a couple of minutes, the pamphlets emerge:
 
 ### Books
 
-Books will be duplicates of the original, with a default cost of 16 paper + 2 ink sacks per 16 pages and 1 leather per book (binding). Books retain the original title, author and content of the source book.
+Books will be duplicates of the original, with a default cost of 4 paper + 1 ink sacks per 32 pages and 1 leather per book (binding). Books retain the original title, author and content of the source book.
 
 ![Materials for books](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.36.20.png)
 
@@ -113,7 +113,7 @@ Be extremely careful to take the books as they emerge as they don't stack. If th
 
 ### Security notes
 
-Security notes are similar to pamphlets but with anti-duplication features. For this they take more materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per lot of 24.
+Security notes are similar to pamphlets but with anti-duplication features. For this they take more materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per 64 (stack).
 
 ![Materials for security notes](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.37.42.png)
 
