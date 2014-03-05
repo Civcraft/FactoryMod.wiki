@@ -1,17 +1,17 @@
 **Screenshots reflect old costs. Additional material costs have since been added. The costs are described in the text.**
 
-Those helping to test please see [Test cases](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press-Test-Cases)
+Those helping to test please see [Test cases](Printing-Press-Test-Cases)
 
-1.  [Purpose](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#purpose)
-1.  [Important Notes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#important-notes)
-1.  [Construction](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#construction)
-1.  [Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#recipes)
-1.  [Setting Plates](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#setting-plates)
-1.  [Printing](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#printing)
-    * [Pamphlets](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#pamphlets)
-    * [Books](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#books)
-    * [Security notes](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#security-notes)
-1.  [Calculating Efficiency](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press#calculating-efficiency)
+1.  [Purpose](#purpose)
+1.  [Important Notes](#important-notes)
+1.  [Construction](#construction)
+1.  [Recipes](#recipes)
+1.  [Setting Plates](#setting-plates)
+1.  [Printing](#printing)
+    * [Pamphlets](#pamphlets)
+    * [Books](#books)
+    * [Security notes](#security-notes)
+1.  [Calculating Efficiency](#calculating-efficiency)
 
 ## Purpose
 
