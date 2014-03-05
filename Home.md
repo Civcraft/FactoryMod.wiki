@@ -1,11 +1,11 @@
-1.  [What is FactoryMod?](https://github.com/gmlaxfanatic/FactoryMod/wiki#what-is-factoymod)
-1.  [Summary of Current Iteration](https://github.com/gmlaxfanatic/FactoryMod/wiki#summary-of-factorymod-configuration-20)
-1.  [Tutorial](https://github.com/gmlaxfanatic/FactoryMod/wiki#tutorial)
-1.  [Description of a Factory](https://github.com/gmlaxfanatic/FactoryMod/wiki#factories)
-1.  [Description of a Recipe](https://github.com/gmlaxfanatic/FactoryMod/wiki#recipes)
-1.  [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki#redstone-control)
-1.  [Printing Presses](https://github.com/gmlaxfanatic/FactoryMod/wiki#printing-presses)
-1.  [List of Current Factories and Recipes](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list)
+1.  [What is FactoryMod?](#what-is-factoymod)
+1.  [Summary of Current Iteration](#summary-of-factorymod-configuration-20)
+1.  [Tutorial](#tutorial)
+1.  [Description of a Factory](#factories)
+1.  [Description of a Recipe](#recipes)
+1.  [Redstone Control](#redstone-control)
+1.  [Printing Presses](#printing-presses)
+1.  [List of Current Factories and Recipes](#factory-list)
 
 ##What is FactoryMod?
 
@@ -19,23 +19,23 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 
 ##Summary of FactoryMod Configuration 2.0
 
-A factory and recipe list can be found [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list). It contains the following features.
+A factory and recipe list can be found [here](#factory-list). It contains the following features.
 
 1.  There are efficient factories for stone, charcoal, iron, gold and diamond production.
-1.  There are efficient factories for all iron, gold and diamond tools and armor. Gold factories produce items with unbreaking III and a variety of other enchantments of a more utilitarian variety, search [the config](https://github.com/gmlaxfanatic/FactoryMod/blob/master/config.yml) for detailed information.
+1.  There are efficient factories for all iron, gold and diamond tools and armor. Gold factories produce items with unbreaking III and a variety of other enchantments of a more utilitarian variety, search [the config](/blob/master/config.yml) for detailed information.
 1.  There is an efficient factory for crafted foods and one for cooked meat.
 1.  There are factories for the efficient dyeing of natural wool colors.
 
-[Click here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for more details.
+[Click here](#factory-list) for more details.
 
 ##Tutorial
 
-###[Here is a video tutorial of the mod.](https://www.youtube.com/watch?v=hA-7g1q7gsk&feature=youtu.be) The in game mechanics remain the same, but the factories and recipes may have changed, so look [here](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list) for that information.
+###[Here is a video tutorial of the mod.](https://www.youtube.com/watch?v=hA-7g1q7gsk&feature=youtu.be) The in game mechanics remain the same, but the factories and recipes may have changed, so look [here](#factory-list) for that information.
 
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
 1.  Place a furnace, crafting table and chest in a line like above (the chest and furnace positions may be switched).
-2.  Insert the **exact** amount of materials required for the factory into the chest, shown in [the factory list](https://github.com/gmlaxfanatic/FactoryMod/wiki#factory-list).
+2.  Insert the **exact** amount of materials required for the factory into the chest, shown in [the factory list](#factory-list).
 3.  Use left click the crafting table while holding the **stick**. By poking it you have created a factory.
 4.  Left click on the crafting table with a stick to cycle through the recipes available to the factory.
 5.  Left click on the chest while holding a stick to see a summary of the currently selected recipe.
@@ -53,7 +53,7 @@ When any of the three blocks which make up the factory are destroyed the factory
 ###Factory Repair and Removal
 Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory becomes nonfunctional and will be removed in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (currently repairing a factory from 0-100% costs 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block is replaced and the factory repaired within 14 days or it will be removed.
 ###Redstone Control of Factories
-Factories can be setup so that they can be controlled via a redstone input, [see this page for more information](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
+Factories can be setup so that they can be controlled via a redstone input, [see this page for more information](Redstone-Control).
 
 ## Recipes
 ### Inputs
@@ -71,27 +71,27 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 ## Redstone Control
 
-Factories can be controlled with redstone. See [Redstone Control](https://github.com/gmlaxfanatic/FactoryMod/wiki/Redstone-Control).
+Factories can be controlled with redstone. See [Redstone Control](Redstone-Control).
 
 ##Printing Presses 
 
-Printing Presses are a unique type of factory which allows for mass produced and watermarked books and phamphlets. [Read here for more details](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press)
+Printing Presses are a unique type of factory which allows for mass produced and watermarked books and phamphlets. [Read here for more details](Printing-Press)
 
 
 
 ##Factory List
 
--  [Enchanting](https://github.com/gmlaxfanatic/FactoryMod/wiki#enchanting)
+-  [Enchanting](#enchanting)
 
--  [Smelting](https://github.com/gmlaxfanatic/FactoryMod/wiki#smelting)
+-  [Smelting](#smelting)
 
-- [Mechanisms](https://github.com/gmlaxfanatic/FactoryMod/wiki#mechanism)
+- [Mechanisms](#mechanism)
 
--  [Food](https://github.com/gmlaxfanatic/FactoryMod/wiki#food)
+-  [Food](#food)
 
--  [Equipment](https://github.com/gmlaxfanatic/FactoryMod/wiki#equipment)
+-  [Equipment](#equipment)
 
--  [Items](https://github.com/gmlaxfanatic/FactoryMod/wiki#items)
+-  [Items](#items)
 
 <h3>
 <a name="wiki-enchanting" class="anchor" href="#wiki-enchanting"><span class="octicon octicon-link"></span></a>Enchanting</h3>
@@ -227,7 +227,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 * Print pamphlets
 * Print security notes
 </code></pre>
-**[See documentation for details](https://github.com/gmlaxfanatic/FactoryMod/wiki/Printing-Press)**
+**[See documentation for details](Printing-Press)**
 
 <br>
 <br>
