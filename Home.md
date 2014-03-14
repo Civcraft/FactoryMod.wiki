@@ -255,6 +255,9 @@ Printing Presses are a unique type of factory which allows for mass produced and
 128 Pistons for 48 Redstone, 320 Cobblestone, 128 Iron Ingot, 32 Chests for 1 Charcoal
 
 32 Sticky Pistons for 12 Redstone, 32 Iron Ingot, 8 Chests, 16 Slimeballs for 1 Charcoal
+
+64 Hoppers for 32 Chests, 192 Iron ingots, using 1 iron
+
 </code></pre>
 
 <h3>
