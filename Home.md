@@ -258,7 +258,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 64 Hoppers for 32 Chests, 192 Iron ingots, using 1 Charcoal
 
-64 Jukeboxes for 32 Chests, 48 diamonds
+64 Jukeboxes for 32 Chests, 48 diamonds, using 1 Charcoal
 
 </code></pre>
 
