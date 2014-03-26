@@ -158,7 +158,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 768 Glass panes for 192 Glass using ?? Charcoal
 
-768 bottles for 256 Sand using ?? Charcoal
+768 bottles for 256 Sand using 32 Charcoal
 
 64 Red Sand for 64 Sand using ??? Charcoal
 
