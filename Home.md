@@ -244,7 +244,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 32 Daylight Sensor for 8 Chests, 64 Netherquartz, 64 Glass for 1 Charcoal
 </code></pre>
 
-<p><strong>Advanced Redstone Mechanism Factory</strong> - 960 Redstone, 256 Glowstone, 72 Chests, 576 Iron Ingot, 128 Slimeballs</p>
+<p><strong>Advanced Redstone Mechanism Factory</strong> - 960 Redstone, 256 Glowstone, 72 Chests, 576 Iron Ingot, 64 Slimeball, 64 Diamond</p>
 
 <pre><code>64 Noteblocks for 32 Redstone, 48 Chests for 1 Charcoal
 
