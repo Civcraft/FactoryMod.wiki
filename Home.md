@@ -147,6 +147,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 512 Charcoal for 256 Jungle Wood using 12 Charcoal
 
 512 Charcoal for 256 Acacia Wood using 12 Charcoal
+
 512 Charcoal for 256 Coal using 12 Charcoal
 </code></pre>
 
