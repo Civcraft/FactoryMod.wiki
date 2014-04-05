@@ -98,7 +98,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 <p><strong>Diamond Cauldron</strong> - 50 Diamond</p>
 
-<pre><code>128 Exp Bottle for 128 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 128 Rotten Flesh, 32 Red Mushroom, 32 Vine, 128 Bread, 32 Grilled Pork using 1 Charcoal
+<pre><code>128 Exp Bottle for 128 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 128 Rotten Flesh, 32 Red Mushroom, 32 Vine, 128 Bread, 420 Grilled Pork using 1 Charcoal
 
 128 Exp Bottle for 128 Glass Bottle, 64 Nether Wart, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 128 Rotten Flesh, 64 Brown Mushroom, 32 Vine, 256 Baked Potato, 16 Cooked Chicken using 1 Charcoal
 
