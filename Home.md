@@ -469,9 +469,9 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 <p><strong>Rail Factory</strong> - 320 Iron Ingot, 128 Stick, 192 Gold Ingot, 32 Redstone</p>
 
-<pre><code>528 Rail for 128 Iron Ingot, 32 Stick using 1 Charcoal
+<pre><code>576 Rail for 128 Iron Ingot, 16 Stick using 1 Charcoal
 
-102 Powered Rail for 64 Gold Ingot, 10 Redstone, 10 Stick using 1 Charcoal
+128 Powered Rail for 72 Gold Ingot, 8 Redstone, 8 Stick using 1 Charcoal
 
 32 Detector Rail for 18 Iron ingot, 2 Redstone Dust using 1 Charcoal
 
