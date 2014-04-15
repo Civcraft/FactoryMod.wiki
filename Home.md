@@ -165,6 +165,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 756 Glass for 512 Sandstone using ??? Charcoal
 
+1 Base for 16 diamond ore and 32 redstone ore using ??? Charcoal
+
 </code></pre>
 
 <p><strong>Ore Smelter</strong> - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond</p>
@@ -497,6 +499,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 18 Flint and steel for 9 Iron Ingot using 1 Charcoal
 
+1 Gearbox for 4 Iron Block and 8 Gold Ore
 </code></pre>
 
 
@@ -782,3 +785,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 	1 Iron Horse Armor for 64 Iron using 10 Charcoal
 
 	1 Gold Horse Armor for 64 Gold using 10 Charcoal
+
+
+**Bastion_Factory** - 64 Silicon Tetranitratobihydrotrioxycarbon, 64 Smaragdus, 8 Flooring, 8 Framing, 8, Gearbox, Base, walls
+	32 Bastions for 16 Silicon Tetranitratobihydrotrioxycarbon, 2 Smaragdus, 16 Rations, 1 Flooring, 1 Framing, 1 Objet d'art, 1 Gearbox, 1 Base, and 1 Base
