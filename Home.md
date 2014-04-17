@@ -116,6 +116,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 42 Exp Bottle for 42 Glass Bottle, 128 Carrot, 64 Cocoa, 64 Pumpkin, 64 Cactus, 64 Bread, 32 Cooked Beef using 1 Charcoal
 
 42 Exp Bottle for 42 Glass Bottle, 256 Nether Wart, 64 Melon, 64 Sugar Cane, 512 Cookie, 64 Baked Potato, 64 Grilled Pork using 1 Charcoal
+
+16 Smaragdus for 16 Emerald Block using 32 Charcoal
 </code></pre>
 
 <p><strong>Wood Cauldron</strong> - 1024 Stick</p>
@@ -178,6 +180,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 224 Gold Ingot for 32 Gold Ore using 2 Charcoal
 
 48 Diamond for 16 Diamond Ore using 1 Charcoal
+
+1 Base for 16 Diamond Ore, 32 Redstone Ore using 1 Charcoal
 </code></pre>
 
 <p><strong>Fancy Ore Smelter</strong> - 1536 Lapis Lazuli, 1152 Redstone, 576 Netherquartz</p>
@@ -187,6 +191,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 1024 Redstone for 128 Redstone Ore using 8 Charcoal
 
 192 Netherquartz for 64 Netherquartz Ore using 3 Charcoal
+
+4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Charcoal
 </code></pre>
 
 <p><strong>Kiln</strong> - 1280 Clay Blocks, 256 Charcoal</p>
@@ -210,6 +216,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 64 Mossy Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Vine using 32 Charcoal
 
 64 Chiseled Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Gravel using 32 Charcoal
+
+1 Flooring for 64 Nether Brick, 32 Clay Ball using 1 Charcoal
 </code></pre>
 
 <p><strong>Stone Smelter</strong> - 2048 Stone</p>
@@ -290,6 +298,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 128 Cooked Beef for 64 Raw Beef using 3 Charcoal
 
 128 Cooked Salmon for 64 Raw salmon using 3 Charcoal
+
+32 Rations for 256 Wheat, 32 Bowls using 1 Charcoal
 </code></pre>
 
 <h3>
@@ -466,6 +476,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 64 bookshelves for 192 Paper, 48 Leather, 8 Chests using ??? Charcoal
 
+1 Framing for 64 Chests, 4 Iron Blocks using 1 Charcoal
+
 </code></pre>
 
 
@@ -510,6 +522,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 128 Fire Charges for 16 Gunpowder, 16 Blaze powder using 1 Charcoal
 
+8 Silicon Tetranitratobihydrotrioxycarbon for 8 Gunpowder, 32 Quartz, 32 Podzol, 8 Coal Block, 2 Water Buckets using 1 Charcoal
+
 </code></pre>
 
 <p><strong>Bio Lab</strong> - 512 Oak Saplings, 512 Grass Blocks  </p>
@@ -533,6 +547,8 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 <pre><code>576 Packed Ice for 576 Ice using 1 Charcoal
 
+8 Pure Ice for 512 Compact Ice, 32 Leather using 1 Charcoal
+
 </code></pre>
 ------------
 
@@ -552,9 +568,11 @@ Printing Presses are a unique type of factory which allows for mass produced and
 <a name="wiki-items" class="anchor" href="#wiki-clay-glass"><span class="octicon octicon-link"></span>
 </a>Glass and Clay Dying</h3>
 
-<p><strong>Stained Glass Processing</strong> - 20 of each of the following:Lapis Lazuli, Gray Dye,  Cocoa, Purple Dye, Dandelion Yellow, Ink Sak, Magenta Dye, Pink Dye, Cyan Dye, Orange Dye, Cactus Green, Bone Meal, Light Gray Dye, Light Blue Dye, Rose Red, Lime Dye, Stained Glass(gray), Stained Glass Plane(Gray) </p>
+<p><strong>Stained Glass Processing</strong> - 20 of each of the following:Lapis Lazuli, Gray Dye, Cocoa, Purple Dye, Dandelion Yellow, Ink Sak, Magenta Dye, Pink Dye, Cyan Dye, Orange Dye, Cactus Green, Bone Meal, Light Gray Dye, Light Blue Dye, Rose Red, Lime Dye, Stained Glass(gray), Stained Glass Plane(Gray) </p>
 
 <pre><code>64 stained colored glass for 64 Stained glass panes, and 4 of the desired dye using 1 Charcoal
+
+1 Objet D'art for 16 of each of the following: Lapis Lazuli, Gray Dye, Cocoa, Purple Dye, Dandelion Yellow, Ink Sak, Magenta Dye, Pink Dye, Cyan Dye, Orange Dye, Cactus Green, Bone Meal, Light Gray Dye, Light Blue Dye, Rose Red, Lime Dye; and 256 Red Sand using 1 Charcoal
 
 </code></pre>
 
@@ -787,6 +805,6 @@ Printing Presses are a unique type of factory which allows for mass produced and
 	1 Gold Horse Armor for 64 Gold using 10 Charcoal
 
 
-**Bastion_Factory** - 64 Silicon Tetranitratobihydrotrioxycarbon, 64 Smaragdus, 8 Flooring, 8 Framing, 8, Gearbox, Base, walls
+**Bastion Factory** - 64 Silicon Tetranitratobihydrotrioxycarbon, 64 Smaragdus, 8 Flooring, 8 Framing, 8, Gearbox, 8 Base, 8 walls
 
 	32 Bastions for 16 Silicon Tetranitratobihydrotrioxycarbon, 2 Smaragdus, 16 Rations, 1 Flooring, 1 Framing, 1 Objet d'art, 1 Gearbox, 1 Base, and 1 Base
