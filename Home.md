@@ -167,8 +167,6 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 756 Glass for 512 Sandstone using ??? Charcoal
 
-1 Base for 16 diamond ore and 32 redstone ore using ??? Charcoal
-
 </code></pre>
 
 <p><strong>Ore Smelter</strong> - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond</p>
