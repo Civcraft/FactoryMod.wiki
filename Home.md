@@ -282,7 +282,9 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 256 Bread for 384 Wheat using 12 Charcoal
 
-256 Pumpkin Pie for 192 Sugar, 192 Eggs, 192 Pumkin using 12 Charcoal
+24 Cake, 18 Bucket for 36 Sugar, 13 Egg, 54 Wheat, 18 Milk Bucket using 12 Charcoal
+
+256 Pumpkin Pie for 192 Sugar, 192 Eggs, 192 Pumpkin using 12 Charcoal
 </code></pre>
 
 <p><strong>Grill</strong> - 192 Cooked Chicken, 16 Cooked Fish, 16 Cooked Salmon, 160 Grilled Pork, 64 Cooked Beef</p>
