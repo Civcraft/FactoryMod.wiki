@@ -122,17 +122,17 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 <p><strong>Wood Cauldron</strong> - 1024 Stick</p>
 
-<pre><code>24 Exp Bottle for 24 Glass Bottle, 1280 Wheat using 1 Charcoal
+<pre><code>8 Exp Bottle for 8 Glass Bottle, 1280 Wheat using 1 Charcoal
 
-24 Exp Bottle for 24 Glass Bottle, 143 Hay Bales using 1 Charcoal
+8 Exp Bottle for 8 Glass Bottle, 143 Hay Bales using 1 Charcoal
 
-10 Exp Bottle for 10 Glass Bottle, 1280 Nether Wart using 1 Charcoal
+4 Exp Bottle for 4 Glass Bottle, 1280 Nether Wart using 1 Charcoal
 
-10 Exp Bottle for 10 Glass Bottle, 1280 Baked Potato using 1 Charcoal
+5 Exp Bottle for 5 Glass Bottle, 1280 Baked Potato using 1 Charcoal
 
-14 Exp Bottle for 14 Glass Bottle, 1280 Carrots using 1 Charcoal
+6 Exp Bottle for 6 Glass Bottle, 1280 Carrots using 1 Charcoal
 
-8 Exp Bottle for 8 Glass Bottle, 1280 Cookie using 1 Charcoal
+4 Exp Bottle for 4 Glass Bottle, 1280 Cookie using 1 Charcoal
 </code></pre>
 
 <h3>
