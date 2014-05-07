@@ -518,7 +518,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 <p><strong>Explosives Factory</strong> - 384 Gunpowder, 384 Sand, 64 Blaze powder </p>
 
-<pre><code>64 TNT for 128 Gunpowder, 128 Sand using 1 Charcoal
+<pre><code>64 TNT for 128 Gunpowder, 128 Sand using 64 Charcoal
 
 128 Fire Charges for 16 Gunpowder, 16 Blaze powder using 1 Charcoal
 
