@@ -22,10 +22,10 @@ The printing press is used for duplicating books and printing pamphlets and wate
 Be aware when constructing/using the press:
 
 * The press starts taking inputs immediately when turned on, and can run continuously if fed enough materials.
-* The press takes time for pages to pass through. At full tick rate, it takes 2 minutes for the first printed results to emerge. At 10 tps (during high server load) it would take 4 minutes.
+* The press takes time for pages to pass through. At full tick rate, it takes 30 seconds for the first printed results to emerge. At 10 tps (during high server load) it would take a minute.
 * Shutting off the press or running out of fuel will destroy any materials inside it at the time. This is deliberate.
-* The press is primarily for bulk printing. It only loads paper in multiples of 16 and ink in multiples of 2.
-* If the chest fills up, any emerging results will be destroyed. This is the case is all factories, but continuous production makes it a real risk when printing books, which don't stack.
+* The press is primarily for bulk printing. Printing small quantities will be inefficient.
+* Note - like other factories, if the chest fills up, any emerging results will be destroyed.
 
 ## Construction
 
@@ -57,7 +57,7 @@ To begin, put your source book in the chest. You can use a signed book, or can u
 
 ![Source book and cost](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.53.png)
 
-You will also need to add the cost of setting the plates. In the default config this is 20 iron ingots and 5 gold nuggets. The screenshot only shows the iron - gold was added later.
+You will also need to add the cost of setting the plates. In the default config this is 1 iron ingots and 1 gold nugget per page of the book (max cost 16 of each). The screenshot only shows iron - gold was added later.
 
 ![Cost to set plates](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.33.54.png)
 
@@ -85,7 +85,7 @@ Above all, do not remove or change the plates while running. The press will shut
 
 ### Pamphlets
 
-The pamphlets are the cheapest thing to print, by default only taking 8 paper and 1 ink per 32 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited (140 characters), but they can be cheaply produced in bulk.
+The pamphlets are the cheapest thing to print, by default only taking 4 paper and 1 ink per 32 pamphlets. They are sheets of paper with the title and a snippet of content from the first page of a book. Their content is very limited (140 characters), but they can be cheaply produced in bulk.
 
 ![Materials for pamphlets](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.35.11.png)
 
@@ -113,7 +113,7 @@ Be extremely careful to take the books as they emerge as they don't stack. If th
 
 ### Security notes
 
-Security notes are similar to pamphlets but with anti-duplication features. For this they take more materials - 16 paper, 2 ink, 1 gold nugget and 6 cactus green per 64 (stack).
+Security notes are similar to pamphlets but with anti-duplication features. For this they take a couple of extra materials (gold nugget, cactus green). The total cost is 16 paper, 4 ink, 1 gold nugget and 6 cactus green per 128 (2 stacks).
 
 ![Materials for security notes](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.37.42.png)
 
@@ -129,6 +129,4 @@ These could be used for tickets, currency, bearer bonds, or any other applicatio
 
 In the default configuration the press burns 12 fuel before the first results start emerging, taking 2 minutes to do so. This adds a constant extra fuel cost of 12 to each run, so large runs will be more fuel and time efficient than short ones.
 
-For books, if P is the number of stacks of paper the press uses in a run, it will take 16P + 12 fuel. Efficiency is 16P / (16P + 12). A run of one stack will print at 57% fuel efficiency, a run of 3 stacks is 80% efficient and a double chest of paper fed in (52) is 98.6% of the maximum possible time and fuel efficiency.
-
-Pamphlets and security notes process double the paper per tick. Efficiency is 8P / (8P + 12). A run of one stack will print at 40% fuel efficiency, a run of 3 stacks is 67% efficient and a double chest of paper fed in (52) is 97.2% of the maximum possible time and fuel efficiency.
+If P is the number of stacks of paper the press uses in a run, it will take 16P + 6 fuel. Efficiency is 16P / (16P + 6). A run of one stack will print at 67% fuel efficiency, a run of 3 stacks is 89% efficient and a double chest of paper fed in (52) is 99% efficient.
