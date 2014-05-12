@@ -135,6 +135,24 @@ Printing Presses are a unique type of factory which allows for mass produced and
 4 Exp Bottle for 4 Glass Bottle, 1280 Cookie using 1 Charcoal
 </code></pre>
 
+**Mad Scientist Laboratory** - 512 glass bottles, 16 pig eggs, 16 squid eggs, 16 horse eggs, 16 villager eggs, 1 pair unused, unnamed silk touch shears
+
+Burns emeralds instead of charcoal - magic required.
+
+	16 Pigman eggs for 16 Villager eggs, 16 Pig eggs
+
+	8 Zombie eggs for 16 Villager eggs, 512 Rotten flesh
+
+	8 Skeleton eggs for 16 Zombie eggs, 256 bones, 64 blaze powder
+
+	8 Creeper eggs for 16 Skeleton eggs, 32 Blaze powder, 16 TNT, 32 Lime wool
+
+	4 Witch eggs for 16 Villager eggs, 16 Ghasts' tears
+
+	4 Spider eggs for 16 Squid eggs, 16 Cow eggs, 256 Spider eyes
+
+	8 Cave spider eggs for 16 Spider eggs, 128 Poisonous potatoes, 256 Spider eyes
+
 <h3>
 <a name="wiki-smelting" class="anchor" href="#wiki-smelting"><span class="octicon octicon-link"></span></a>Smelting</h3>
 
