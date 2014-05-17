@@ -517,17 +517,19 @@ Burns emeralds instead of charcoal - magic required.
 ------------
 <p><strong>Iron Forge</strong> - 1152 Iron Ingot</p>
 
-<pre><code>18 Shears for 18 Iron Ingot using 1 Charcoal
+<pre><code>18 Shears for 18 Iron Ingot using ??? Charcoal
 
-16 Anvils for 256 Iron Ingot using 1 Charcoal
+16 Anvils for 256 Iron Ingot using ??? Charcoal
 
-64 Tripwire Hooks for 16 Iron Ingot using 1 Charcoal
+64 Tripwire Hooks for 16 Iron Ingot using ??? Charcoal
 
-64 Buckets for 96 Iron Ingot using 1 Charcoal
+64 Buckets for 96 Iron Ingot using ??? Charcoal
 
-18 Iron Doors for 54 Iron Ingot using 1 Charcoal
+256 Iron Bars for 24 Iron Ingot using ??? Charcoal
 
-18 Flint and steel for 9 Iron Ingot using 1 Charcoal
+18 Iron Doors for 54 Iron Ingot using ??? Charcoal
+
+18 Flint and steel for 9 Iron Ingot using ??? Charcoal
 
 1 Gearbox for 4 Iron Block and 8 Gold Ore
 </code></pre>
