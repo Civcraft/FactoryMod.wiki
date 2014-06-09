@@ -177,13 +177,13 @@ Burns emeralds instead of charcoal - magic required.
 
 384 Sandstone for 512 Sand using 16 Charcoal
 
-768 Glass panes for 192 Glass using ?? Charcoal
+768 Glass panes for 192 Glass using 16 Charcoal
 
 768 bottles for 256 Sand using 32 Charcoal
 
-64 Red Sand for 64 Sand using ??? Charcoal
+64 Red Sand for 64 Sand using 8 Charcoal
 
-756 Glass for 512 Sandstone using ??? Charcoal
+756 Glass for 512 Sandstone using 3 Charcoal
 
 </code></pre>
 
@@ -480,19 +480,19 @@ Burns emeralds instead of charcoal - magic required.
 
 
 <p><strong>Carpentry factory</strong> - 384 Paper, 128 Chests, 128 Leather
-<pre><code>256 Fences for 12 Chest using ??? Charcoal
+<pre><code>256 Fences for 12 Chest using 8 Charcoal
 
-24 boats for 8 chests using ??? Charcoal
+24 boats for 8 chests using 8 Charcoal
 
-64 Signs for 8 Chests using ??? Charcoal
+64 Signs for 8 Chests using 8 Charcoal
 
-256 Ladders for 8 Chests using ??? Charcoal
+256 Ladders for 8 Chests using 8 Charcoal
 
-256 Trap doors for 48 Chests using ??? Charcoal
+256 Trap doors for 48 Chests using 8 Charcoal
 
-64 Item Frames for 48 Leather, 8 Chests using ??? Charcoal
+64 Item Frames for 48 Leather, 8 Chests using 16 Charcoal
 
-64 bookshelves for 192 Paper, 48 Leather, 8 Chests using ??? Charcoal
+64 bookshelves for 192 Paper, 48 Leather, 8 Chests using 16 Charcoal
 
 1 Framing for 64 Chests, 4 Iron Blocks using 1 Charcoal
 
@@ -517,19 +517,19 @@ Burns emeralds instead of charcoal - magic required.
 ------------
 <p><strong>Iron Forge</strong> - 1152 Iron Ingot</p>
 
-<pre><code>18 Shears for 18 Iron Ingot using ??? Charcoal
+<pre><code>18 Shears for 18 Iron Ingot using 4 Charcoal
 
-16 Anvils for 256 Iron Ingot using ??? Charcoal
+16 Anvils for 256 Iron Ingot using 32 Charcoal
 
-64 Tripwire Hooks for 16 Iron Ingot using ??? Charcoal
+64 Tripwire Hooks for 16 Iron Ingot using 8 Charcoal
 
-64 Buckets for 96 Iron Ingot using ??? Charcoal
+64 Buckets for 96 Iron Ingot using 16 Charcoal
 
-256 Iron Bars for 24 Iron Ingot using ??? Charcoal
+256 Iron Bars for 24 Iron Ingot using 16 Charcoal
 
-18 Iron Doors for 54 Iron Ingot using ??? Charcoal
+18 Iron Doors for 54 Iron Ingot using 8 Charcoal
 
-18 Flint and steel for 9 Iron Ingot using ??? Charcoal
+18 Flint and steel for 9 Iron Ingot using 4 Charcoal
 
 1 Gearbox for 4 Iron Block and 8 Gold Ore
 </code></pre>
