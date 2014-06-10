@@ -309,7 +309,7 @@ Burns emeralds instead of charcoal - magic required.
 
 <pre><code>128 Cooked Chicken for 64 Raw Chicken using 3 Charcoal
 
-128 Cooked Fish for 64 Raw Fish using 3 Charcoal
+256 Cooked Fish for 64 Raw Fish using 3 Charcoal
 
 128 Grilled Pork for 64 Pork using 3 Charcoal
 
