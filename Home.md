@@ -153,6 +153,8 @@ Burns emeralds instead of charcoal - magic required.
 
 	8 Cave spider eggs for 16 Spider eggs, 128 Poisonous potatoes, 256 Spider eyes
 
+    4 Ghast eggs for 8 Ghast Tears, 64 Fire Charges, 4 Dispensers, 256 White Carpets, 4 Furnaces, 256 Charcoal, 4 Villager Eggs
+
 <h3>
 <a name="wiki-smelting" class="anchor" href="#wiki-smelting"><span class="octicon octicon-link"></span></a>Smelting</h3>
 
@@ -539,6 +541,8 @@ Burns emeralds instead of charcoal - magic required.
 <p><strong>Explosives Factory</strong> - 384 Gunpowder, 384 Sand, 64 Blaze powder </p>
 
 <pre><code>64 TNT for 128 Gunpowder, 128 Sand using 64 Charcoal
+
+32 Eyes of Ender for 32 Ender Pearl, 16 Blaze Powder
 
 128 Fire Charges for 16 Gunpowder, 16 Blaze powder using 1 Charcoal
 
