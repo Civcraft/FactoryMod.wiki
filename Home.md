@@ -277,7 +277,7 @@ Burns emeralds instead of charcoal - magic required.
 
 <pre><code>64 Noteblocks for 32 Redstone, 48 Chests for 1 Charcoal
 
-64 Dispensers for 32 Redstone, 320 Cobblestone, 128 String, 8 Chests for 1 Charcoal
+64 Dispensers for 32 Redstone, 320 Cobblestone, 128 String, 4 Chests for 1 Charcoal
 
 128 Redstone Lamps for 256 Redstone, 128 Glowstone for 1 Charcoal
 
