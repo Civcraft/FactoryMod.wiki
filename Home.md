@@ -135,7 +135,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 4 Exp Bottle for 4 Glass Bottle, 1280 Cookie using 1 Charcoal
 </code></pre>
 
-**Mad Scientist Laboratory** - 512 glass bottles, 16 pig eggs, 16 squid eggs, 16 horse eggs, 16 villager eggs, 1 unused, unnamed silk touch shears
+**Mad Scientist Laboratory** - 512 glass bottles, 16 pig eggs, 16 squid eggs, 16 horse eggs, 16 villager eggs, 1 silk touch enchantment book
 
 Burns emeralds instead of charcoal - magic required.
 
