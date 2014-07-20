@@ -117,7 +117,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 42 Exp Bottle for 42 Glass Bottle, 256 Nether Wart, 64 Melon, 64 Sugar Cane, 512 Cookie, 64 Baked Potato, 64 Grilled Pork using 1 Charcoal
 
-16 Smaragdus for 16 Emerald Block using 32 Charcoal
+16 Smaragdus for 16 Emerald Block using 16 Charcoal
 </code></pre>
 
 <p><strong>Wood Cauldron</strong> - 1024 Stick</p>
