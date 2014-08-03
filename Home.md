@@ -552,19 +552,31 @@ Burns emeralds instead of charcoal - magic required.
 
 <p><strong>Bio Lab</strong> - 512 Oak Saplings, 512 Grass Blocks  </p>
 
-<pre><code>64 Spruce Saplings for 64 Oak Saplings using ??? Charcoal
+<pre><code>64 Spruce Saplings for 64 Oak Saplings using 32 Charcoal
 
-64 Birch Saplings for 64 Oak Saplings using ??? Charcoal
+64 Birch Saplings for 64 Oak Saplings using 32 Charcoal
 
-64 Jungle Saplings for 64 Oak Saplings using ??? Charcoal
+64 Jungle Saplings for 64 Oak Saplings using 32 Charcoal
 
-64 Acacia Saplings for 64 Oak Saplings using ??? Charcoal
+64 Acacia Saplings for 64 Oak Saplings using 32 Charcoal
 
-64 Dark Oak Saplings for 64 Oak Saplings using ??? Charcoal
+64 Dark Oak Saplings for 64 Oak Saplings using 32 Charcoal
 
-64 Grassless Dirt for 64 Grass using ??? Charcoal
+64 Grassless Dirt for 64 Grass Blocks using 8 Charcoal
 
-64 Podzol for 64 Grass using ??? Charcoal
+64 Podzol for 64 Grass Blocks using 8 Charcoal
+
+4 Sunflowers for 8 Dandelions and 8 Sugar Cane using 1 Charcoal
+
+4 Lilacs for 8 Poppies and 8 Oak Saplings using 1 Charcoal
+
+4 Double Tall Grass for 16 Grass using 1 Charcoal
+
+4 Large Ferns for 16 Grass using 1 Charcoal
+
+4 Rose Bushes for 8 Poppies and 8 Cactus using 1 Charcoal
+
+4 Peonies for 8 Poppies and 8 Oak Leaves using 1 Charcoal
 </code></pre>
 ----------------------------
 <p><strong>Crystallisation Factory</strong> - 2048 Ice, 256 Charcoal</p>
