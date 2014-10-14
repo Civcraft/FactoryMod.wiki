@@ -107,10 +107,6 @@ Books will be duplicates of the original, with a default cost of 4 paper + 1 ink
 
 ![Change mode to print books](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.36.25.png)
 
-Be extremely careful to take the books as they emerge as they don't stack. If the chest fills up, any books that would be produced after that will be lost!
-
-![Book overload](http://mcfiles.e4u1.net/fmprintingpress/screenshots/2013-06-07_16.36.46.png)
-
 ### Security notes
 
 Security notes are similar to pamphlets but with anti-duplication features. For this they take a couple of extra materials (gold nugget, cactus green). The total cost is 16 paper, 4 ink, 1 gold nugget and 6 cactus green per 128 (2 stacks).
