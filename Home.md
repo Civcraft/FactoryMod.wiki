@@ -840,6 +840,8 @@ Burns emeralds instead of charcoal - magic required.
 
 	1 Gold Horse Armor for 64 Gold using 10 Charcoal
 
+        4 Donkey Double Chests for 8 Ender Chests, 4 Saddles using using 10 Charcoal
+
 
 **Bastion Factory** - 64 Silicon Tetranitratobihydrotrioxycarbon, 64 Smaragdus, 8 Flooring, 8 Framing, 8, Gearbox, 8 Base, 32 walls
 
