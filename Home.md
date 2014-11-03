@@ -475,7 +475,9 @@ Burns emeralds instead of charcoal - magic required.
 
 1 Gold Horse Armor for 64 Gold using 10 Charcoal
 
-8 Leads for 16 String, 4 Slimeballs
+8 Leads for 16 String, 4 Slimeballs using 10 Charcoal
+
+4 Donkey Double Chests for 8 Ender Chests, 4 Saddles using using 10 Charcoal
 
 </code></pre>
 
@@ -825,22 +827,6 @@ Burns emeralds instead of charcoal - magic required.
 
 64 Lime Wool for 64 White Wool, 4 Lime Dye using 1 Charcoal
 </code></pre>
-
-
-
-
-
-**Animal Husbandry factory** - 64 Hay Bales, 64 Iron Blocks, 64 Golden Apples
-
-	8 Saddles for 64 White Wool, 64 Leather, 16 Diamonds using 10 Charcoal
-
-	1 Diamond Horse Armor for 64 Diamonds using 10 Charcoal
-
-	1 Iron Horse Armor for 64 Iron using 10 Charcoal
-
-	1 Gold Horse Armor for 64 Gold using 10 Charcoal
-
-        4 Donkey Double Chests for 8 Ender Chests, 4 Saddles using using 10 Charcoal
 
 
 **Bastion Factory** - 64 Silicon Tetranitratobihydrotrioxycarbon, 64 Smaragdus, 8 Flooring, 8 Framing, 8, Gearbox, 8 Base, 32 walls
