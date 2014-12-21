@@ -592,11 +592,11 @@ Burns emeralds instead of charcoal - magic required.
 
 <p><strong>Aspect Factory</strong> - 1536 Nether Brick, 1152 Redstone, 576 Nether Quartz </p>
 
-<pre><code> 1 "Aspect of TERRA" for 36 Emerald Block, 24 Diamond Block, 12 Gold Ore, 16 Slime Balls, 12 Anvil using  32 Charcoal
+<pre><code> 1 "Aspect of TERRA" for 24 Emerald Block, 24 Diamond Block, 8 Gold Ore, 8 Slime Balls, 8 Anvil using  32 Charcoal
 
-1 "Aspect of END" for 256 Ender Pearl, 256 Ender Chests, 768 End Stone using 26 Charcoal
+1 "Aspect of END" for 256 Ender Pearl, 256 Ender Chests, 1024 End Stone using 26 Charcoal
 
-1 "Aspect of NETHER" for 24 Ghast Tears, 768 Netner Quartz Ore, 768 Glowstone using 26 Charcoal
+1 "Aspect of NETHER" for 16 Ghast Tears, 512 Netner Quartz Ore, 512 Glowstone using 26 Charcoal
 
 
 
