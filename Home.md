@@ -224,7 +224,7 @@ Burns emeralds instead of charcoal - magic required.
 
 <p><strong>Netherbrick Factory</strong> - 2048 Netherrack, 256 Charcoal</p>
 
-<pre><code>1024 Netherbrick for 512 Netherrack using 16 Charcoal
+<pre><code>256 Netherbrick Blocks for 512 Netherrack using 16 Charcoal
 </code></pre>
 
 <p><strong>Fancy Stone Brick Smelter</strong> - 512 Stone Brick, 256 Lapis Lazuli</p>
