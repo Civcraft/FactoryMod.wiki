@@ -1,5 +1,11 @@
 # Table of Contents
-1. Introduction
+1. [Introduction](#introduction)
+1. [Making the Nether Factory](#making-the-nether-factory)
+1. [Making the Aspect Factory](#making the aspect factory)
+1. [Total Cost for Making 8 of each Aspect](#total-cost-for-making-8-of-each-aspect)
+1. [Cost Scaling Formula](#cost-scaling-formula)
+1. [Building the Nether Factory](#building-the-nether-factory)
+1. [Basic of Nether Factory Travel](#basic-of-nether-factory-travel)
 
 # Introduction
 The nether factory allows transportation of a player to the [nether](http://minecraft.gamepedia.com/The_Nether). Traveling through the nether allows for much faster travel compared to the overworld since traveling 1000 blocks within the nether is comparable to traveling 8000 blocks within the overworld (1:8 Ratio).
@@ -48,7 +54,7 @@ The total default cost of making 8 of each type of Aspect (Terra, End, and Nethe
 |Ghast Tear|128|2 stacks|
 |Iron Block|256|4 stacks|
 
-## Cost Scaling Forumla
+## Cost Scaling Formula
 TODO: Jawa is a jerk/this might change so remind me
 
 ## Building the Nether Factory
@@ -61,11 +67,6 @@ Access to the nether factory is limited by Citadel and tickets TODO: TICKETS AND
 
 To make the nether factory accessible to anyone use `/ctpublic` on the nether factory crafting table.
 
-# Repair the Nether Factory
-Repairing the nether factory is the same as repairing any other factory. One diamond block will repair a nether factory to 100%.
-
-TODO: DEGRADATION RATE JAWA IS A JERK
-
 # Basic of Nether Factory Travel
 * Ridable entities (Horses, pigs, minecarts, and the like) can't teleport.
 * Pearls **cannot** be brought into the nether, but they can be brought out of the nether.
@@ -75,3 +76,4 @@ TODO: DEGRADATION RATE JAWA IS A JERK
 * Destroying and replacing the teleporter pad does not seem to damage the factory
 * Teleport pad is self-cleaning to an extent. It will automatically vaporize any blocks three blocks above it every time someone enters. If you want people to die when they arrive for some reason you can have water or lava immediately flow in again from the side, or a cobblestone generator. There are probably evil uses for this property but it would be very expensive.
 * Nothing grows in the nether except for Nether Wart.
+* Repairing the nether factory is the same as repairing any other factory. One diamond block will repair a nether factory to 100%. TODO: DEGRADATION RATE JAWA IS A JERK
