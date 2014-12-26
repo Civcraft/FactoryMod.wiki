@@ -57,11 +57,21 @@ TODO: Jawa is a jerk/this might change so remind me
 1. With a stick, hit the crafting table to create the factory. Hit the crafting table again to change to the **teleport** recipe, which is free and runs indefinitely.
 1. Hit the obsidian with a stick while standing on it and you will be teleported to the nether.
 
+Access to the nether factory is limited by Citadel and tickets TODO: TICKETS AND WHAT THE FUCK THAT IS ABOUT / jawa is a jerk.
+
+To make the nether factory accessible to anyone use `/ctpublic` on the nether factory crafting table.
+
 # Repair the Nether Factory
 Repairing the nether factory is the same as repairing any other factory. One diamond block will repair a nether factory to 100%.
 
 TODO: DEGRADATION RATE JAWA IS A JERK
 
-# 
-
-
+# Basic of Nether Factory Travel
+* Ridable entities (Horses, pigs, minecarts, and the like) can't teleport.
+* Pearls **cannot** be brought into the nether, but they can be brought out of the nether.
+* Level of pad on nether side is not precisely controllable
+* Creating the nether factory in the overworld also creates a teleportation block (An obsidian block) in the nether. It will find an empty y-level in the nether and put it there this isn't quite controllable. 
+* Teleport pad must be obsidian
+* Destroying and replacing the teleporter pad does not seem to damage the factory
+* Teleport pad is self-cleaning to an extent. It will automatically vaporize any blocks three blocks above it every time someone enters. If you want people to die when they arrive for some reason you can have water or lava immediately flow in again from the side, or a cobblestone generator. There are probably evil uses for this property but it would be very expensive.
+* Nothing grows in the nether except for Nether Wart.
