@@ -9,6 +9,8 @@ The nether factory is an end game tech and requires many expensive parts, called
 
 >**Warning:** It is possible to reinforce blocks with Aspects of Terra, which will return a normal diamond. Only have Aspects of Terra in your inventory for when you are going to build the nether factory.
 
+Additionally, the nether factory is very expensive to produce and it is highly recommended to secure it properly within a vault to prevent it from being stolen (TODO: Link to main factorymod page section that explains recovering destroyed factories and how this allows stealing factories / JAWA IS A JERK) from someone else.
+
 ## Making the Aspect Factory
 Making the aspect factory is just like making any other factory. The materials needed for construction are in the following table and can also be found in the [factory list](https://github.com/civcraft/FactoryMod/wiki#factory-list).
 
@@ -50,8 +52,16 @@ The total default cost of making 8 of each type of Aspect (Terra, End, and Nethe
 TODO: Jawa is a jerk/this might change so remind me
 
 ## Building the Nether Factory
+1. Put 8 of each Aspect in a factory.
+1. Within 20 blocks vertically of the crafting table, place an obsidian block with a block of coal under it  either over or below it. You don't need the coal once the factory is completed. 
+1. With a stick, hit the crafting table to create the factory. Hit the crafting table again to change to the **teleport** recipe, which is free and runs indefinitely.
+1. Hit the obsidian with a stick while standing on it and you will be teleported to the nether.
 
+# Repair the Nether Factory
+Repairing the nether factory is the same as repairing any other factory. One diamond block will repair a nether factory to 100%.
 
+TODO: DEGRADATION RATE JAWA IS A JERK
 
+# 
 
 
