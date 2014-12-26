@@ -5,7 +5,7 @@
 The nether factory allows transportation of a player to the [nether](http://minecraft.gamepedia.com/The_Nether). Traveling through the nether allows for much faster travel compared to the overworld since traveling 1000 blocks within the nether is comparable to traveling 8000 blocks within the overworld (1:8 Ratio).
 
 # Making the Nether Factory
-The nether factory is an end game tech and requires many expensive parts, called _aspects_ for its construction. These _aspects_ are produced in the aspect factory.
+The nether factory is an end game tech and requires many expensive parts, called **aspects** for its construction. These **aspects** are produced in the aspect factory.
 
 >**Warning:** It is possible to reinforce blocks with Aspects of Terra, which will return a normal diamond. Only have Aspects of Terra in your inventory for when you are going to build the nether factory.
 
