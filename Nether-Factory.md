@@ -7,6 +7,7 @@ The nether factory allows transportation of a player to the [nether](http://mine
 # Making the Nether Factory
 The nether factory is an end game tech and requires many expensive parts, called _aspects_ for its construction. These _aspects_ are produced in the aspect factory.
 
+>**Warning:** It is possible to reinforce blocks with Aspects of Terra, which will return a normal diamond. Only have Aspects of Terra in your inventory for when you are going to build the nether factory.
 
 ## Making the Aspect Factory
 Making the aspect factory is just like making any other factory. The materials needed for construction are in the following table and can also be found in the [factory list](https://github.com/civcraft/FactoryMod/wiki#factory-list).
