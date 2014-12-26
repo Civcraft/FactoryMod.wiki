@@ -5,6 +5,7 @@
 1.  [Description of a Recipe](#recipes)
 1.  [Redstone Control](#redstone-control)
 1.  [Printing Presses](#printing-presses)
+1.  [Nether Factories](#nether-factories)
 1.  [List of Current Factories and Recipes](#factory-list)
 
 ##What is FactoryMod?
@@ -77,7 +78,9 @@ Factories can be controlled with redstone. See [Redstone Control](Redstone-Contr
 
 Printing Presses are a unique type of factory which allows for mass produced and watermarked books and phamphlets. [Read here for more details](Printing-Press)
 
-
+##Nether Factories
+The nether factory allows transportation of a player to the nether.
+[Read here for more details](https://github.com/Civcraft/FactoryMod/wiki/Nether-Factory)
 
 ##Factory List
 
