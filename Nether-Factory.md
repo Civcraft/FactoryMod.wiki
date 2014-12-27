@@ -5,6 +5,10 @@
 1. [Total Cost for Making 8 of each Aspect](#total-cost-for-making-8-of-each-aspect)
 1. [Cost Scaling Formula](#cost-scaling-formula)
 1. [Building the Nether Factory](#building-the-nether-factory)
+1. [Controlling Nether Factory Access](#controlling-nether-factory-access)
+1. [Limited Access](#limited-access)
+1. [Tickets and Passes](#tickets-and-passes)
+1. [Public Access](#public-access)
 1. [Basic of Nether Factory Travel](#basic-of-nether-factory-travel)
 
 # Introduction
@@ -63,8 +67,26 @@ TODO: Jawa is a jerk/this might change so remind me
 1. With a stick, hit the crafting table to create the factory. Hit the crafting table again to change to the **teleport** recipe, which is free and runs indefinitely.
 1. Hit the obsidian with a stick while standing on it and you will be teleported to the nether.
 
-Access to the nether factory is limited by Citadel and tickets TODO: TICKETS AND WHAT THE FUCK THAT IS ABOUT / jawa is a jerk.
+# Controlling Nether Factory Access
+Nether factory access can be restricted to members of a citadel group, require tickets (One time use) and/or passes (Unlimited use), or made accessible to everyone.
 
+## Limited Access
+Reinforcing the nether factory crafting table with `/ctr group-name` will limit use of the teleportation pad to members of the citadel group. For more information on Citadel see [Citadel: Group Reinforcement](https://github.com/Civcraft/Citadel/wiki#group-reinforcement) and [Citadel: Group Ranks and Adding People to Groups](https://github.com/Civcraft/Citadel/wiki#group-ranks). 
+
+## Tickets and Passes
+Tickets are one time use items that are consumed when clicking the teleportation pad with it, meaning that two tickets are required for a trip into and subsequently out of the nether. Passes are unlimited use unless the owner of the nether factory changes it.
+
+Tickets and passes are both [security notes](https://github.com/Civcraft/FactoryMod/wiki/Printing-Press#security-notes)which can be produced with the [printing press](https://github.com/Civcraft/FactoryMod/wiki/Printing-Press). 
+
+**Setting up Tickets:**
+Place a quantity of two (2) or more of these securities notes into the factory chest, the Nether Factory becomes set for one-time use. Which means that a player holding such a note in hand and left-clicking the teleport block with it will teleport and the note will immediately disappear from the player's inventory (or its count decrease by one if several of them are present) after teleporting occurs.
+
+**Setting up Passes*:*
+Put a single type of security note into the factory chest. Any security notes of that type will work as unlimited use passes.
+
+>**Note:** By putting two of one type of security note in the factory chest and one of an another type if security note will allow both tickets and passes, so you could sell tickets for one price and passes for a more significant amount.
+
+## Public Access
 To make the nether factory accessible to anyone use `/ctpublic` on the nether factory crafting table.
 
 # Basic of Nether Factory Travel
