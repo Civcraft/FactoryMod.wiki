@@ -42,8 +42,6 @@ The aspect factory Produces three types of aspects (Terra, End, and Nether). The
 
 The total default cost of making 8 of each type of Aspect (Terra, End, and Nether) is as follows:
 
->**Note:** The amount of stacks of that item is provided for convenience in the third column.
-
 |Material|Total amount of Item Needed for 8 Aspects|# of Stacks (Provided for Convenience)|
 |---|---|----|
 |Emerald Block|192|3 stacks|
@@ -81,7 +79,7 @@ Tickets and passes are both [security notes](https://github.com/Civcraft/Factory
 **Setting up Tickets:**
 Place a quantity of two (2) or more of these securities notes into the factory chest, the Nether Factory becomes set for one-time use. Which means that a player holding such a note in hand and left-clicking the teleport block with it will teleport and the note will immediately disappear from the player's inventory (or its count decrease by one if several of them are present) after teleporting occurs.
 
-**Setting up Passes*:*
+**Setting up Passes:**
 Put a single type of security note into the factory chest. Any security notes of that type will work as unlimited use passes.
 
 >**Note:** By putting two of one type of security note in the factory chest and one of an another type if security note will allow both tickets and passes, so you could sell tickets for one price and passes for a more significant amount.
