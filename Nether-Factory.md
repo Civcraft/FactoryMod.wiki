@@ -19,7 +19,7 @@ The nether factory is an end game tech and requires many expensive parts, called
 
 >**Warning:** It is possible to reinforce blocks with Aspects of Terra, which will return a normal diamond. Only have Aspects of Terra in your inventory for when you are going to build the nether factory.
 
-Additionally, the nether factory is very expensive to produce and it is highly recommended to secure it properly within a vault to prevent it from being stolen (TODO: Link to main factorymod page section that explains recovering destroyed factories and how this allows stealing factories / JAWA IS A JERK) from someone else.
+Additionally, the nether factory is very expensive to produce and it is highly recommended to secure it properly within a vault to prevent it from being [stolen](https://github.com/Civcraft/FactoryMod/wiki#factory-destruction-and-permissions) by someone else.
 
 ## Making the Aspect Factory
 Making the aspect factory is just like making any other factory. The materials needed for construction are in the following table and can also be found in the [factory list](https://github.com/civcraft/FactoryMod/wiki#factory-list).
