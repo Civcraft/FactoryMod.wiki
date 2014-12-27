@@ -71,10 +71,13 @@ Nether factory access can be restricted to members of a citadel group, require t
 ## Limited Access
 Reinforcing the nether factory crafting table with `/ctr group-name` will limit use of the teleportation pad to members of the citadel group. For more information on Citadel see [Citadel: Group Reinforcement](https://github.com/Civcraft/Citadel/wiki#group-reinforcement) and [Citadel: Group Ranks and Adding People to Groups](https://github.com/Civcraft/Citadel/wiki#group-ranks). 
 
+>**Note:** You can use tickets and passes in addition to this, so you can sell access to your nether factory.
+
 ## Tickets and Passes
 Tickets are one time use items that are consumed when clicking the teleportation pad with it, meaning that two tickets are required for a trip into and subsequently out of the nether. Passes are unlimited use unless the owner of the nether factory changes it.
 
 Tickets and passes are both [security notes](https://github.com/Civcraft/FactoryMod/wiki/Printing-Press#security-notes) which can be produced with the [printing press](https://github.com/Civcraft/FactoryMod/wiki/Printing-Press). 
+
 
 **Setting up Tickets:**
 Place a quantity of two (2) or more of these securities notes into the factory chest, the Nether Factory becomes set for one-time use. Which means that a player holding such a note in hand and left-clicking the teleport block with it will teleport and the note will immediately disappear from the player's inventory (or its count decrease by one if several of them are present) after teleporting occurs.
