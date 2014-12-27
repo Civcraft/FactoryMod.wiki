@@ -59,7 +59,7 @@ TODO: Jawa is a jerk/this might change so remind me
 
 ## Building the Nether Factory
 1. Put 8 of each Aspect in a factory.
-1. Within 20 blocks vertically of the crafting table, place an obsidian block with a block of coal either directly over or below it. You don't need the coal once the factory is completed. 
+1. Within 64 blocks vertically from the crafting table, place an obsidian block with a block of coal either directly over or below it. You don't need the coal once the factory is completed. 
 1. With a stick, hit the crafting table to create the factory. Hit the crafting table again to change to the **teleport** recipe, which is free and runs indefinitely.
 1. Hit the obsidian with a stick while standing on it and you will be teleported to the nether.
 
