@@ -76,3 +76,4 @@ To make the nether factory accessible to anyone use `/ctpublic` on the nether fa
 * Teleport pad is self-cleaning to an extent. It will automatically vaporize any blocks three blocks above it every time someone enters. If you want people to die when they arrive for some reason you can have water or lava immediately flow in again from the side, or a cobblestone generator. There are probably evil uses for this property but it would be very expensive.
 * Nothing grows in the nether except for Nether Wart.
 * Repairing the nether factory is the same as repairing any other factory. One diamond block will repair a nether factory to 100%. TODO: DEGRADATION RATE JAWA IS A JERK
+* If the nether factory uses tickets, then you will need two tickets for a round trip (for getting in and out of the nether) as tickets are a onetime use item.
