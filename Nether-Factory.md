@@ -45,7 +45,7 @@ The total default cost of making 8 of each type of Aspect (Terra, End, and Nethe
 |Emerald Block|192|3 stacks|
 |Ender Chest|2048|32 stacks|
 |Diamond Block|192|3 stacks|
-|Glowstone|4096|4 stacks|
+|Glowstone|4096|64 stacks|
 |Ender Pearl|2048|128 stacks|
 |Gold Ore|64|1 stack|
 |Netherquartz Ore|4096|64 stacks|
