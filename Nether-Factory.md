@@ -43,18 +43,18 @@ The aspect factory Produces three types of aspects (Terra, End, and Nether). The
 The total default cost of making 8 of each type of Aspect (Terra, End, and Nether) is as follows:
 
 |Material|Total amount of Item Needed for 8 Aspects|# of Stacks (Provided for Convenience)|
-|---|---|----|
-|Emerald Block|192|3 stacks|
-|Ender Chest|2048|32 stacks|
-|Diamond Block|192|3 stacks|
-|Glowstone|4096|64 stacks|
-|Ender Pearl|2048|128 stacks|
-|Gold Ore|64|1 stack|
-|Netherquartz Ore|4096|64 stacks|
-|Endstone|8192|128 stacks|
-|Slimeball|64|1 stack|
-|Ghast Tear|128|2 stacks|
-|Iron Block|256|4 stacks|
+|----------------|---------------------------------|--------------------------------------|
+|Emerald Block   |192                              |3 stacks                              |
+|Ender Chest     |2048                             |32 stacks                             |
+|Diamond Block   |192                              |3 stacks                              |
+|Glowstone       |4096                             |64 stacks                             |
+|Ender Pearl     |2048                             |128 stacks                            |
+|Gold Ore        |64                               |1 stack                               |
+|Netherquartz Ore|4096                             |64 stacks                             |
+|Endstone        |8192                             |128 stacks                            |
+|Slimeball       |64                               |1 stack                               |
+|Ghast Tear      |128                              |2 stacks                              |
+|Iron Block      |256                              |4 stacks                              |
 
 ## Cost Scaling Formula
 TODO: Jawa is a jerk/this might change so remind me
