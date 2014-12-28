@@ -69,7 +69,7 @@ TODO: Jawa is a jerk/this might change so remind me
 Nether factory access can be restricted to members of a citadel group, require tickets (One time use) and/or passes (Unlimited use), or made accessible to everyone.
 
 ## Limited Access
-Reinforcing the nether factory crafting table with `/ctr group-name` will limit use of the teleportation pad to members of the citadel group. For more information on Citadel see [Citadel: Group Reinforcement](https://github.com/Civcraft/Citadel/wiki#group-reinforcement) and [Citadel: Group Ranks and Adding People to Groups](https://github.com/Civcraft/Citadel/wiki#group-ranks). 
+Reinforcing the nether factory crafting table with `/ctr group group-name` will limit use of the teleportation pad to members of the citadel group. For more information on Citadel see [Citadel: Group Reinforcement](https://github.com/Civcraft/Citadel/wiki#group-reinforcement) and [Citadel: Group Ranks and Adding People to Groups](https://github.com/Civcraft/Citadel/wiki#group-ranks). 
 
 >**Note:** You can use tickets and passes in addition to this, so you can sell access to your nether factory.
 
