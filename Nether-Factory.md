@@ -42,7 +42,7 @@ Making the aspect factory is just like making any other factory. The materials n
 |[Redstone (Dust)](http://minecraft.gamepedia.com/Redstone_%28dust%29)|1152|
 |[Nether Quartz](http://minecraft.gamepedia.com/Nether_Quartz)|576|
 
-The aspect factory Produces three types of aspects (Terra, End, and Nether). The default cost for making a nether factory is **8** of each aspect. See TODO COST Scaling for more information on cost/jawa is a jerk.
+The aspect factory Produces three types of aspects (Terra, End, and Nether). The default cost for making a nether factory is **8** of each aspect. See TODO
 
 |Recipe|Materials Required|Charcoal Needed|
 |----|---|---|
@@ -69,7 +69,7 @@ The total default cost of making 8 of each type of Aspect (Terra, End, and Nethe
 |Iron Block      |256                              |4 stacks                              |
 
 ## Cost Scaling Formula
-TODO: Jawa is a jerk/this might change so remind me
+e^1/distance Assuming distance is equal to or less than 5000 blocks.
 
 ## Building the Nether Factory
 1. Put 8 of each Aspect in a factory.
