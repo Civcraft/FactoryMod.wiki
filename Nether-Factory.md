@@ -23,7 +23,7 @@ The nether factory allows transportation of a player to the [nether](http://mine
 * Destroying and replacing the teleporter pad does not damage the factory
 * Teleport pad is self-cleaning to an extent. It will automatically vaporize any blocks three blocks above it every time someone enters. If you want people to die when they arrive for some reason you can have water or lava immediately flow in again from the side, or a cobblestone generator. There are probably evil uses for this property but it would be very expensive.
 * Nothing grows in the nether except for Nether Wart.
-* Repairing the nether factory is the same as repairing any other factory. One diamond block will repair a nether factory to 100%. TODO: DEGRADATION RATE JAWA IS A JERK
+* Repairing the nether factory is the same as repairing any other factory. One diamond block will repair a nether factory to 100%. 
 * If the nether factory uses tickets, then you will need two tickets for a round trip (for getting in and out of the nether) as tickets are a onetime use item.
 
 # Making the Nether Factory
@@ -42,7 +42,7 @@ Making the aspect factory is just like making any other factory. The materials n
 |[Redstone (Dust)](http://minecraft.gamepedia.com/Redstone_%28dust%29)|1152|
 |[Nether Quartz](http://minecraft.gamepedia.com/Nether_Quartz)|576|
 
-The aspect factory Produces three types of aspects (Terra, End, and Nether). The default cost for making a nether factory is **8** of each aspect. See TODO
+The aspect factory Produces three types of aspects (Terra, End, and Nether). The default cost for making a nether factory is **8** of each aspect. See [cost scaling.](https://github.com/Civcraft/FactoryMod/wiki/Nether-Factory#cost-scaling-formula)
 
 |Recipe|Materials Required|Charcoal Needed|
 |----|---|---|
