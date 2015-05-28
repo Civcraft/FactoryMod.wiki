@@ -579,6 +579,8 @@ Burns emeralds instead of charcoal - magic required.
 
 4 Large Ferns for 16 Grass using 1 Charcoal
 
+4 Allium for 8 Poppies and 8 Blue Orchid using 1 Charcoal
+
 4 Rose Bushes for 8 Poppies and 8 Cactus using 1 Charcoal
 
 4 Peonies for 8 Poppies and 8 Oak Leaves using 1 Charcoal
