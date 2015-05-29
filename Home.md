@@ -220,9 +220,9 @@ Burns emeralds instead of charcoal - magic required.
 
 <pre><code>1024 Hardened Clay for 512 Clay Blocks using 16 Charcoal
 
-1024 Brick items for 512 Clay Balls using 16 Charcoal
+1024 Brick items for 128 Clay Blocks using 16 Charcoal
 
-64 Flowerpot for 64 Clay Balls using 2 Charcoal
+64 Flowerpot for 16 Clay Blocks using 2 Charcoal
 </code></pre>
 
 <p><strong>Netherbrick Factory</strong> - 2048 Netherrack, 256 Charcoal</p>
