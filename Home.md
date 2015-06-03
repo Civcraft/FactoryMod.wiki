@@ -239,6 +239,16 @@ Burns emeralds instead of charcoal - magic required.
 64 Chiseled Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Gravel using 32 Charcoal
 
 1 Flooring for 64 Nether Brick, 32 Clay Ball using 1 Charcoal
+
+64 Prismarine for 128 Prismarine Shard
+
+64 Dark Prismarine for 256 Prismarine, 32 Ink Sacs
+
+64 Prismarine Bricks for 288 Prismarine Shard
+
+16 Sea Lantern for 32 Prismarine Shard, 64 Prismarine Crystals
+
+
 </code></pre>
 
 <p><strong>Stone Smelter</strong> - 2048 Stone</p>
