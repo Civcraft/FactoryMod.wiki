@@ -1,4 +1,4 @@
-1.  [What is FactoryMod?](#what-is-factoymod)
+1.  [What is FactoryMod?](#what-is-factorymod)
 1.  [Summary of Current Iteration](#summary-of-factorymod-configuration-20)
 1.  [Tutorial](#tutorial)
 1.  [Description of a Factory](#factories)
