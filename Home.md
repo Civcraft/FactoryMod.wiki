@@ -46,13 +46,16 @@ A factory and recipe list can be found [here](#factory-list). It contains the fo
 9.  Wait for your wonderfully manufactured goods to be produced and placed in the chest. If you want to cancel production left click the furnace while holding a stick, if you want to check on the status of production left click on the chest holding a stick.
 
 ## Factories
-Factories are constructed by placing a chest, a crafting table and a furnace sequentially, placing the **exact** number of items needed to build the factory into the chest, and then left clicking the crafting table with a stick. A factory will have several base recipes, often this will include upgrade recipes. Upgrade recipes upgrade the factory by enabling additional recipes to be produced.
+Factories are constructed by placing a chest, a crafting table and a furnace sequentially, placing the **exact** number of items needed to build the factory into the chest, and then left clicking the crafting table with a stick. A factory will have several base recipes, including a repair recipe.
+
+It is possible that they will have upgrade recipes, although Civcraft's current configuration does not have any. Upgrade recipes upgrade the factory by enabling additional recipes to be produced.
+
 ### Fuel
 A factory requires fuel to be placed in its furnace before it can run. Each factory requires a single type of fuel to operate. Most factories require charcoal to operate and will consume one charcoal every 2 seconds.
 ###Factory Destruction and Permissions
 When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory much be broken and replaced with blocks reinforced by you, this in effect transfers ownership of the factory.
 ###Factory Repair and Removal
-Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory becomes nonfunctional and will be removed in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (currently repairing a factory from 0-100% costs 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block is replaced and the factory repaired within 14 days or it will be removed.
+Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory becomes nonfunctional and will be removed in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (currently repairing a factory from 0-100% costs approximately 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block is replaced and the factory repaired within 14 days or it will be removed.
 ###Redstone Control of Factories
 Factories can be setup so that they can be controlled via a redstone input, [see this page for more information](Redstone-Control).
 
@@ -80,7 +83,13 @@ Printing Presses are a unique type of factory which allows for mass produced and
 
 ##Nether Factories
 The nether factory allows transportation of a player to the nether.
-[Read here for more details](https://github.com/Civcraft/FactoryMod/wiki/Nether-Factory)
+[Read here for more details](Nether-Factory)
+
+##Compactors
+The compactor allows compression and decompression of materials for easier transportation (turning whole stacks into a single lored item). [Read here for more details](Compactor)
+
+##Repair Factories
+The repair factory allows the resetting of the Minecraft repair counter for tools, weapons, and armor. Starting with Minecraft 1.8 the cost to repair items began to scale exponentially, quickly making tools irreparable. The repair factory allows these tool repair counters to be reset, such that repairing on the anvil is again possible. It does *not* actually repair tool damage, in spite of the name. [Read here for more details](Repair-Factory)
 
 ##Factory List
 
