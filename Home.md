@@ -132,7 +132,7 @@ The repair factory allows the resetting of the Minecraft repair counter for tool
 16 Smaragdus for 16 Emerald Block using 16 Charcoal
 </code></pre>
 
-<p><strong>Wood Cauldron</strong> - 1024 Stick</p>
+<p><strong>Wood Cauldron (DISABLED AS OF APRIL 2015)</strong> - 1024 Stick</p>
 
 <pre><code>8 Exp Bottle for 8 Glass Bottle, 1280 Wheat using 1 Charcoal
 
