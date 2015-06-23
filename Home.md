@@ -88,8 +88,8 @@ The nether factory allows transportation of a player to the nether.
 ##Compactors
 The compactor allows compression and decompression of materials for easier transportation (turning whole stacks into a single lored item). [Read here for more details](Compactor)
 
-##Repair Factories
-The repair factory allows the resetting of the Minecraft repair counter for tools, weapons, and armor. Starting with Minecraft 1.8 the cost to repair items began to scale exponentially, quickly making tools irreparable. The repair factory allows these tool repair counters to be reset, such that repairing on the anvil is again possible. It does *not* actually repair tool damage, in spite of the name. [Read here for more details](Repair-Factory)
+##Reset Factories
+The reset factory allows the resetting of the Minecraft repair counter for tools, weapons, and armor. Starting with Minecraft 1.8 the cost to repair items began to scale exponentially, quickly making tools irreparable. The repair factory allows these tool repair counters to be reset, such that repairing on the anvil is again possible. It does *not* actually repair tool damage, in spite of the name. [Read here for more details](Reset-Factory)
 
 ##Factory List
 
