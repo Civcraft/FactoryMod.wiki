@@ -4,19 +4,19 @@ Trade at volume current requires unreliable and in some cases dangerous or lossy
 
 ## Important Notes
 
-TODO: Verify below
-
 Only full stacks of materials can be compacted.
 
 Only items without lore can be compacted (you can't compact compacted items!).
 
 For each compaction, only the first full stack in the factory will be compacted.
 
+Lots of items are intentionally not compactable, things like Books, Banners, Fireworks, Beacons, and the like cannot be compacted due to easy duplication bugs.
+
 ## Construction Costs
 
-The compactor currently costs 64 "Crates", 320 Redstone Dust, 64 Pistons, and 8 Diamond to install. This is to "emulate" constructing a physical, reinforced compactor with a ready supply of crate mechanisms.
+The compactor currently costs 64 "Crates", 64 Redstone Blocks, 64 Pistons, 8 Diamond Blocks, and 16 Emerald Blocks to install. This is to "emulate" constructing a physical, reinforced compactor with a ready supply of crate mechanisms. 
 
-To fully repair, it costs 6 "Crates", 32 Redstone, 6 Pistons, and 1 Diamond.
+To fully repair, it costs 6 "Crates", 57 Redstone, 6 Pistons, and 9 Diamond and 12 Emeralds.
 
 To build "Crate" objects (lored chests), use the Carpentry factory with the new "Craft Compactor Crate" recipe. Put 16 Chests, 8 Pistons, and 32 Redstone Dust to produce 16 Lored "Crate" Chests. The lore will read "A crate for compacting items"
 
@@ -24,4 +24,8 @@ NOTE: While testing and balancing, all recipes include a "Bedrock" item requirem
 
 ## Execution Costs and Outcomes
 
-TODO: Test and fill docs based on behaviors
+### Compacting
+Put Crate objects in the chest. Then, full stacks of items can be compacted, one stack at a time. Compacting each stack consumes a single Crate and a single charcoal. 
+
+### Decompacting
+Put compacted items in the chest. Single compacted items become a full stack of the same item; be sure sufficient room is available in the chest or the items will be lost (confirm).
