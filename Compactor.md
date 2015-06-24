@@ -1,6 +1,12 @@
+## Description
+
+A **General Compactor/Decompactor** is a new type of factory, and is based on the [FactoryMod](https://github.com/Civcraft/FactoryMod) server plugin. It is subject to the same general general rules of usage and limitations, such as not being able to be physically moved after being set up, and requiring monthly repairs to remain active.
+
+It is not to be mistaken for the Emerald Cauldron Compactor, whose sole purpose is to produce crates that this different type of factory can process and turn into XP.
+
 ## Purpose
 
-Trade at volume current requires unreliable and in some cases dangerous or lossy supercarts (see: cobblestone explosion spread across Orion and Olympia). A general purpose compactor will allow people to trade at large volumes without the only recourse being exploiting unstable or broken game mechanics.
+Trade at volume currently requires unreliable and in some cases dangerous or lossy solutions such as supercarts (see: cobblestone explosion spread across Orion and Olympia). A general purpose compactor will allow people to transport large amounts of goods in their inventory without the only recourse being exploiting unstable or broken game mechanics. 
 
 ## Important Notes
 
