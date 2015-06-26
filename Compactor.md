@@ -2,7 +2,7 @@
 
 A **General Compactor/Decompactor** is a new type of factory, and is based on the [FactoryMod](https://github.com/Civcraft/FactoryMod) server plugin. It is subject to the same general general rules of usage and limitations, such as not being able to be physically moved after being set up, and requiring monthly repairs to remain active.
 
-*(It is not to be mistaken for the Emerald Cauldron Compactor, whose sole purpose is to produce crates that this different type of factory can process and turn into XP.)*
+*(It is not to be mistaken for the Emerald Cauldron or 'Nether Compactor', whose sole purpose is to produce crates that this different type of factory can process and turn into XP.)*
 
 ## Purpose
 
