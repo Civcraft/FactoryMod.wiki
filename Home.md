@@ -126,7 +126,8 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
 
 _Repair_: 20 Emerald Block, 20 Diamond, 30 Iron Ingot
 
-_Recipe 1_
+_Recipe 1_:
+
     84 Emerald Blocks for 
         - 96 Crates of Glass Bottles
         - 256 Crates of Carrots
@@ -143,7 +144,8 @@ _Recipe 1_
     Using Fuel
         - 1 Charcoal
 
-_Recipe 2_
+_Recipe 2_:
+
     84 Emerald Blocks for 
         - 96 Crates of Glass Bottles
         - 256 Crates of Cacti
@@ -160,7 +162,8 @@ _Recipe 2_
     Using Fuel
         - 1 Charcoal
 
-_Recipe 3_
+_Recipe 3_:
+
     84 Emerald Blocks for
         - 96 Crates of Glass Bottles
         - 384 Crates of Cookies
