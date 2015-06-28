@@ -180,44 +180,150 @@ _Recipe 3_:
     Using Fuel
         - 1 Charcoal
 
-<p><strong>Diamond Cauldron</strong> - 50 Diamond</p>
+<p><strong>Diamond Cauldron</strong> - 128 Diamond, 256 Iron Ingot</p>
 
-<pre><code>128 Exp Bottle for 128 Glass Bottle, 96 Carrot, 32 Melon, 256 Cactus, 8 Red Rose, 128 Rotten Flesh, 32 Red Mushroom, 32 Vine, 128 Bread, 32 Grilled Pork using 1 Charcoal
+_Repair_: 10 Diamond, 30 Iron Ingot
 
-128 Exp Bottle for 128 Glass Bottle, 64 Nether Wart, 32 Melon, 128 Sugar Cane, 16 Yellow Flower, 128 Rotten Flesh, 64 Brown Mushroom, 32 Vine, 256 Baked Potato, 16 Cooked Chicken using 1 Charcoal
+_Recipe 1_:
 
-128 Exp Bottle for 128 Glass Bottle, 128 Wheat, 16 Cocoa, 128 Pumpkin, 256 Cactus, 8 Red Rose, 32 Spider Eye, 16 Red Mushroom, 32 Grass, 16 Cooked Fish using 1 Charcoal
+    2 Emerald Blocks for
+        - 256 Glass Bottles
+        - 512 Carrots
+        - 64 Melon Blocks
+        - 128 Brown Mushrooms
+        - 64 Cocoa
+        - 128 Grass Blocks
+        - 128 Bread
+        - 512 Sugar Cane
+        - 32 Yellow Flower
+        - 8 Oak Saplings
+        - 8 Jungle Saplings
+        - 8 Acacia Saplings
+    Using Fuel
+        - 1 Charcoal
 
-128 Exp Bottle for 128 Glass Bottle, 64 Nether Wart, 128 Pumpkin, 128 Sugar Cane, 16 Yellow Flower, 32 Spider Eye, 64 Brown Mushroom, 64 Grass, 256 Cookie, 32 Cooked Beef using 1 Charcoal
-</code></pre>
+_Recipe 2_:
 
-<p><strong>Iron Cauldron</strong> - 200 Iron Ingot</p>
+    2 Emerald Blocks for
+        - 256 Glass Bottles
+        - 512 Cactus
+        - 384 Wheat
+        - 256 Pumpkins
+        - 128 Grass
+        - 64 Cocoa
+        - 128 Red Mushrooms
+        - 16 Cooked Fish
+        - 16 Red Roses
+        - 8 Cooked Salmon
+        - 8 Spruce Saplings
+        - 8 Dark Oak Saplings
+    Using Fuel
+        - 1 Charcoal
 
-<pre><code>24 Exp Bottle for 24 Glass Bottle, 256 Carrot, 256 Cactus, 256 Bread using 1 Charcoal
+_Recipe 3_:
 
-14 Exp Bottle for 14 Glass Bottle, 256 Carrot, 256 Nether Wart, 256 Baked Potato using 1 Charcoal
+    2 Emerald Blocks for
+        - 256 Glass Bottles
+        - 768 Cookies
+        - 512 Baked Potatoes
+        - 512 Sugar Cane
+        - 32 Grass Blocks
+        - 256 Pumpkins
+        - 128 Nether Wart
+        - 128 Vines
+        - 128 Red Mushrooms
+        - 64 Melon Blocks
+        - 32 Yellow Flowers
+        - 8 Birch Saplings
+    Using Fuel
+        - 1 Charcoal
 
-42 Exp Bottle for 42 Glass Bottle, 128 Carrot, 64 Cocoa, 64 Pumpkin, 64 Cactus, 64 Bread, 32 Cooked Beef using 1 Charcoal
+<p><strong>Iron Cauldron</strong> - 224 Iron Ingot</p>
 
-42 Exp Bottle for 42 Glass Bottle, 256 Nether Wart, 64 Melon, 64 Sugar Cane, 512 Cookie, 64 Baked Potato, 64 Grilled Pork using 1 Charcoal
+_Repair_: 20 Iron Ingot
 
-16 Smaragdus for 16 Emerald Block using 16 Charcoal
-</code></pre>
+_Recipe 1_:
 
-<p><strong>Wood Cauldron (DISABLED AS OF APRIL 2015)</strong> - 1024 Stick</p>
+    32 Exp Bottles for
+        - 32 Glass Bottles
+        - 512 Carrots
+        - 256 Cactus
+        - 64 Cocoa
+        - 64 Melon Blocks
+    Using Fuel
+        - 1 Charcoal
 
-<pre><code>8 Exp Bottle for 8 Glass Bottle, 1280 Wheat using 1 Charcoal
+_Recipe 2_:
 
-8 Exp Bottle for 8 Glass Bottle, 143 Hay Bales using 1 Charcoal
+    32 Exp Bottles for
+        - 32 Glass Bottles
+        - 256 Wheat
+        - 256 Baked Potatoes
+        - 256 Sugar Cane
+        - 128 Pumpkins
+    Using Fuel
+        - 1 Charcoal
 
-4 Exp Bottle for 4 Glass Bottle, 1280 Nether Wart using 1 Charcoal
+_Recipe 3_:
 
-5 Exp Bottle for 5 Glass Bottle, 1280 Baked Potato using 1 Charcoal
+    32 Exp Bottles for
+        - 32 Glass Bottles
+        - 512 Carrots
+        - 256 Baked Potatoes
+        - 256 Sugar Cane
+        - 64 Melon Blocks
+    Using Fuel
+        - 1 Charcoal
 
-6 Exp Bottle for 6 Glass Bottle, 1280 Carrots using 1 Charcoal
+_Recipe 4_:
 
-4 Exp Bottle for 4 Glass Bottle, 1280 Cookie using 1 Charcoal
-</code></pre>
+    32 Exp Bottles for
+        - 32 Glass Bottles
+        - 256 Wheat
+        - 256 Cactus
+        - 64 Cocoa
+        - 128 Pumpkins
+    Using Fuel
+        - 1 Charcoal
+
+_Smaragdus Polisher_ (Bastion Component):
+
+    16 Smaragdus for
+         - 16 Emerald Block
+    Using Fuel
+         - 16 Charcoal
+
+<p><strong>Wood Cauldron</strong> - 1024 Stick</p>
+
+_Repair_: 103 Stick
+
+_Recipe 1_:
+
+    4 Exp Bottles for
+        - 2 Ender Pearl, 3 Hay Bale, 4 Glass Bottle
+    Using Fuel
+        - 40 Charcoal
+
+_Recipe 2_:
+
+    4 Exp Bottles for
+        - 16 Ender Stone, 25 Nether Warts, 4 Glass Bottles
+    Using Fuel
+        - 40 Charcoal
+
+_Recipe 3_:
+
+    4 Exp Bottles for
+        - 64 Carrots, 64 Soul Sand, 4 Glass Bottle
+    Using Fuel
+        - 40 Charcoal
+
+_Recipe 4_:
+
+    4 Exp Bottles for
+        - 16 Glowstone, 64 Potatoes, 4 Glass Bottles
+    Using Fuel
+        - 40 Charcoal
 
 **Mad Scientist Laboratory** - 512 glass bottles, 16 pig eggs, 16 squid eggs, 16 horse eggs, 16 villager eggs, 1 silk touch enchantment book
 
