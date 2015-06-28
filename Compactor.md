@@ -10,6 +10,10 @@ Trade at volume currently requires unreliable and in some cases dangerous or los
 
 ## Important Notes
 
+**Compacted items _can_ be placed, but lore is not preserved. When you break the item to get it back, it will no longer be considered compacted, at a loss of all but one in the stack.** 
+
+**tl;dr Don't place or use or eat compacted items, you will be sad if you do.**
+
 Only full stacks of materials can be compacted.
 
 Only items without lore can be compacted (you can't compact compacted items!).
