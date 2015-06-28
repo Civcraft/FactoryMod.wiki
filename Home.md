@@ -124,59 +124,61 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
 
 <p><strong>Emerald Cauldron</strong> - 192 Emerald Block, 128 Diamond, 256 Iron Ingot</p>
 
+Note that all recipes require stacks of items compacted using the [General Compactor](Compactor).
+
 _Repair_: 20 Emerald Block, 20 Diamond, 30 Iron Ingot
 
 _Recipe 1_:
 
     84 Emerald Blocks for 
-        - 96 Crates of Glass Bottles
-        - 256 Crates of Carrots
-        - 256 Crates of Sugar Cane
-        - 64 Crates of Bread
-        - 64 Crates of Grass Blocks
-        - 64 Crates of Brown Mushrooms
-        - 32 Crates of Cocoa
-        - 32 Crates of Melons
-        - 16 Crates of Yellow Flower
-        - 4 Crates of Oak Saplings
-        - 4 Crates of Jungle Saplings
-        - 4 Crates of Acacia Saplings
+        - 96 Compacted Glass Bottles
+        - 256 Compacted Carrots
+        - 256 Compacted Sugar Cane
+        - 64 Compacted Bread
+        - 64 Compacted Grass Blocks
+        - 64 Compacted Brown Mushrooms
+        - 32 Compacted Cocoa
+        - 32 Compacted Melons
+        - 16 Compacted Yellow Flower
+        - 4 Compacted Oak Saplings
+        - 4 Compacted Jungle Saplings
+        - 4 Compacted Acacia Saplings
     Using Fuel
         - 1 Charcoal
 
 _Recipe 2_:
 
     84 Emerald Blocks for 
-        - 96 Crates of Glass Bottles
-        - 256 Crates of Cacti
-        - 192 Crates of Wheat
-        - 128 Crates of Pumpkins
-        - 64 Crates of Grass
-        - 32 Crates of Cocoa
-        - 64 Crates of Red Mushrooms
-        - 8 Crates of Cooked Fish
-        - 4 Crates of Cooked Salmon
-        - 8 Crates of Red Rose
-        - 4 Crates of Spruce Saplings
-        - 4 Crates of Dark Oak Saplings
+        - 96 Compacted Glass Bottles
+        - 256 Compacted Cacti
+        - 192 Compacted Wheat
+        - 128 Compacted Pumpkins
+        - 64 Compacted Grass
+        - 32 Compacted Cocoa
+        - 64 Compacted Red Mushrooms
+        - 8 Compacted Cooked Fish
+        - 4 Compacted Cooked Salmon
+        - 8 Compacted Red Rose
+        - 4 Compacted Spruce Saplings
+        - 4 Compacted Dark Oak Saplings
     Using Fuel
         - 1 Charcoal
 
 _Recipe 3_:
 
     84 Emerald Blocks for
-        - 96 Crates of Glass Bottles
-        - 384 Crates of Cookies
-        - 256 Crates of Baked Potatoes
-        - 256 Crates of Sugar Cane
-        - 128 Crates of Pumpkins
-        - 64 Crates of Nether Warts
-        - 64 Crates of Vines
-        - 32 Crates of Melons
-        - 64 Crates of Red Mushrooms
-        - 16 Crates of Yellow Flower
-        - 16 Crates of Grass Blocks
-        - 4 Crates of Birch Saplings 
+        - 96 Compacted Glass Bottles
+        - 384 Compacted Cookies
+        - 256 Compacted Baked Potatoes
+        - 256 Compacted Sugar Cane
+        - 128 Compacted Pumpkins
+        - 64 Compacted Nether Warts
+        - 64 Compacted Vines
+        - 32 Compacted Melons
+        - 64 Compacted Red Mushrooms
+        - 16 Compacted Yellow Flower
+        - 16 Compacted Grass Blocks
+        - 4 Compacted Birch Saplings 
     Using Fuel
         - 1 Charcoal
 
