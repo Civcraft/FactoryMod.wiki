@@ -9,6 +9,8 @@
 1.  [Nether Factories](#nether-factories)
 1.  [Reset Factory](#reset-factories)
 1.  [General Compactor](#general-compactors)
+1.  [XP Generation](#xp-generation)
+1.  [Enchantment](#enchantment)
 1.  [List of Current Factories and Recipes](#factory-list)
 
 ##What is FactoryMod?
@@ -107,6 +109,8 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
 
 ##Factory List
 
+-  [XP Generation](#xp-generation)
+
 -  [Enchanting](#enchanting)
 
 -  [Smelting](#smelting)
@@ -120,212 +124,16 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
 -  [Items](#items)
 
 <h3>
+<a name="wiki-xp-generation" class="anchor" href="#wiki-xp-generation"><span class="octicon octicon-link"></span></a>XP Generation</h3>
+
+As a result of 1.8 and various other server load configuration tweaks, high-level recipes leveraging mob drops have been phased out in preference to recipes that are predominantly renewable. 
+
+In addition, an entirely new tier of XP Generation was added to meet the demands created by entirely new Enchanting recipes, also due to changes in game mechanics of Minecraft 1.8. 
+
+For ease of reference and organization, [the XP Generation topic is now its own page](xp-generation), focused solely on XP production recipes.
+
+<h3>
 <a name="wiki-enchanting" class="anchor" href="#wiki-enchanting"><span class="octicon octicon-link"></span></a>Enchanting</h3>
-
-<p><strong>Emerald Cauldron</strong> - 192 Emerald Block, 128 Diamond, 256 Iron Ingot</p>
-
-Note that all recipes require stacks of items compacted using the [General Compactor](Compactor).
-
-_Repair_: 20 Emerald Block, 20 Diamond, 30 Iron Ingot
-
-_Recipe 1_:
-
-    84 Emerald Blocks for 
-        - 96 Compacted Glass Bottles
-        - 256 Compacted Carrots
-        - 256 Compacted Sugar Cane
-        - 64 Compacted Bread
-        - 64 Compacted Grass Blocks
-        - 64 Compacted Brown Mushrooms
-        - 32 Compacted Cocoa
-        - 32 Compacted Melons
-        - 16 Compacted Yellow Flower
-        - 4 Compacted Oak Saplings
-        - 4 Compacted Jungle Saplings
-        - 4 Compacted Acacia Saplings
-    Using Fuel
-        - 1 Charcoal
-
-_Recipe 2_:
-
-    84 Emerald Blocks for 
-        - 96 Compacted Glass Bottles
-        - 256 Compacted Cacti
-        - 192 Compacted Wheat
-        - 128 Compacted Pumpkins
-        - 64 Compacted Grass
-        - 32 Compacted Cocoa
-        - 64 Compacted Red Mushrooms
-        - 8 Compacted Cooked Fish
-        - 4 Compacted Cooked Salmon
-        - 8 Compacted Red Rose
-        - 4 Compacted Spruce Saplings
-        - 4 Compacted Dark Oak Saplings
-    Using Fuel
-        - 1 Charcoal
-
-_Recipe 3_:
-
-    84 Emerald Blocks for
-        - 96 Compacted Glass Bottles
-        - 384 Compacted Cookies
-        - 256 Compacted Baked Potatoes
-        - 256 Compacted Sugar Cane
-        - 128 Compacted Pumpkins
-        - 64 Compacted Nether Warts
-        - 64 Compacted Vines
-        - 32 Compacted Melons
-        - 64 Compacted Red Mushrooms
-        - 16 Compacted Yellow Flower
-        - 16 Compacted Grass Blocks
-        - 4 Compacted Birch Saplings 
-    Using Fuel
-        - 1 Charcoal
-
-<p><strong>Diamond Cauldron</strong> - 128 Diamond, 256 Iron Ingot</p>
-
-_Repair_: 10 Diamond, 30 Iron Ingot
-
-_Recipe 1_:
-
-    2 Emerald Blocks for
-        - 256 Glass Bottles
-        - 512 Carrots
-        - 64 Melon Blocks
-        - 128 Brown Mushrooms
-        - 64 Cocoa
-        - 128 Grass Blocks
-        - 128 Bread
-        - 512 Sugar Cane
-        - 32 Yellow Flower
-        - 8 Oak Saplings
-        - 8 Jungle Saplings
-        - 8 Acacia Saplings
-    Using Fuel
-        - 1 Charcoal
-
-_Recipe 2_:
-
-    2 Emerald Blocks for
-        - 256 Glass Bottles
-        - 512 Cactus
-        - 384 Wheat
-        - 256 Pumpkins
-        - 128 Grass
-        - 64 Cocoa
-        - 128 Red Mushrooms
-        - 16 Cooked Fish
-        - 16 Red Roses
-        - 8 Cooked Salmon
-        - 8 Spruce Saplings
-        - 8 Dark Oak Saplings
-    Using Fuel
-        - 1 Charcoal
-
-_Recipe 3_:
-
-    2 Emerald Blocks for
-        - 256 Glass Bottles
-        - 768 Cookies
-        - 512 Baked Potatoes
-        - 512 Sugar Cane
-        - 32 Grass Blocks
-        - 256 Pumpkins
-        - 128 Nether Wart
-        - 128 Vines
-        - 128 Red Mushrooms
-        - 64 Melon Blocks
-        - 32 Yellow Flowers
-        - 8 Birch Saplings
-    Using Fuel
-        - 1 Charcoal
-
-<p><strong>Iron Cauldron</strong> - 224 Iron Ingot</p>
-
-_Repair_: 20 Iron Ingot
-
-_Recipe 1_:
-
-    32 Exp Bottles for
-        - 32 Glass Bottles
-        - 512 Carrots
-        - 256 Cactus
-        - 64 Cocoa
-        - 64 Melon Blocks
-    Using Fuel
-        - 1 Charcoal
-
-_Recipe 2_:
-
-    32 Exp Bottles for
-        - 32 Glass Bottles
-        - 256 Wheat
-        - 256 Baked Potatoes
-        - 256 Sugar Cane
-        - 128 Pumpkins
-    Using Fuel
-        - 1 Charcoal
-
-_Recipe 3_:
-
-    32 Exp Bottles for
-        - 32 Glass Bottles
-        - 512 Carrots
-        - 256 Baked Potatoes
-        - 256 Sugar Cane
-        - 64 Melon Blocks
-    Using Fuel
-        - 1 Charcoal
-
-_Recipe 4_:
-
-    32 Exp Bottles for
-        - 32 Glass Bottles
-        - 256 Wheat
-        - 256 Cactus
-        - 64 Cocoa
-        - 128 Pumpkins
-    Using Fuel
-        - 1 Charcoal
-
-_Smaragdus Polisher_ (Bastion Component):
-
-    16 Smaragdus for
-         - 16 Emerald Block
-    Using Fuel
-         - 16 Charcoal
-
-<p><strong>Wood Cauldron</strong> - 1024 Stick</p>
-
-_Repair_: 103 Stick
-
-_Recipe 1_:
-
-    4 Exp Bottles for
-        - 2 Ender Pearl, 3 Hay Bale, 4 Glass Bottle
-    Using Fuel
-        - 40 Charcoal
-
-_Recipe 2_:
-
-    4 Exp Bottles for
-        - 16 Ender Stone, 25 Nether Warts, 4 Glass Bottles
-    Using Fuel
-        - 40 Charcoal
-
-_Recipe 3_:
-
-    4 Exp Bottles for
-        - 64 Carrots, 64 Soul Sand, 4 Glass Bottle
-    Using Fuel
-        - 40 Charcoal
-
-_Recipe 4_:
-
-    4 Exp Bottles for
-        - 16 Glowstone, 64 Potatoes, 4 Glass Bottles
-    Using Fuel
-        - 40 Charcoal
 
 **Mad Scientist Laboratory** - 512 glass bottles, 16 pig eggs, 16 squid eggs, 16 horse eggs, 16 villager eggs, 1 silk touch enchantment book
 
@@ -345,7 +153,11 @@ Burns emeralds instead of charcoal - magic required.
 
 	8 Cave spider eggs for 16 Spider eggs, 128 Poisonous potatoes, 256 Spider eyes
 
-    4 Ghast eggs for 8 Ghast Tears, 64 Fire Charges, 4 Dispensers, 256 White Carpets, 4 Furnaces, 256 Charcoal, 4 Villager Eggs
+	4 Ghast eggs for 8 Ghast Tears, 64 Fire Charges, 4 Dispensers, 256 White Carpets, 4 Furnaces, 256 Charcoal, 4 Villager Eggs
+
+**Enchantment Factories for Equipment**: 1.8 completely rewrote the rules on anvil and enchanting tables. In an effort to keep costs experience related (and not involve the lapis cost), enchantment tables are disabled and a brand new set of factories are the only means to enchant tools, weapons, and armor. 
+
+[For full details on these new factories, including install costs and how to use, go to the Enchantment Factory page.](enchanting)
 
 <h3>
 <a name="wiki-smelting" class="anchor" href="#wiki-smelting"><span class="octicon octicon-link"></span></a>Smelting</h3>
