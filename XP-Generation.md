@@ -6,7 +6,7 @@ Traditional, bottles can be broken to gain levels, which can be used to repair e
 
 In addition, this move created a wide and diverse market for trade, as the most efficient XP generation recipes require substantial and diverse forms of ingredients. It did not impact the overall value of "grinders" as they are still useful for the various unique drops that monsters in Minecraft produce, but removed them from being central to the process of gaining experience levels.
 
-# Factories and their recipes
+# Factories and Recipes
 
 Each section begins with the bold name of the 'Cauldron' used to generate XP, followed by the cost to install. Follow the instructions for installing a factory as [described here](Home).
 
