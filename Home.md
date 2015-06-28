@@ -3,6 +3,7 @@
 1.  [Tutorial](#tutorial)
 1.  [Description of a Factory](#factories)
 1.  [Description of a Recipe](#recipes)
+1.  [Crafting Control](#crafting-recipes)
 1.  [Redstone Control](#redstone-control)
 1.  [Printing Presses](#printing-presses)
 1.  [Nether Factories](#nether-factories)
@@ -123,8 +124,11 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
 
 <p><strong>Emerald Cauldron</strong> - 192 Emerald Block, 128 Diamond, 256 Iron Ingot</p>
 
+_Repair_: 20 Emerald Block, 20 Diamond, 30 Iron Ingot
+
+_Recipe 1_
     84 Emerald Blocks for 
-        - 32 Crates of Glass Bottles
+        - 96 Crates of Glass Bottles
         - 256 Crates of Carrots
         - 256 Crates of Sugar Cane
         - 64 Crates of Bread
@@ -136,7 +140,41 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
         - 4 Crates of Oak Saplings
         - 4 Crates of Jungle Saplings
         - 4 Crates of Acacia Saplings
-    Using
+    Using Fuel
+        - 1 Charcoal
+
+_Recipe 2_
+    84 Emerald Blocks for 
+        - 96 Crates of Glass Bottles
+        - 256 Crates of Cacti
+        - 192 Crates of Wheat
+        - 128 Crates of Pumpkins
+        - 64 Crates of Grass
+        - 32 Crates of Cocoa
+        - 64 Crates of Red Mushrooms
+        - 8 Crates of Cooked Fish
+        - 4 Crates of Cooked Salmon
+        - 8 Crates of Red Rose
+        - 4 Crates of Spruce Saplings
+        - 4 Crates of Dark Oak Saplings
+    Using Fuel
+        - 1 Charcoal
+
+_Recipe 3_
+    84 Emerald Blocks for
+        - 96 Crates of Glass Bottles
+        - 384 Crates of Cookies
+        - 256 Crates of Baked Potatoes
+        - 256 Crates of Sugar Cane
+        - 128 Crates of Pumpkins
+        - 64 Crates of Nether Warts
+        - 64 Crates of Vines
+        - 32 Crates of Melons
+        - 64 Crates of Red Mushrooms
+        - 16 Crates of Yellow Flower
+        - 16 Crates of Grass Blocks
+        - 4 Crates of Birch Saplings 
+    Using Fuel
         - 1 Charcoal
 
 <p><strong>Diamond Cauldron</strong> - 50 Diamond</p>
