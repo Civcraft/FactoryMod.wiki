@@ -135,6 +135,10 @@ For ease of reference and organization, [the XP Generation topic is now its own 
 <h3>
 <a name="wiki-enchanting" class="anchor" href="#wiki-enchanting"><span class="octicon octicon-link"></span></a>Enchanting</h3>
 
+**Enchantment Factories for Equipment**: 1.8 completely rewrote the rules on anvil and enchanting tables. In an effort to keep costs experience related (and not involve the lapis cost), enchantment tables are disabled and a brand new set of factories are the only means to enchant tools, weapons, and armor. 
+
+[For full details on these new factories, including install costs and how to use, go to the Enchantment Factory page.](enchanting)
+
 **Mad Scientist Laboratory** - 512 glass bottles, 16 pig eggs, 16 squid eggs, 16 horse eggs, 16 villager eggs, 1 silk touch enchantment book
 
 Burns emeralds instead of charcoal - magic required.
@@ -154,10 +158,6 @@ Burns emeralds instead of charcoal - magic required.
 	8 Cave spider eggs for 16 Spider eggs, 128 Poisonous potatoes, 256 Spider eyes
 
 	4 Ghast eggs for 8 Ghast Tears, 64 Fire Charges, 4 Dispensers, 256 White Carpets, 4 Furnaces, 256 Charcoal, 4 Villager Eggs
-
-**Enchantment Factories for Equipment**: 1.8 completely rewrote the rules on anvil and enchanting tables. In an effort to keep costs experience related (and not involve the lapis cost), enchantment tables are disabled and a brand new set of factories are the only means to enchant tools, weapons, and armor. 
-
-[For full details on these new factories, including install costs and how to use, go to the Enchantment Factory page.](enchanting)
 
 <h3>
 <a name="wiki-smelting" class="anchor" href="#wiki-smelting"><span class="octicon octicon-link"></span></a>Smelting</h3>
