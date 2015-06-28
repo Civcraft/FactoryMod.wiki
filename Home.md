@@ -6,11 +6,13 @@
 1.  [Redstone Control](#redstone-control)
 1.  [Printing Presses](#printing-presses)
 1.  [Nether Factories](#nether-factories)
+1.  [Reset Factory](#reset-factories)
+1.  [General Compactor](#general-compactors)
 1.  [List of Current Factories and Recipes](#factory-list)
 
 ##What is FactoryMod?
 
-FactoryMod is a serverside minecraft mod that enables the creation of specialized crafting machines that can consume and produce any goods or enchantments desired. It is motivated by a desire to complixify the Minecraft technology tree. It adds the following elements to minecraft gameplay:
+FactoryMod is a serverside minecraft mod that enables the creation of specialized crafting machines that can consume and produce any goods or enchantments desired. It is motivated by a desire to complexify the Minecraft technology tree. It adds the following elements to Minecraft gameplay:
 
 -  A form of [**Capital Goods**](http://en.wikipedia.org/wiki/Capital_good) where communal investment in a factory can benefit an entire community.
 -  **Permanence of capital** in factories since they cannot be moved. This creates a substantial cost for people to move away from each other, forcing cooperation (or subjugation) between neighbors.
@@ -25,7 +27,8 @@ A factory and recipe list can be found [here](#factory-list). It contains the fo
 1.  There are efficient factories for stone, charcoal, iron, gold and diamond production.
 1.  There are efficient factories for all iron, gold and diamond tools and armor. Gold factories produce items with unbreaking III and a variety of other enchantments of a more utilitarian variety, search [the config](/blob/master/config.yml) for detailed information.
 1.  There is an efficient factory for crafted foods and one for cooked meat.
-1.  There are factories for the efficient dyeing of natural wool colors.
+1.  There are factories for the efficient dyeing of natural wool, glass and clay colors.
+1.  There are efficient factories for producing Redstone mechanism
 
 [Click here](#factory-list) for more details.
 
@@ -53,9 +56,9 @@ It is possible that they will have upgrade recipes, although Civcraft's current 
 ### Fuel
 A factory requires fuel to be placed in its furnace before it can run. Each factory requires a single type of fuel to operate. Most factories require charcoal to operate and will consume one charcoal every 2 seconds.
 ###Factory Destruction and Permissions
-When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory much be broken and replaced with blocks reinforced by you, this in effect transfers ownership of the factory.
+When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory must be broken and replaced with blocks reinforced by you; this in effect transfers ownership of the factory.
 ###Factory Repair and Removal
-Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory becomes nonfunctional and will be removed in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (currently repairing a factory from 0-100% costs approximately 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block is replaced and the factory repaired within 14 days or it will be removed.
+Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory becomes nonfunctional and will be removed in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (typically repairing a factory from 0-100% costs approximately 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block be replaced and the factory repaired within 14 days or it will be removed.
 ###Redstone Control of Factories
 Factories can be setup so that they can be controlled via a redstone input, [see this page for more information](Redstone-Control).
 
@@ -63,7 +66,7 @@ Factories can be setup so that they can be controlled via a redstone input, [see
 ### Inputs
 Items consumed upon completion of the recipe, excess can exist in the chest and the recipe will still function. Left clicking on the furnace will tell you what additional items are needed in the chest to use that recipe, if everything is in the chest the recipe will start.
 ### Repairs
-Items consumed to repair the factory one unit, when a recipe with repairs is used as many multiples as possible of the repair materials will be consumed to repair the factory as much as possible without exceeding 100% health.
+Items consumed to repair the factory one unit, when a recipe with repairs is used as many multiples as possible of the repair materials will be consumed to repair the factory as much as possible to 100% health.
 ### Outputs
 Items produced by the recipe.
 ### Enchantments
@@ -71,7 +74,17 @@ Enchantments are added to all of the upgrades and outputs where appropriate. Eac
 
 ## Crafting Recipes
 
-Vanilla crafting recipes can be disabled and new crafting recipes can be enabled via the config file. Currently double stone slab blocks and Exp Bottle to emerald recipes are enabled.
+Vanilla crafting recipes can be disabled and new crafting recipes can be enabled via the config file.
+
+### Currently Enabled:
+1. Exp Bottle to Emerald (3x3 grid of Exp Bottles for 1 Emerald)
+1. Emerald to Exp Bottle (1 Emerald for 9 Exp Bottles)
+
+### Currently Disabled:
+1. [Chiseled Stone Brick](http://minecraft.gamepedia.com/Chiseled_Stone_Bricks)
+1. [Mossy Stone Brick](http://minecraft.gamepedia.com/Mossy_Stone_Bricks)
+1. [Cracked Stone Brick](http://minecraft.gamepedia.com/Cracked_Stone_Bricks)
+1. [Moss Stone](http://minecraft.gamepedia.com/Moss_Stone)
 
 ## Redstone Control
 
@@ -85,7 +98,7 @@ Printing Presses are a unique type of factory which allows for mass produced and
 The nether factory allows transportation of a player to the nether.
 [Read here for more details](Nether-Factory)
 
-##Compactors
+##General Compactors
 The compactor allows compression and decompression of materials for easier transportation (turning whole stacks into a single lored item). [Read here for more details](Compactor)
 
 ##Reset Factories
@@ -97,7 +110,7 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
 
 -  [Smelting](#smelting)
 
-- [Mechanisms](#mechanism)
+-  [Mechanisms](#mechanism)
 
 -  [Food](#food)
 
@@ -107,6 +120,24 @@ The reset factory allows the resetting of the Minecraft repair counter for tools
 
 <h3>
 <a name="wiki-enchanting" class="anchor" href="#wiki-enchanting"><span class="octicon octicon-link"></span></a>Enchanting</h3>
+
+<p><strong>Emerald Cauldron</strong> - 192 Emerald Block, 128 Diamond, 256 Iron Ingot</p>
+
+    84 Emerald Blocks for 
+        - 32 Crates of Glass Bottles
+        - 256 Crates of Carrots
+        - 256 Crates of Sugar Cane
+        - 64 Crates of Bread
+        - 64 Crates of Grass Blocks
+        - 64 Crates of Brown Mushrooms
+        - 32 Crates of Cocoa
+        - 32 Crates of Melons
+        - 16 Crates of Yellow Flower
+        - 4 Crates of Oak Saplings
+        - 4 Crates of Jungle Saplings
+        - 4 Crates of Acacia Saplings
+    Using
+        - 1 Charcoal
 
 <p><strong>Diamond Cauldron</strong> - 50 Diamond</p>
 
