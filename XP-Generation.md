@@ -1,5 +1,3 @@
-# XP Generation
-
 In an effort to move away from Minecraft's tradition of experience grinders, Civcraft leverages FactoryMod as the sole source of experience, in the form of Exp Bottles, which can be used in both traditional and non-traditional manners. 
 
 Traditional, bottles can be broken to gain levels, which can be used to repair equipment on the anvil. Non-traditional uses include as a factory fuel, as the cost for deterministic and probabilistic enchantment factories, and other uses. They can be combined into Emeralds, and from there into Emerald Blocks, to ease storage and transport.
