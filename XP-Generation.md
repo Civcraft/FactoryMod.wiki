@@ -17,7 +17,7 @@ _Repair_: 20 Emerald Block, 20 Diamond, 30 Iron Ingot
 _Recipe 1_:
 
     84 Emerald Blocks for 
-        - 32 Compacted Glass Bottles
+        - 96 Compacted Glass Bottles
         - 256 Compacted Carrots
         - 256 Compacted Sugar Cane
         - 64 Compacted Bread
@@ -35,7 +35,7 @@ _Recipe 1_:
 _Recipe 2_:
 
     84 Emerald Blocks for 
-        - 32 Compacted Glass Bottles
+        - 96 Compacted Glass Bottles
         - 256 Compacted Cacti
         - 192 Compacted Wheat
         - 128 Compacted Pumpkins
@@ -53,7 +53,7 @@ _Recipe 2_:
 _Recipe 3_:
 
     84 Emerald Blocks for
-        - 32 Compacted Glass Bottles
+        - 96 Compacted Glass Bottles
         - 384 Compacted Cookies
         - 256 Compacted Baked Potatoes
         - 256 Compacted Sugar Cane
