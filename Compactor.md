@@ -36,7 +36,7 @@ To create a compactor, put the following in the Factory's chest:
 
 and hit the crafting table with a stick. These items are to "emulate" constructing a physical, reinforced compactor with a ready supply of crate mechanisms. 
 
-To fully repair, it costs 6 "Crates", 12 Redstone Dust, 12 Pistons, 6 Iron Ingots, and 6 Slimeballs.
+To fully repair, it costs 6 "Crates", 12 Redstone Dust, 12 Pistons, 6 Iron Ingots, and 6 Slimeballs, with 12 Charcoal as fuel. 
 
 To build "Crate" objects (lored chests), use the Carpentry factory, which has a new "Craft Compactor Crate" recipe. The recipe costs:
 
