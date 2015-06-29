@@ -1,6 +1,6 @@
 # WARNING
 
-**Until protections are created, placing a Compacted item will eliminate it's "compaction" status. Be very careful when handling compacted items!**
+**Until protections are created, placing a Compacted item will eliminate its "compaction" status. Be very careful when handling compacted items!**
 
 ## Big Idea
 
