@@ -31,6 +31,7 @@ New factories for enchanting tools. For each factory, the creation costs, repair
 _Repair_: 9 Sticks
 
 _Create Wooden Pickaxe_
+
             Input
                 1 Wooden Pickaxe
                 2 Emerald Blocks
@@ -47,6 +48,7 @@ _Create Wooden Pickaxe_
                 Fortune 2 - 36%
 
 _Create Wooden Spade_
+
             Input
                 1 Wooden Spade
                 2 Emerald Blocks
@@ -63,6 +65,7 @@ _Create Wooden Spade_
                 Fortune 2 - 36%
 
 _Create Wooden Axe_
+
             Input
                 1 Wooden Axe
                 2 Emerald Blocks
@@ -79,6 +82,7 @@ _Create Wooden Axe_
                 Fortune 2 - 36%
 
 _Create Fishing Rod_
+
             Input
                 1 Fishing Rod
                 1 Emerald Blocks
