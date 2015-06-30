@@ -40,14 +40,13 @@ _Create Wooden Pickaxe_:
     Output
         - 1 Enchanted Wooden Pickaxe
 
-Possible Enchantments (can have multiple, will have at least one)
-
-    Efficiency 4 - 10%
-    Efficiency 3 - 2%
-    Unbreaking 3 - 8%
-    Silk Touch - 2%
-    Fortune 3 - 42%
-    Fortune 2 - 36%
+    Possible Enchantments (can have multiple, will have at least one)
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
 
 _Create Wooden Spade_:
 
@@ -59,14 +58,13 @@ _Create Wooden Spade_:
     Output
         - 1 Enchanted Wooden Spade
 
-Possible Enchantments (can have multiple, will have at least one)
-
-    Efficiency 4 - 10%
-    Efficiency 3 - 2%
-    Unbreaking 3 - 8%
-    Silk Touch - 2%
-    Fortune 3 - 42%
-    Fortune 2 - 36%
+    Possible Enchantments (can have multiple, will have at least one)
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
 
 _Create Wooden Axe_:
 
@@ -78,14 +76,13 @@ _Create Wooden Axe_:
     Output
         - 1 Enchanted Wooden Axe
 
-Possible Enchantments (can have multiple, will have at least one)
-
-    Efficiency 4 - 10%
-    Efficiency 3 - 2%
-    Unbreaking 3 - 8%
-    Silk Touch - 2%
-    Fortune 3 - 42%
-    Fortune 2 - 36%
+    Possible Enchantments (can have multiple, will have at least one)
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
 
 _Create Fishing Rod_:
 
@@ -97,13 +94,12 @@ _Create Fishing Rod_:
     Output
         - 1 Enchanted Wooden Spade
 
-Possible Enchantments (can have multiple, will have at least one)
-
-    Unbreaking 3 - 57%
-    Lure 3 - 6%
-    Lure 2 - 16%
-    Luck of the Sea 3 - 5%
-    Luck of the Sea 2 - 16%
+    Possible Enchantments (can have multiple, will have at least one)
+        Unbreaking 3 - 57%
+        Lure 3 - 6%
+        Lure 2 - 16%
+        Luck of the Sea 3 - 5%
+        Luck of the Sea 2 - 16%
 
 ##Iron Tools
 
