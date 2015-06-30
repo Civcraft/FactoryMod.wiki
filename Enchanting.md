@@ -28,6 +28,7 @@ New factories for enchanting tools. For each factory, the creation costs, repair
 ##Wood Tools
 
 **Random Wooden Tool Factory** - _Create_ with 96 Sticks
+
 _Repair_: 9 Sticks
 
 _Create Wooden Pickaxe_:
@@ -103,6 +104,61 @@ _Create Fishing Rod_:
 
 ##Iron Tools
 
+**Random Iron Tool Factory** - _Create_ with 96 Iron Blocks
+
+_Repair_: 9 Iron Block
+
+_Create Iron Pickaxe_:
+
+    Input
+        - 1 Iron Pickaxe
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Iron Pickaxe
+
+    Possible Enchantments
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
+
+_Create Iron Spade_:
+    Input
+        - 1 Iron Spade
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Iron Spade
+
+    Possible Enchantments
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
+
+_Create Iron Axe_:
+    Input
+        - 1 Iron Axe
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Iron Axe
+
+    Possible Enchantments
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
 
 ##Diamond Tools
 
