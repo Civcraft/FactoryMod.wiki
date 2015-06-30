@@ -127,6 +127,7 @@ _Create Iron Pickaxe_:
         Fortune 2 - 36%
 
 _Create Iron Spade_:
+
     Input
         - 1 Iron Spade
         - 2 Emerald Blocks
@@ -144,6 +145,7 @@ _Create Iron Spade_:
         Fortune 2 - 36%
 
 _Create Iron Axe_:
+
     Input
         - 1 Iron Axe
         - 2 Emerald Blocks
