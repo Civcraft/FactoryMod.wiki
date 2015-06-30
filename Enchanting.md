@@ -4,4 +4,130 @@ For the anvil cost changes, see the [reset factory](reset-factory) which is desi
 
 For enchanting, instead of enchantment tables the following factories and recipes allow the creation of enchanted tools. They are meant to be used alongside the more efficient [equipment production factories](home#equipment) that have long been in place.
 
-#Factories and Recipes
+#Index of Factories and Recipes
+
+1. [Tools](#tools)
+    1. [Wood Tools](#wood-tools)
+    1. [Iron Tools](#iron-tools)
+    1. [Diamond Tools](#diamond-tools)
+    1. [Deterministic Tools](#deterministic-tools)
+1. [Weapons](#weapons)
+    1. [Wood Weapons](#wood-weapons)
+    1. [Iron Weapons](#iron-weapons)
+    1. [Diamond Weapons](#diamond-weapons)
+    1. [Deterministic Weapons](#deterministic-weapons)
+1. [Armor](#armor)
+    1. [Leather Armor](#leather-armor)
+    1. [Iron Armor](#iron-armor)
+    1. [Diamond Armor](#diamond-armor)
+    1. [Deterministic Armor](#deterministic-armor)
+
+#Tools
+New factories for enchanting tools. For each factory, the creation costs, repair costs, and cost of each type of enchantment is listed, including the probabilities of getting a particular enchantment. Note that each factory ensures at least one enchantment is applied to each input, and contradicting/incompatible enchantments will not be applied.
+
+##Wood Tools
+
+**Random Wooden Tool Factory** - _Create_ with 96 Sticks
+_Repair_: 9 Sticks
+
+_Create Wooden Pickaxe_
+            Input
+                1 Wooden Pickaxe
+                2 Emerald Blocks
+            Fuel
+                20 Charcoal
+            Output
+                1 Wooden Pickaxe
+            Possible Enchantments
+                Efficiency 4 - 10%
+                Efficiency 3 - 2%
+                Unbreaking 3 - 8%
+                Silk Touch - 2%
+                Fortune 3 - 42%
+                Fortune 2 - 36%
+
+_Create Wooden Spade_
+            Input
+                1 Wooden Spade
+                2 Emerald Blocks
+            Fuel
+                20 Charcoal
+            Output
+                1 Wooden Spade
+            Possible Enchantments
+                Efficiency 4 - 10%
+                Efficiency 3 - 2%
+                Unbreaking 3 - 8%
+                Silk Touch - 2%
+                Fortune 3 - 42%
+                Fortune 2 - 36%
+
+_Create Wooden Axe_
+            Input
+                1 Wooden Axe
+                2 Emerald Blocks
+            Fuel
+                20 Charcoal
+            Output
+                1 Wooden Axe
+            Possible Enchantments
+                Efficiency 4 - 10%
+                Efficiency 3 - 2%
+                Unbreaking 3 - 8%
+                Silk Touch - 2%
+                Fortune 3 - 42%
+                Fortune 2 - 36%
+
+_Create Fishing Rod_
+            Input
+                1 Fishing Rod
+                1 Emerald Blocks
+            Fuel
+                20 Charcoal
+            Output
+                1 Wooden Spade
+            Possible Enchantments
+                Unbreaking 3 - 57%
+                Lure 3 - 6%
+                Lure 2 - 16%
+                Luck of the Sea 3 - 5%
+                Luck of the Sea 2 - 16%
+
+
+##Iron Tools
+
+
+##Diamond Tools
+
+
+##Deterministic Tools
+
+
+#Weapons
+
+
+##Wood Weapons
+
+
+##Iron Weapons
+
+
+##Diamond Weapons
+
+
+##Deterministic Weapons
+
+
+#Armor
+
+
+##Leather Armor
+
+
+##Iron Armor
+
+
+##Diamond Armor
+
+
+##Deterministic Armor
