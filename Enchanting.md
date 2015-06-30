@@ -30,73 +30,80 @@ New factories for enchanting tools. For each factory, the creation costs, repair
 **Random Wooden Tool Factory** - _Create_ with 96 Sticks
 _Repair_: 9 Sticks
 
-_Create Wooden Pickaxe_
+_Create Wooden Pickaxe_:
 
-            Input
-                1 Wooden Pickaxe
-                2 Emerald Blocks
-            Fuel
-                20 Charcoal
-            Output
-                1 Wooden Pickaxe
-            Possible Enchantments
-                Efficiency 4 - 10%
-                Efficiency 3 - 2%
-                Unbreaking 3 - 8%
-                Silk Touch - 2%
-                Fortune 3 - 42%
-                Fortune 2 - 36%
+    Input
+        - 1 Wooden Pickaxe
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Wooden Pickaxe
 
-_Create Wooden Spade_
+Possible Enchantments (can have multiple, will have at least one)
 
-            Input
-                1 Wooden Spade
-                2 Emerald Blocks
-            Fuel
-                20 Charcoal
-            Output
-                1 Wooden Spade
-            Possible Enchantments
-                Efficiency 4 - 10%
-                Efficiency 3 - 2%
-                Unbreaking 3 - 8%
-                Silk Touch - 2%
-                Fortune 3 - 42%
-                Fortune 2 - 36%
+    Efficiency 4 - 10%
+    Efficiency 3 - 2%
+    Unbreaking 3 - 8%
+    Silk Touch - 2%
+    Fortune 3 - 42%
+    Fortune 2 - 36%
 
-_Create Wooden Axe_
+_Create Wooden Spade_:
 
-            Input
-                1 Wooden Axe
-                2 Emerald Blocks
-            Fuel
-                20 Charcoal
-            Output
-                1 Wooden Axe
-            Possible Enchantments
-                Efficiency 4 - 10%
-                Efficiency 3 - 2%
-                Unbreaking 3 - 8%
-                Silk Touch - 2%
-                Fortune 3 - 42%
-                Fortune 2 - 36%
+    Input
+        - 1 Wooden Spade
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Wooden Spade
 
-_Create Fishing Rod_
+Possible Enchantments (can have multiple, will have at least one)
 
-            Input
-                1 Fishing Rod
-                1 Emerald Blocks
-            Fuel
-                20 Charcoal
-            Output
-                1 Wooden Spade
-            Possible Enchantments
-                Unbreaking 3 - 57%
-                Lure 3 - 6%
-                Lure 2 - 16%
-                Luck of the Sea 3 - 5%
-                Luck of the Sea 2 - 16%
+    Efficiency 4 - 10%
+    Efficiency 3 - 2%
+    Unbreaking 3 - 8%
+    Silk Touch - 2%
+    Fortune 3 - 42%
+    Fortune 2 - 36%
 
+_Create Wooden Axe_:
+
+    Input
+        - 1 Wooden Axe
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Wooden Axe
+
+Possible Enchantments (can have multiple, will have at least one)
+
+    Efficiency 4 - 10%
+    Efficiency 3 - 2%
+    Unbreaking 3 - 8%
+    Silk Touch - 2%
+    Fortune 3 - 42%
+    Fortune 2 - 36%
+
+_Create Fishing Rod_:
+
+    Input
+        - 1 Fishing Rod
+        - 1 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Wooden Spade
+
+Possible Enchantments (can have multiple, will have at least one)
+
+    Unbreaking 3 - 57%
+    Lure 3 - 6%
+    Lure 2 - 16%
+    Luck of the Sea 3 - 5%
+    Luck of the Sea 2 - 16%
 
 ##Iron Tools
 
