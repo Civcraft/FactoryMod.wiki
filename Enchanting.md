@@ -349,18 +349,167 @@ _Enchant Spades F3_:
         - 5 Looting 3 Diamond Spades
 
 #Weapons
-
+New factories for enchanting weapons. For each factory, the creation costs, repair costs, and cost of each type of enchantment is listed, including the probabilities of getting a particular enchantment. Note that each factory ensures at least one enchantment is applied to each input, and contradicting/incompatible enchantments will not be applied.
 
 ##Wood Weapons
 
+**Random Wooden Weapon Factory** - _Create_ with 32 Sticks
+
+_Repair_: 3 Sticks
+
+_Create Wooden Sword_:
+
+    Input
+        - 1 Wooden Sword
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Wooden Sword
+
+    Possible Enchantments
+        Unbreaking 3 - 27%
+        Knockback 2 - 26%
+        Sharpness 4 - 3%
+        Sharpness 3 - 4%
+        Smite 5 - 1.2%
+        Smite 4 - 17%
+        Smite 3 - 0.3%
+        Bane of Arthropods 5 - 1.05%
+        Bane of Arthropods 4 - 16%
+        Bane of Arthropods 3 - 0.3%
+        Fire Aspect 2 - 2%
+        Fire Aspect 1 - 0.75%
+        Looting 3 - 1.15%
+        Looting 2 - 0.7%
 
 ##Iron Weapons
 
+**Random Iron Weapon Factory** - _Create_ with 32 Iron Blocks
+
+_Repair_: 6 Iron Blocks
+
+_Create Iron Sword_:
+
+    Input
+        - 1 Iron Sword
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Iron Sword
+
+    Possible Enchantments
+        Unbreaking 3 - 27%
+        Knockback 2 - 26%
+        Sharpness 4 - 3%
+        Sharpness 3 - 4%
+        Smite 5 - 1.2%
+        Smite 4 - 17%
+        Smite 3 - 0.3%
+        Bane of Arthropods 5 - 1.05%
+        Bane of Arthropods 4 - 16%
+        Bane of Arthropods 3 - 0.3%
+        Fire Aspect 2 - 2%
+        Fire Aspect 1 - 0.75%
+        Looting 3 - 1.15%
+        Looting 2 - 0.7%
 
 ##Diamond Weapons
 
+**Random Diamond Weapon Factory** - _Create_ with 32 Emerald Blocks
+
+_Repair_: 6 Emerald Blocks
+
+_Create Diamond Sword_:
+
+    Input
+        - 1 Diamond Sword
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Diamond Sword
+
+    Possible Enchantments
+        Unbreaking 3 - 27%
+        Knockback 2 - 26%
+        Sharpness 4 - 3%
+        Sharpness 3 - 4%
+        Smite 5 - 1.2%
+        Smite 4 - 17%
+        Smite 3 - 0.3%
+        Bane of Arthropods 5 - 1.05%
+        Bane of Arthropods 4 - 16%
+        Bane of Arthropods 3 - 0.3%
+        Fire Aspect 2 - 2%
+        Fire Aspect 1 - 0.75%
+        Looting 3 - 1.15%
+        Looting 2 - 0.7%
+
+_Create Bow_:
+
+    Input
+        - 1 Bow
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Bow
+
+    Possible Enchantments
+        Unbreaking 3 - 16%
+        Power 4 - 26%
+        Power 3 - 18%
+        Flame 1 - 12%
+        Punch 2 - 5%
+        Punch 1 - 7%
+        Infinity - 6%
 
 ##Deterministic Weapons
+
+**Sword Enchantment Factory** - _Create_ with 32 Diamond Blocks, 64 Emerald Blocks
+
+_Repair_: 30 Diamond Blocks, 60 Emerald Blocks
+
+_Enchant Sharpness_:
+
+    Input
+        - 5 Diamond Swords
+        - 50 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Sharpness 5 Diamond Swords
+
+_Enchant Fire Aspect_:
+
+    Input
+        - 5 Diamond Swords
+        - 30 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Fire Aspect 2 Diamond Swords
+
+_Enchant Looting_:
+
+    Input
+        - 5 Diamond Swords
+        - 35 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Looting 3 Diamond Swords
+
+_Enchant Bane of Arthropods_:
+    Input
+        - 5 Diamond Swords
+        - 50 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Bane of Arthropods 5 Diamond Swords
 
 
 #Armor
