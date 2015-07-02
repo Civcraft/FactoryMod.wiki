@@ -52,9 +52,8 @@ To fully repair, it costs 6 "Crates", 12 Redstone Dust, 18 Pistons, 6 Iron Ingot
 
 To build "Crate" objects (lored chests), use the Carpentry factory, which has a new "Craft Compactor Crate" recipe. The recipe costs:
 
-* 27 Chests
+* 39 Chests
 * 4 Iron Ingots
-* 256 Oak Fences
 
 and produces 54 Lored "Crate" Chests. The lore will read "A crate for compacting items".
 
