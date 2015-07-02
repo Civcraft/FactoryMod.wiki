@@ -1,3 +1,5 @@
+## WARNING: Some of these recipes are still inaccurate, cleaning them up as I go, but roughly everything is in listed here now.
+
 1.8 completely rewrote the rules on anvil and enchanting tables. In an effort to keep costs experience related (and not involve the lapis cost), enchantment tables are disabled and a brand new set of factories are the only means to enchant tools, weapons, and armor. 
 
 For the anvil cost changes, see the [reset factory](reset-factory) which is designed to help maintain the approximate status quo of high tier tools being sustained indefinitely.
@@ -503,6 +505,7 @@ _Enchant Looting_:
         - 5 Looting 3 Diamond Swords
 
 _Enchant Bane of Arthropods_:
+
     Input
         - 5 Diamond Swords
         - 50 Emerald Blocks
@@ -511,17 +514,355 @@ _Enchant Bane of Arthropods_:
     Output
         - 5 Bane of Arthropods 5 Diamond Swords
 
-
 #Armor
-
+New factories for enchanting Armor. For each factory, the creation costs, repair costs, and cost of each type of enchantment is listed, including the probabilities of getting a particular enchantment. Note that each factory ensures at least one enchantment is applied to each input, and contradicting/incompatible enchantments will not be applied.
 
 ##Leather Armor
 
+**Random Leather Armor Factory** - _Create_ with 64 Leather
+
+_Repair_: 6 Leather
+
+_Create Leather Leggings_:
+
+    Input
+        - 1 Leather Legging
+        - 1 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Leather Legging
+
+    Possible Enchantments
+        Unbreaking 3 - 16%
+        Protection 3 - 26%
+        Projectile Protection 4 - 12%
+        Projectile Protection 3 - 18%
+        Fire Protection 4 - 6%
+        Fire Protection 3 - 7%
+        Blast Protection 4 - 5%
+
+_Create Leather Boots_:
+
+    Input
+        - 1 Leather Boots
+        - 1 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Leather Boots
+
+    Possible Enchantments
+        Unbreaking 3 - 7%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Feather Falling 4 - 25%
+        Projectile Protection 4 - 24%
+        Fire Protection 4 - 13%
+        Fire Protection 3 - 14%
+        Blast Protection 4 - 10%
+
+_Create Leather Chestplate_:
+
+    Input
+        - 1 Leather Chestplate
+        - 1 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Leather Chestplate
+
+    Possible Enchantments
+        Unbreaking 3 - 4%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Projectile Protection 4 - 27%
+        Thorns 2 - 19%
+        Thorns 1 - 1%
+        Fire Protection 4 - 12%
+        Fire Protection 3 - 18%
+        Blast Protection 4 - 12%
+
+_Create Leather Helmet_:
+
+    Input
+        - 1 Leather Helmet
+        - 1 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Leather Helmet
+
+    Possible Enchantments
+        Unbreaking 3 - 6%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Projectile Protection 4 - 19%
+        Fire Protection 4 - 10%
+        Fire Protection 3 - 13%
+        Blast Protection 4 - 10%
+        Aqua Affinity 1 - 18%
+        Respiration 3 - 17%
+        Respiration 2 - 1%
 
 ##Iron Armor
 
+**Random Iron Armor Factory** - _Create_ with 64 Iron Blocks
+
+_Repair_: 6 Iron Blocks
+
+_Create Iron Leggings_:
+
+    Input
+        - 1 Iron Legging
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Iron Legging
+
+    Possible Enchantments
+        Unbreaking 3 - 16%
+        Protection 3 - 26%
+        Projectile Protection 4 - 12%
+        Projectile Protection 3 - 18%
+        Fire Protection 4 - 6%
+        Fire Protection 3 - 7%
+        Blast Protection 4 - 5%
+
+_Create Iron Boots_:
+
+    Input
+        - 1 Iron Boots
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Iron Boots
+
+    Possible Enchantments
+        Unbreaking 3 - 7%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Feather Falling 4 - 25%
+        Projectile Protection 4 - 24%
+        Fire Protection 4 - 13%
+        Fire Protection 3 - 14%
+        Blast Protection 4 - 10%
+
+_Create Iron Chestplate_:
+
+    Input
+        - 1 Iron Chestplate
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Iron Chestplate
+
+    Possible Enchantments
+        Unbreaking 3 - 4%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Projectile Protection 4 - 27%
+        Thorns 2 - 19%
+        Thorns 1 - 1%
+        Fire Protection 4 - 12%
+        Fire Protection 3 - 18%
+        Blast Protection 4 - 12%
+
+_Create Iron Helmet_:
+
+    Input
+        - 1 Iron Helmet
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Iron Helmet
+
+    Possible Enchantments
+        Unbreaking 3 - 6%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Projectile Protection 4 - 19%
+        Fire Protection 4 - 10%
+        Fire Protection 3 - 13%
+        Blast Protection 4 - 10%
+        Aqua Affinity 1 - 18%
+        Respiration 3 - 17%
+        Respiration 2 - 1%
 
 ##Diamond Armor
 
+**Random Diamond Armor Factory** - _Create_ with 64 Emerald Blocks
+
+_Repair_: 6 Emerald Blocks
+
+_Create Diamond Leggings_:
+
+    Input
+        - 1 Diamond Legging
+        - 3 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Diamond Legging
+
+    Possible Enchantments
+        Unbreaking 3 - 16%
+        Protection 3 - 26%
+        Projectile Protection 4 - 12%
+        Projectile Protection 3 - 18%
+        Fire Protection 4 - 6%
+        Fire Protection 3 - 7%
+        Blast Protection 4 - 5%
+
+_Create Diamond Boots_:
+
+    Input
+        - 1 Diamond Boots
+        - 3 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Diamond Boots
+
+    Possible Enchantments
+        Unbreaking 3 - 7%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Feather Falling 4 - 25%
+        Projectile Protection 4 - 24%
+        Fire Protection 4 - 13%
+        Fire Protection 3 - 14%
+        Blast Protection 4 - 10%
+
+_Create Diamond Chestplate_:
+
+    Input
+        - 1 Diamond Chestplate
+        - 3 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Diamond Chestplate
+
+    Possible Enchantments
+        Unbreaking 3 - 4%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Projectile Protection 4 - 27%
+        Thorns 2 - 19%
+        Thorns 1 - 1%
+        Fire Protection 4 - 12%
+        Fire Protection 3 - 18%
+        Blast Protection 4 - 12%
+
+_Create Diamond Helmet_:
+
+    Input
+        - 1 Diamond Helmet
+        - 3 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Diamond Helmet
+
+    Possible Enchantments
+        Unbreaking 3 - 6%
+        Protection 4 - 3%
+        Protection 3 - 4%
+        Projectile Protection 4 - 19%
+        Fire Protection 4 - 10%
+        Fire Protection 3 - 13%
+        Blast Protection 4 - 10%
+        Aqua Affinity 1 - 18%
+        Respiration 3 - 17%
+        Respiration 2 - 1%
 
 ##Deterministic Armor
+
+**Armour Enchantment Factory** - _Create_ with 64 Diamond Blocks, 96 Emerald Blocks
+
+_Repair_: 6 Diamond Blocks, 9 Emerald Blocks
+
+_Enchant P4 Chest_:
+
+    Input
+        - 5 Diamond Chest Plates
+        - 44 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Protection 4 Diamond Chest Plates
+
+_Enchant P4 Legs_:
+
+    Input
+        - 5 Diamond Leggings
+        - 42 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Protection 4 Diamond Leggings
+
+_Enchant P4 Boots_:
+
+    Input
+        - 5 Diamond Boots
+        - 36 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Protection 4 Diamond Boots
+
+_Enchant P4 Helmet_:
+
+    Input
+        - 5 Diamond Helmets
+        - 32 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Protection 4 Diamond Helmets
+
+_Enchant U3 Chest_:
+
+    Input
+        - 5 Diamond Chest Plates
+        - 44 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Unbreaking 3 Diamond Chest Plates
+
+_Enchant U3 Legs_:
+
+    Input
+        - 5 Diamond Leggings
+        - 42 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Unbreaking 3 Diamond Leggings
+
+_Enchant U3 Boots_:
+
+    Input
+        - 5 Diamond Boots
+        - 36 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Unbreaking 3 Diamond Boots
+
+_Enchant U3 Helmet_:
+
+    Input
+        - 5 Diamond Helmets
+        - 32 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 5 Unbreaking 3 Diamond Helmets
