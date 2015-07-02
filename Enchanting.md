@@ -164,6 +164,61 @@ _Create Iron Axe_:
 
 ##Diamond Tools
 
+**Random Diamond Tool Factory** - _Create_ with 96 Emerald Blocks
+
+_Repair_: 18 Emerald Blocks
+
+_Create Diamond Pickaxe_:
+
+    Input
+        - 1 Diamond Pickaxe
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Diamond Pickaxe
+
+    Possible Enchantments
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
+
+_Create Diamond Spade_:
+
+    Input
+        - 1 Diamond Spade
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Diamond Spade
+    Possible Enchantments
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
+
+_Create Diamond Axe_:
+
+    Input
+        - 1 Diamond Axe
+        - 2 Emerald Blocks
+    Fuel
+        - 20 Charcoal
+    Output
+        - 1 Enchanted Diamond Axe
+    Possible Enchantments
+        Efficiency 4 - 10%
+        Efficiency 3 - 2%
+        Unbreaking 3 - 8%
+        Silk Touch - 2%
+        Fortune 3 - 42%
+        Fortune 2 - 36%
 
 ##Deterministic Tools
 
