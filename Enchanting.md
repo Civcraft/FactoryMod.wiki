@@ -195,6 +195,7 @@ _Create Diamond Spade_:
         - 20 Charcoal
     Output
         - 1 Enchanted Diamond Spade
+
     Possible Enchantments
         Efficiency 4 - 10%
         Efficiency 3 - 2%
@@ -212,6 +213,7 @@ _Create Diamond Axe_:
         - 20 Charcoal
     Output
         - 1 Enchanted Diamond Axe
+
     Possible Enchantments
         Efficiency 4 - 10%
         Efficiency 3 - 2%
@@ -222,6 +224,129 @@ _Create Diamond Axe_:
 
 ##Deterministic Tools
 
+**Tool Enchantment Factory** - _Create_ with 96 Diamond Blocks, 128 Emerald Blocks
+
+_Repair_: 90 Diamond Blocks, 120 Emerald Blocks
+
+_Enchant Picks E5_:
+
+    Input
+        - 5 Diamond Pickaxes
+        - 36 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Efficiency 5 Diamond Pickaxes
+
+_Enchant Picks U3_:
+
+    Input
+        - 5 Diamond Pickaxes
+        - 39 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Unbreaking 3 Diamond Pickaxes
+
+_Enchant Picks S1_:
+
+    Input
+        - 5 Diamond Pickaxes
+        - 75 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Silk Touch Diamond Pickaxes
+
+_Enchant Picks F3_:
+
+    Input
+        - 5 Diamond Pickaxes
+        - 40 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Looting 3 Diamond Pickaxes
+
+_Enchant Axes E5_:
+
+    Input
+        - 5 Diamond Axes
+        - 36 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Efficiency 5 Diamond Axes
+
+_Enchant Axes U3_:
+
+    Input
+        - 5 Diamond Axes
+        - 39 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Unbreaking 3 Diamond Axes
+
+_Enchant Axes S1_:
+
+    Input
+        - 5 Diamond Axes
+        - 75 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Silk Touch Diamond Axes
+
+_Enchant Axes F3_:
+
+    Input
+        - 5 Diamond Axes
+        - 40 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Looting 3 Diamond Axes
+
+_Enchant Spades E5_:
+
+    Input
+        - 5 Diamond Spades
+        - 36 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Efficiency 5 Diamond Spades
+
+_Enchant Spades U3_:
+
+    Input
+        - 5 Diamond Spades
+        - 39 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Unbreaking 3 Diamond Spades
+
+_Enchant Spades S1_:
+
+    Input
+        - 5 Diamond Spades
+        - 75 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Silk Touch Diamond Spades
+
+_Enchant Spades F3_:
+
+    Input
+        - 5 Diamond Spades
+        - 40 Emerald Blocks
+    Fuel
+        - 5 Charcoal
+    Output
+        - 5 Looting 3 Diamond Spades
 
 #Weapons
 
