@@ -27,8 +27,8 @@ _Recipe 1_:
         - 32 Compacted Melons
         - 16 Compacted Yellow Flower
         - 4 Compacted Oak Saplings
-        - 4 Compacted Jungle Saplings
-        - 4 Compacted Acacia Saplings
+        - 3 Compacted Jungle Saplings
+        - 6 Compacted Acacia Saplings
     Using Fuel
         - 1 Charcoal
 
@@ -45,8 +45,8 @@ _Recipe 2_:
         - 8 Compacted Cooked Fish
         - 4 Compacted Cooked Salmon
         - 8 Compacted Red Rose
-        - 4 Compacted Spruce Saplings
-        - 4 Compacted Dark Oak Saplings
+        - 5 Compacted Spruce Saplings
+        - 2 Compacted Dark Oak Saplings
     Using Fuel
         - 1 Charcoal
 
@@ -85,8 +85,8 @@ _Recipe 1_:
         - 512 Sugar Cane
         - 32 Yellow Flower
         - 8 Oak Saplings
-        - 8 Jungle Saplings
-        - 8 Acacia Saplings
+        - 6 Jungle Saplings
+        - 12 Acacia Saplings
     Using Fuel
         - 1 Charcoal
 
@@ -103,8 +103,8 @@ _Recipe 2_:
         - 16 Cooked Fish
         - 16 Red Roses
         - 8 Cooked Salmon
-        - 8 Spruce Saplings
-        - 8 Dark Oak Saplings
+        - 10 Spruce Saplings
+        - 4 Dark Oak Saplings
     Using Fuel
         - 1 Charcoal
 
