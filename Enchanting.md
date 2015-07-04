@@ -168,7 +168,7 @@ _Create Iron Axe_:
 
 **Random Diamond Tool Factory** - _Create_ with 96 Emerald Blocks
 
-_Repair_: 18 Emerald Blocks
+_Repair_: 9 Emerald Blocks
 
 _Create Diamond Pickaxe_:
 
@@ -228,7 +228,7 @@ _Create Diamond Axe_:
 
 **Tool Enchantment Factory** - _Create_ with 96 Diamond Blocks, 128 Emerald Blocks
 
-_Repair_: 90 Diamond Blocks, 120 Emerald Blocks
+_Repair_: 9 Diamonds, 12 Emeralds
 
 _Enchant Picks E5_:
 
@@ -389,7 +389,7 @@ _Create Wooden Sword_:
 
 **Random Iron Weapon Factory** - _Create_ with 32 Iron Blocks
 
-_Repair_: 6 Iron Blocks
+_Repair_: 3 Iron Blocks
 
 _Create Iron Sword_:
 
@@ -421,7 +421,7 @@ _Create Iron Sword_:
 
 **Random Diamond Weapon Factory** - _Create_ with 32 Emerald Blocks
 
-_Repair_: 6 Emerald Blocks
+_Repair_: 3 Emerald Blocks
 
 _Create Diamond Sword_:
 
@@ -472,7 +472,7 @@ _Create Bow_:
 
 **Sword Enchantment Factory** - _Create_ with 32 Diamond Blocks, 64 Emerald Blocks
 
-_Repair_: 30 Diamond Blocks, 60 Emerald Blocks
+_Repair_: 30 Diamonds, 60 Emeralds
 
 _Enchant Sharpness_:
 
@@ -503,16 +503,6 @@ _Enchant Looting_:
         - 5 Charcoal
     Output
         - 5 Looting 3 Diamond Swords
-
-_Enchant Bane of Arthropods_:
-
-    Input
-        - 5 Diamond Swords
-        - 50 Emerald Blocks
-    Fuel
-        - 5 Charcoal
-    Output
-        - 5 Bane of Arthropods 5 Diamond Swords
 
 #Armor
 New factories for enchanting Armor. For each factory, the creation costs, repair costs, and cost of each type of enchantment is listed, including the probabilities of getting a particular enchantment. Note that each factory ensures at least one enchantment is applied to each input, and contradicting/incompatible enchantments will not be applied.
@@ -785,7 +775,7 @@ _Create Diamond Helmet_:
 
 **Armour Enchantment Factory** - _Create_ with 64 Diamond Blocks, 96 Emerald Blocks
 
-_Repair_: 6 Diamond Blocks, 9 Emerald Blocks
+_Repair_: 6 Diamonds, 9 Emeralds
 
 _Enchant P4 Chest_:
 
