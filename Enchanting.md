@@ -1,5 +1,3 @@
-## WARNING: Some of these recipes are still inaccurate, cleaning them up as I go, but roughly everything is in listed here now.
-
 1.8 completely rewrote the rules on anvil and enchanting tables. In an effort to keep costs experience related (and not involve the lapis cost), enchantment tables are disabled and a brand new set of factories are the only means to enchant tools, weapons, and armor. 
 
 For the anvil cost changes, see the [reset factory](reset-factory) which is designed to help maintain the approximate status quo of high tier tools being sustained indefinitely.
