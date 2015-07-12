@@ -331,7 +331,7 @@ Burns emeralds instead of charcoal - magic required.
 
 128 Cooked Beef for 64 Raw Beef using 3 Charcoal
 
-128 Cooked Salmon for 64 Raw salmon using 3 Charcoal
+512 Cooked Salmon for 64 Raw salmon using 3 Charcoal
 
 32 Rations for 256 Wheat, 32 Bowls using 1 Charcoal
 </code></pre>
