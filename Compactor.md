@@ -58,7 +58,7 @@ To build "Crate" objects (lored chests), use the Carpentry factory, which has a 
 and produces 54 Lored "Crate" Chests. The lore will read "A crate for compacting items".
 
 ### Repair Costs
-Repair Costs for the Compactor factory are a standard 10% of the original setup costs, and incur every 30 days. 
+Repair Costs for the Compactor factory are a standard 10% of the original setup costs, and incur every 30 days. If factory falls into disrepair it will remain at 0% for a period two weeks, after which it will expire.
 
 ## Execution Costs and Outcomes
 
