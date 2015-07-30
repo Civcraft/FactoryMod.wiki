@@ -301,7 +301,7 @@ Burns emeralds instead of charcoal - magic required.
 
 64 Hoppers for 32 Chests, 192 Iron ingots, using 1 Charcoal
 
-64 Jukeboxes for 32 Chests, 48 diamonds, using 1 Charcoal
+64 Jukeboxes for 32 Chests, 48 diamonds, using 8 Charcoal
 
 </code></pre>
 
