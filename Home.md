@@ -224,6 +224,8 @@ Burns emeralds instead of charcoal - magic required.
 1024 Brick items for 128 Clay Blocks using 16 Charcoal
 
 64 Flowerpot for 16 Clay Blocks using 2 Charcoal
+
+256 Brick Blocks for 128 Clay Blocks using 2 Charcoal
 </code></pre>
 
 <p><strong>Netherbrick Factory</strong> - 2048 Netherrack, 256 Charcoal</p>
@@ -239,7 +241,7 @@ Burns emeralds instead of charcoal - magic required.
 
 64 Chiseled Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Gravel using 32 Charcoal
 
-1 Flooring for 64 Nether Brick, 32 Clay Ball using 1 Charcoal
+1 Flooring for 64 Nether Brick, 8 Clay Block using 1 Charcoal
 
 64 Prismarine for 128 Prismarine Shard
 
