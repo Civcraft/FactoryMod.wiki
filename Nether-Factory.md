@@ -17,7 +17,7 @@ The nether factory allows transportation of a player to the [nether](http://mine
 
 # Basic of Nether Factory Travel
 * Ridable entities (Horses, pigs, minecarts, and the like) can't teleport.
-* Pearls **cannot** be brought into the nether, but they can be brought out of the nether.
+* Pearled players **cannot** be brought into the nether, but they can be brought out of the nether.
 * Creating the nether factory in the overworld also creates a teleportation block (An obsidian block) in the nether. It will find an empty y-level in the nether and put it there this isn't quite controllable. 
 * Teleport pad must be obsidian
 * Destroying and replacing the teleporter pad does not damage the factory
