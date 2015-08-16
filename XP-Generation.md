@@ -19,12 +19,12 @@ _Recipe 1_:
     84 Emerald Blocks for 
         - 96 Compacted Glass Bottles
         - 256 Compacted Carrots
-        - 256 Compacted Sugar Cane
+        - 16 Compacted Sugar Cane
         - 64 Compacted Bread
         - 64 Compacted Grass Blocks
         - 64 Compacted Brown Mushrooms
         - 32 Compacted Cocoa
-        - 32 Compacted Melons
+        - 2 Compacted Melons
         - 16 Compacted Yellow Flower
         - 4 Compacted Oak Saplings
         - 3 Compacted Jungle Saplings
@@ -36,10 +36,10 @@ _Recipe 2_:
 
     84 Emerald Blocks for 
         - 96 Compacted Glass Bottles
-        - 256 Compacted Cacti
+        - 16 Compacted Cacti
         - 192 Compacted Wheat
-        - 128 Compacted Pumpkins
-        - 64 Compacted Grass
+        - 8 Compacted Pumpkins
+        - 64 Compacted (Long) Grass
         - 32 Compacted Cocoa
         - 64 Compacted Red Mushrooms
         - 8 Compacted Cooked Fish
@@ -56,11 +56,11 @@ _Recipe 3_:
         - 96 Compacted Glass Bottles
         - 384 Compacted Cookies
         - 256 Compacted Baked Potatoes
-        - 256 Compacted Sugar Cane
-        - 128 Compacted Pumpkins
+        - 12 Compacted Sugar Cane
+        - 8 Compacted Pumpkins
         - 64 Compacted Nether Warts
         - 64 Compacted Vines
-        - 32 Compacted Melons
+        - 2 Compacted Melons
         - 64 Compacted Red Mushrooms
         - 16 Compacted Yellow Flower
         - 16 Compacted Grass Blocks
