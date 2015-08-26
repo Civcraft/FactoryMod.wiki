@@ -69,7 +69,7 @@ The total default cost of making 8 of each type of Aspect (Terra, End, and Nethe
 |Iron Block      |256                              |4 stacks                              |
 
 ## Cost Scaling Formula
-e^1/distance Assuming distance is equal to or less than 5000 blocks.
+cost(distance) = e^1/distance - e + 1 Assuming distance is equal to or less than 5000 blocks.
 
 ## Building the Nether Factory
 1. Put 8 of each Aspect in a factory.
