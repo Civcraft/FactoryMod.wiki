@@ -260,6 +260,17 @@ Burns emeralds instead of charcoal - magic required.
 </code></pre>
 
 
+<p><strong>Igneous Stone smelter</strong> - 1024 Stone, 512 Gravel, 256 Flint, 256 Quartz</p>
+
+<pre><code>256 Diorite for 32 Quartz, 256 Cobblestone using ? Charcoal
+
+256 Granite for 128 Dirt, 256 Cobblestone using ? Charcoal
+
+256 Andesite for 128 Gravel, 256 Cobblestone using ? Charcoal
+
+</code></pre>
+
+
 
 
 <h2>
