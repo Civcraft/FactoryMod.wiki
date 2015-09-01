@@ -558,7 +558,7 @@ Burns emeralds instead of charcoal - magic required.
 
 256 Iron Bars for 24 Iron Ingot using 16 Charcoal
 
-18 Iron Doors for 54 Iron Ingot using 8 Charcoal
+18 Iron Doors for 18 Iron Ingot using 8 Charcoal
 
 18 Flint and steel for 9 Iron Ingot using 4 Charcoal
 
