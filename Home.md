@@ -185,9 +185,11 @@ Burns emeralds instead of charcoal - magic required.
 
 768 Glass panes for 192 Glass using 16 Charcoal
 
-768 bottles for 256 Sand using 32 Charcoal
+768 Glass bottles for 256 Sand using 32 Charcoal
 
 64 Red Sand for 64 Sand using 8 Charcoal
+
+384 Red Sandstone for 512 Sand using 16 Charcoal
 
 756 Glass for 512 Sandstone using 3 Charcoal
 
