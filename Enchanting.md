@@ -252,7 +252,7 @@ _Enchant Picks S1_:
 
     Input
         - 5 Diamond Pickaxes
-        - 75 Emerald Blocks
+        - 70 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -292,7 +292,7 @@ _Enchant Axes S1_:
 
     Input
         - 5 Diamond Axes
-        - 75 Emerald Blocks
+        - 70 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -332,7 +332,7 @@ _Enchant Spades S1_:
 
     Input
         - 5 Diamond Spades
-        - 75 Emerald Blocks
+        - 70 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
