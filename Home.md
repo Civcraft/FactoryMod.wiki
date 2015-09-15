@@ -221,6 +221,17 @@ Burns emeralds instead of charcoal - magic required.
 4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Charcoal
 </code></pre>
 
+<p><strong>Industrial Ore Refinery</strong> - 128 Lapis Blocks, 576 Quartz, 64 Diamond Blocks, 576 Coal Blocks, 256 Iron Blocks, 128 Gold Blocks, 256 Redstone Blocks</p>
+
+<pre><code>640Lapis Lazuli for 32 Lapis Ore using 8 Charcoal
+
+640 Netherquartz for 128 Netherquartz Ore using 3 Charcoal
+
+96 Diamond for 32 Diamond Ore using 2 Charcoal
+
+4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Charcoal
+</code></pre>
+
 <p><strong>Kiln</strong> - 1280 Clay Blocks, 256 Charcoal</p>
 
 <pre><code>1024 Hardened Clay for 512 Clay Blocks using 16 Charcoal
