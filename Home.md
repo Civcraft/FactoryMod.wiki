@@ -212,7 +212,7 @@ Burns emeralds instead of charcoal - magic required.
 
 <p><strong>Gem Extractor</strong> - 1024 Lapis Lazuli, 160 Diamonds, 384 Netherquartz</p>
 
-<pre><code>640Lapis Lazuli for 32 Lapis Ore using 8 Charcoal
+<pre><code>640 Lapis Lazuli for 32 Lapis Ore using 8 Charcoal
 
 640 Netherquartz for 128 Netherquartz Ore using 3 Charcoal
 
@@ -223,13 +223,26 @@ Burns emeralds instead of charcoal - magic required.
 
 <p><strong>Industrial Ore Refinery</strong> - 128 Lapis Blocks, 576 Quartz, 64 Diamond Blocks, 576 Coal Blocks, 256 Iron Blocks, 128 Gold Blocks, 256 Redstone Blocks</p>
 
-<pre><code>640Lapis Lazuli for 32 Lapis Ore using 8 Charcoal
+Burns Coal Blocks Instead of Charcoal!
 
-640 Netherquartz for 128 Netherquartz Ore using 3 Charcoal
+<pre><code>100 Diamond Blocks for 256 Diamond Ore using 8 Coal Blocks
 
-96 Diamond for 32 Diamond Ore using 2 Charcoal
+420 Lapis Blocks for 128 Lapis Ore using 4 Coal Blocks
+
+1536 Quartz for 256 Quartz Ore using 4 Coal Blocks
+
+336 Coal Blocks for 768 Coal Ore using 4 Coal Blocks
+
+400 Redstone Blocks for 256 Redstone Ore using 4 Coal Blocks
+
+234 Iron Blocks for 234 Iron Ore using 8 Coal Blocks
+
+228 Gold Blocks for 128 Gold Ore using 4 Coal Blocks
+
+1 Base for 16 Diamond Ore, 32 Redstone Ore using 1 Charcoal
 
 4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Charcoal
+
 </code></pre>
 
 <p><strong>Kiln</strong> - 1280 Clay Blocks, 256 Charcoal</p>
