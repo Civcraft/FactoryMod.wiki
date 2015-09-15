@@ -162,7 +162,7 @@ Burns emeralds instead of charcoal - magic required.
 <h3>
 <a name="wiki-smelting" class="anchor" href="#wiki-smelting"><span class="octicon octicon-link"></span></a>Smelting</h3>
 
-<p><strong>Charcoal Burner</strong> - 600 Charcoal</p>
+<p><strong>Charcoal Burner</strong> - 768 Charcoal</p>
 
 <pre><code>512 Charcoal for 256 Oak Wood using 12 Charcoal
 
