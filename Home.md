@@ -235,7 +235,7 @@ Burns emeralds instead of charcoal - magic required.
 <pre><code>256 Netherbrick Blocks for 512 Netherrack using 16 Charcoal
 </code></pre>
 
-<p><strong>Fancy Stone Brick Smelter</strong> - 512 Stone Brick, 256 Lapis Lazuli</p>
+<p><strong>Stone Brick Smelter</strong> - 2560 Stone Brick, 256 Lapis Lazuli, 256 Netherquartz, 256 Prismarine Shards</p>
 
 <pre><code>64 Cracked Stone Brick for 64 Stone Brick, 32 Lapis Lazuli, 64 Flint using 32 Charcoal
 
@@ -253,6 +253,11 @@ Burns emeralds instead of charcoal - magic required.
 
 16 Sea Lantern for 32 Prismarine Shard, 64 Prismarine Crystals
 
+512 Granite for 1728 Cobblestone, 64 Netherquartz using 16 Charcoal 
+
+576 Diorite for 1728 Cobblestone, 32 Netherquartz using 16 Charcoal 
+
+512 Andesite for 1728 Cobblestone, 32 Netherquartz using 16 Charcoal 
 
 </code></pre>
 
