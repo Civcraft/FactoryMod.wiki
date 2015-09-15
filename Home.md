@@ -293,13 +293,15 @@ Burns Coal Blocks Instead of Charcoal!
 </code></pre>
 
 
-<p><strong>Igneous Stone smelter - 2048 Stone, 1024 Quartz</p>
+<p><strong>Igneous Stone smelter - 1 "Admincrimes only" lored Bedrock</p>
 
-<pre><code>576 Diorite for 192 Quartz, 576 Cobblestone using ? Charcoal
+NOTE: It is not possible to set up OR repair any of existing ones of these anymore due to the Bedrock!
 
-512 Granite for 256 Quartz, 512 Cobblestone using ? Charcoal
+<pre><code>512 Granite for 1728 Cobblestone, 64 Netherquartz using 16 Charcoal 
 
-512 Andesite for 64 Quartz, 1024 Cobblestone using ? Charcoal
+576 Diorite for 1728 Cobblestone, 32 Netherquartz using 16 Charcoal 
+
+512 Andesite for 1728 Cobblestone, 32 Netherquartz using 16 Charcoal
 
 </code></pre>
 
