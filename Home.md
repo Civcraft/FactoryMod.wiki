@@ -208,13 +208,15 @@ Burns emeralds instead of charcoal - magic required.
 1 Base for 16 Diamond Ore, 32 Redstone Ore using 1 Charcoal
 </code></pre>
 
-<p><strong>Fancy Ore Smelter</strong> - 1536 Lapis Lazuli, 1152 Redstone, 576 Netherquartz</p>
+<p><strong>Gem Extractor</strong> - 1024 Lapis Lazuli, 160 Diamonds, 384 Netherquartz</p>
 
-<pre><code>512 Lapis Lazuli for 32 Lapis Lazuli Ore using 3 Charcoal
+<pre><code>640Lapis Lazuli for 32 Lapis Ore using 8 Charcoal
 
-1024 Redstone for 128 Redstone Ore using 8 Charcoal
+640 Redstone for 64 Redstone Ore using 8 Charcoal
 
-192 Netherquartz for 64 Netherquartz Ore using 3 Charcoal
+640 Netherquartz for 128 Netherquartz Ore using 3 Charcoal
+
+96 Diamond for 32 Diamond Ore using 2 Charcoal
 
 4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Charcoal
 </code></pre>
