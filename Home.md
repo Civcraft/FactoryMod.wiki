@@ -236,7 +236,7 @@ Burns Coal Blocks Instead of Charcoal!
 
 400 Redstone Blocks for 256 Redstone Ore using 4 Coal Blocks
 
-234 Iron Blocks for 234 Iron Ore using 8 Coal Blocks
+234 Iron Blocks for 768 Iron Ore using 8 Coal Blocks
 
 228 Gold Blocks for 128 Gold Ore using 4 Coal Blocks
 
