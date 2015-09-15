@@ -175,6 +175,8 @@ Burns emeralds instead of charcoal - magic required.
 512 Charcoal for 256 Acacia Wood using 12 Charcoal
 
 512 Charcoal for 256 Coal using 12 Charcoal
+
+128 Coal for 1024 Charcoal using 24 Charcoal
 </code></pre>
 
 <p><strong>Sand Smelter</strong> - 2048 Sand, 256 Charcoal</p>
