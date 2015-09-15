@@ -195,15 +195,15 @@ Burns emeralds instead of charcoal - magic required.
 
 </code></pre>
 
-<p><strong>Ore Smelter</strong> - 512 Coal, 384 Iron Ingot, 192 Gold Ingot, 96 Diamond</p>
+<p><strong>Ore Smelter</strong> - 1024 Coal, 256 Iron Ingot, 128 Gold Ingot, 1024 Redstone Dust</p>
 
 <pre><code>384 Coal for 128 Coal Ore using 6 Charcoal
 
-224 Iron Ingot for 128 Iron Ore using 6 Charcoal
+640 Redstone Dust for 64 Redstone Ore using 8 Charcoal
 
-224 Gold Ingot for 32 Gold Ore using 2 Charcoal
+256 Iron Ingot for 128 Iron Ore using 6 Charcoal
 
-48 Diamond for 16 Diamond Ore using 1 Charcoal
+384 Gold Ingot for 32 Gold Ore using 4 Charcoal
 
 1 Base for 16 Diamond Ore, 32 Redstone Ore using 1 Charcoal
 </code></pre>
@@ -211,8 +211,6 @@ Burns emeralds instead of charcoal - magic required.
 <p><strong>Gem Extractor</strong> - 1024 Lapis Lazuli, 160 Diamonds, 384 Netherquartz</p>
 
 <pre><code>640Lapis Lazuli for 32 Lapis Ore using 8 Charcoal
-
-640 Redstone for 64 Redstone Ore using 8 Charcoal
 
 640 Netherquartz for 128 Netherquartz Ore using 3 Charcoal
 
