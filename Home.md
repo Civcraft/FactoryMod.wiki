@@ -81,13 +81,14 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 ### Currently Enabled:
 1. Exp Bottle to Emerald (3x3 grid of Exp Bottles for 1 Emerald)
-1. Emerald to Exp Bottle (1 Emerald for 9 Exp Bottles)
+2. Emerald to Exp Bottle (1 Emerald for 9 Exp Bottles)
+3. (Soon) Double Stone Slabs
 
 ### Currently Disabled:
 1. [Chiseled Stone Brick](http://minecraft.gamepedia.com/Chiseled_Stone_Bricks)
-1. [Mossy Stone Brick](http://minecraft.gamepedia.com/Mossy_Stone_Bricks)
-1. [Cracked Stone Brick](http://minecraft.gamepedia.com/Cracked_Stone_Bricks)
-1. [Moss Stone](http://minecraft.gamepedia.com/Moss_Stone)
+2. [Mossy Stone Brick](http://minecraft.gamepedia.com/Mossy_Stone_Bricks)
+3. [Cracked Stone Brick](http://minecraft.gamepedia.com/Cracked_Stone_Bricks)
+4. [Moss Stone](http://minecraft.gamepedia.com/Moss_Stone)
 
 ## Redstone Control
 
@@ -221,7 +222,7 @@ Burns emeralds instead of charcoal - magic required.
 4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Charcoal
 </code></pre>
 
-<p><strong>Industrial Ore Refinery</strong> - 128 Lapis Blocks, 576 Quartz, 64 Diamond Blocks, 576 Coal Blocks, 256 Iron Blocks, 128 Gold Blocks, 256 Redstone Blocks</p>
+<p><strong>Industrial Ore Refinery</strong> - 128 Lapis Blocks, 576 Quartz, 96 Diamond Blocks, 576 Coal Blocks, 256 Iron Blocks, 128 Gold Blocks, 256 Redstone Blocks</p>
 
 Burns Coal Blocks Instead of Charcoal!
 
