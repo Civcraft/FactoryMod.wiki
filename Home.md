@@ -286,6 +286,8 @@ Burns Coal Blocks Instead of Charcoal!
 
 512 Andesite for 1728 Cobblestone, 32 Netherquartz using 16 Charcoal 
 
+854 Stone for 640 Cobblestone using 40 Charcoal
+
 </code></pre>
 
 <p><strong>Stone Smelter</strong> - 2048 Stone</p>
