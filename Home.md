@@ -563,6 +563,8 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 bookshelves for 192 Paper, 48 Leather, 8 Chests using 16 Charcoal
 
+54 Compactor Crates for 39 chests, 4 Iron Ingots using ? Charcoal
+
 1 Framing for 64 Chests, 4 Iron Blocks using 1 Charcoal
 
 </code></pre>
