@@ -77,12 +77,12 @@ _Recipe 1_:
     2 Emerald Blocks for
         - 256 Glass Bottles
         - 512 Carrots
-        - 64 Melon Blocks
+        - 4 Melon Blocks
         - 128 Brown Mushrooms
         - 64 Cocoa
         - 128 Grass Blocks
         - 128 Bread
-        - 512 Sugar Cane
+        - 32 Sugar Cane
         - 32 Yellow Flower
         - 8 Oak Saplings
         - 6 Jungle Saplings
@@ -94,9 +94,9 @@ _Recipe 2_:
 
     2 Emerald Blocks for
         - 256 Glass Bottles
-        - 512 Cactus
+        - 32 Cactus
         - 384 Wheat
-        - 256 Pumpkins
+        - 16 Pumpkins
         - 128 Grass
         - 64 Cocoa
         - 128 Red Mushrooms
@@ -114,13 +114,13 @@ _Recipe 3_:
         - 256 Glass Bottles
         - 768 Cookies
         - 512 Baked Potatoes
-        - 512 Sugar Cane
+        - 32 Sugar Cane
         - 32 Grass Blocks
-        - 256 Pumpkins
+        - 16 Pumpkins
         - 128 Nether Wart
         - 128 Vines
         - 128 Red Mushrooms
-        - 64 Melon Blocks
+        - 4 Melon Blocks
         - 32 Yellow Flowers
         - 8 Birch Saplings
     Using Fuel
@@ -135,9 +135,9 @@ _Recipe 1_:
     32 Exp Bottles for
         - 32 Glass Bottles
         - 512 Carrots
-        - 256 Cactus
+        - 16 Cactus
         - 64 Cocoa
-        - 64 Melon Blocks
+        - 4 Melon Blocks
     Using Fuel
         - 1 Charcoal
 
@@ -147,8 +147,8 @@ _Recipe 2_:
         - 32 Glass Bottles
         - 256 Wheat
         - 256 Baked Potatoes
-        - 256 Sugar Cane
-        - 128 Pumpkins
+        - 16 Sugar Cane
+        - 8 Pumpkins
     Using Fuel
         - 1 Charcoal
 
@@ -158,8 +158,8 @@ _Recipe 3_:
         - 32 Glass Bottles
         - 512 Carrots
         - 256 Baked Potatoes
-        - 256 Sugar Cane
-        - 64 Melon Blocks
+        - 16 Sugar Cane
+        - 4 Melon Blocks
     Using Fuel
         - 1 Charcoal
 
@@ -168,9 +168,9 @@ _Recipe 4_:
     32 Exp Bottles for
         - 32 Glass Bottles
         - 256 Wheat
-        - 256 Cactus
+        - 16 Cactus
         - 64 Cocoa
-        - 128 Pumpkins
+        - 8 Pumpkins
     Using Fuel
         - 1 Charcoal
 
