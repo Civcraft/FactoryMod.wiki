@@ -697,7 +697,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 <a name="wiki-items" class="anchor" href="#wiki-wool"><span class="octicon octicon-link"></span>
 </a>Wool Dying</h3>
 -------------------------------------------------------------
-<p><strong>Black Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Black Wool</p>
+<p><strong>Black Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Yellow Dye, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red Dye, 20 Lime Dye, 20 Black Wool</p>
 
 <pre><code>64 Blue Wool for 64 Black Wool, 4 Lapis Lazuli using 1 Charcoal
 
@@ -707,7 +707,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Purple Wool for 64 Black Wool, 4 Purple Dye using 1 Charcoal
 
-64 Yellow Wool for 64 Black Wool, 4 Dandelion Yellow using 1 Charcoal
+64 Yellow Wool for 64 Black Wool, 4 Yellow Dye using 1 Charcoal
 
 64 Magenta Wool for 64 Black Wool, 4 Magenta Dye using 1 Charcoal
 
@@ -725,12 +725,12 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Light Blue Wool for 64 Black Wool, 4 Light Blue Dye using 1 Charcoal
 
-64 Red Wool for 64 Black Wool, 4 Rose Red using 1 Charcoal
+64 Red Wool for 64 Black Wool, 4 Rose Red Dye using 1 Charcoal
 
 64 Lime Wool for 64 Black Wool, 4 Lime Dye using 1 Charcoal
 </code></pre>
 
-<p><strong>Brown Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Brown Wool</p>
+<p><strong>Brown Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Yellow Dye, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red Dye, 20 Lime Dye, 20 Brown Wool</p>
 
 <pre><code>64 Blue Wool for 64 Brown Wool, 4 Lapis Lazuli using 1 Charcoal
 
@@ -738,7 +738,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Purple Wool for 64 Brown Wool, 4 Purple Dye using 1 Charcoal
 
-64 Yellow Wool for 64 Brown Wool, 4 Dandelion Yellow using 1 Charcoal
+64 Yellow Wool for 64 Brown Wool, 4 Yellow Dye using 1 Charcoal
 
 64 Black Wool for 64 Brown Wool, 4 Ink Sack using 1 Charcoal
 
@@ -763,7 +763,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 64 Lime Wool for 64 Brown Wool, 4 Lime Dye using 1 Charcoal
 </code></pre>
 
-<p><strong>Gray Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Gray Wool</p>
+<p><strong>Gray Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Yellow Dye, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red Dye, 20 Lime Dye, 20 Gray Wool</p>
 
 <pre><code>64 Blue Wool for 64 Gray Wool, 4 Lapis Lazuli using 1 Charcoal
 
@@ -771,7 +771,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Purple Wool for 64 Gray Wool, 4 Purple Dye using 1 Charcoal
 
-64 Yellow Wool for 64 Gray Wool, 4 Dandelion Yellow using 1 Charcoal
+64 Yellow Wool for 64 Gray Wool, 4 Yellow Dye using 1 Charcoal
 
 64 Black Wool for 64 Gray Wool, 4 Ink Sack using 1 Charcoal
 
@@ -791,12 +791,12 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Light Blue Wool for 64 Gray Wool, 4 Light Blue Dye using 1 Charcoal
 
-64 Red Wool for 64 Gray Wool, 4 Rose Red using 1 Charcoal
+64 Red Wool for 64 Gray Wool, 4 Rose Red Dye using 1 Charcoal
 
 64 Lime Wool for 64 Gray Wool, 4 Lime Dye using 1 Charcoal
 </code></pre>
 
-<p><strong>Light Gray Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Light Gray Wool</p>
+<p><strong>Light Gray Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Yellow Dye, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red Dye, 20 Lime Dye, 20 Light Gray Wool</p>
 
 <pre><code>64 Blue Wool for 64 Light Gray Wool, 4 Lapis Lazuli using 1 Charcoal
 
@@ -806,7 +806,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Purple Wool for 64 Light Gray Wool, 4 Purple Dye using 1 Charcoal
 
-64 Yellow Wool for 64 Light Gray Wool, 4 Dandelion Yellow using 1 Charcoal
+64 Yellow Wool for 64 Light Gray Wool, 4 Yellow Dye using 1 Charcoal
 
 64 Black Wool for 64 Light Gray Wool, 4 Ink Sack using 1 Charcoal
 
@@ -824,12 +824,12 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Light Blue Wool for 64 Light Gray Wool, 4 Light Blue Dye using 1 Charcoal
 
-64 Red Wool for 64 Light Gray Wool, 4 Rose Red using 1 Charcoal
+64 Red Wool for 64 Light Gray Wool, 4 Rose Red Dye using 1 Charcoal
 
 64 Lime Wool for 64 Light Gray Wool, 4 Lime Dye using 1 Charcoal
 </code></pre>
 
-<p><strong>Pink Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 Pink Wool</p>
+<p><strong>Pink Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Yellow Dye, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red Dye, 20 Lime Dye, 20 Pink Wool</p>
 
 <pre><code>64 Blue Wool for 64 Pink Wool, 4 Lapis Lazuli using 1 Charcoal
 
@@ -839,7 +839,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Purple Wool for 64 Pink Wool, 4 Purple Dye using 1 Charcoal
 
-64 Yellow Wool for 64 Pink Wool, 4 Dandelion Yellow using 1 Charcoal
+64 Yellow Wool for 64 Pink Wool, 4 Yellow Dye using 1 Charcoal
 
 64 Black Wool for 64 Pink Wool, 4 Ink Sack using 1 Charcoal
 
@@ -857,14 +857,14 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Light Blue Wool for 64 Pink Wool, 4 Light Blue Dye using 1 Charcoal
 
-64 Red Wool for 64 Pink Wool, 4 Rose Red using 1 Charcoal
+64 Red Wool for 64 Pink Wool, 4 Rose Red Dye using 1 Charcoal
 
 64 Lime Wool for 64 Pink Wool, 4 Lime Dye using 1 Charcoal
 </code></pre>
 
 
 
-<p><strong>White Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Dandelion Yellow, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red, 20 Lime Dye, 20 White Wool</p>
+<p><strong>White Wool Processing</strong> - 20 Lapis Lazuli, 20 Gray Dye, 20 Cocoa, 20 Purple Dye, 20 Yellow Dye, 20 Ink Sack, 20 Magenta Dye, 20 Pink Dye, 20 Cyan Dye, 20 Orange Dye, 20 Cactus Green, 20 Bone Meal, 20 Light Gray Dye, 20 Light Blue Dye, 20 Rose Red Dye, 20 Lime Dye, 20 White Wool</p>
 
 <pre><code>64 Blue Wool for 64 White Wool, 4 Lapis Lazuli using 1 Charcoal
 
@@ -874,7 +874,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Purple Wool for 64 White Wool, 4 Purple Dye using 1 Charcoal
 
-64 Yellow Wool for 64 White Wool, 4 Dandelion Yellow using 1 Charcoal
+64 Yellow Wool for 64 White Wool, 4 Yellow Dye using 1 Charcoal
 
 64 Black Wool for 64 White Wool, 4 Ink Sack using 1 Charcoal
 
@@ -892,7 +892,7 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 64 Light Blue Wool for 64 White Wool, 4 Light Blue Dye using 1 Charcoal
 
-64 Red Wool for 64 White Wool, 4 Rose Red using 1 Charcoal
+64 Red Wool for 64 White Wool, 4 Rose Red Dye using 1 Charcoal
 
 64 Lime Wool for 64 White Wool, 4 Lime Dye using 1 Charcoal
 </code></pre>
