@@ -25,7 +25,7 @@ _Recipe 1_:
         - 64 Compacted Brown Mushrooms
         - 32 Compacted Cocoa
         - 2 Compacted Melons
-        - 16 Compacted Yellow Flower
+        - 16 Compacted Dandelion Yellow Flowers
         - 4 Compacted Oak Saplings
         - 3 Compacted Jungle Saplings
         - 6 Compacted Acacia Saplings
@@ -44,7 +44,7 @@ _Recipe 2_:
         - 64 Compacted Red Mushrooms
         - 8 Compacted Cooked Fish
         - 4 Compacted Cooked Salmon
-        - 8 Compacted Red Rose
+        - 8 Compacted Poppy Flowers
         - 5 Compacted Spruce Saplings
         - 2 Compacted Dark Oak Saplings
     Using Fuel
@@ -62,7 +62,7 @@ _Recipe 3_:
         - 64 Compacted Vines
         - 2 Compacted Melons
         - 64 Compacted Red Mushrooms
-        - 16 Compacted Yellow Flower
+        - 16 Compacted Dandelion Yellow Flowers
         - 16 Compacted Grass Blocks
         - 4 Compacted Birch Saplings 
     Using Fuel
@@ -83,7 +83,7 @@ _Recipe 1_:
         - 128 Grass Blocks
         - 128 Bread
         - 32 Sugar Cane
-        - 32 Yellow Flower
+        - 32 Dandelion Yellow Flowers
         - 8 Oak Saplings
         - 6 Jungle Saplings
         - 12 Acacia Saplings
@@ -101,7 +101,7 @@ _Recipe 2_:
         - 64 Cocoa
         - 128 Red Mushrooms
         - 16 Cooked Fish
-        - 16 Red Roses
+        - 16 Poppy Flowers
         - 8 Cooked Salmon
         - 10 Spruce Saplings
         - 4 Dark Oak Saplings
@@ -121,7 +121,7 @@ _Recipe 3_:
         - 128 Vines
         - 128 Red Mushrooms
         - 4 Melon Blocks
-        - 32 Yellow Flowers
+        - 32 Dandelion Yellow Flowers
         - 8 Birch Saplings
     Using Fuel
         - 1 Charcoal
