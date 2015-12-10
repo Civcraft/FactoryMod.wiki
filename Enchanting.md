@@ -232,7 +232,7 @@ _Enchant Picks E5_:
 
     Input
         - 5 Diamond Pickaxes
-        - 36 Emerald Blocks
+        - 32 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -242,7 +242,7 @@ _Enchant Picks U3_:
 
     Input
         - 5 Diamond Pickaxes
-        - 39 Emerald Blocks
+        - 35 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -252,7 +252,7 @@ _Enchant Picks S1_:
 
     Input
         - 5 Diamond Pickaxes
-        - 70 Emerald Blocks
+        - 63 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -262,7 +262,7 @@ _Enchant Picks F3_:
 
     Input
         - 5 Diamond Pickaxes
-        - 40 Emerald Blocks
+        - 36 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -272,7 +272,7 @@ _Enchant Axes E5_:
 
     Input
         - 5 Diamond Axes
-        - 36 Emerald Blocks
+        - 32 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -282,7 +282,7 @@ _Enchant Axes U3_:
 
     Input
         - 5 Diamond Axes
-        - 39 Emerald Blocks
+        - 35 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -292,7 +292,7 @@ _Enchant Axes S1_:
 
     Input
         - 5 Diamond Axes
-        - 70 Emerald Blocks
+        - 63 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -302,7 +302,7 @@ _Enchant Axes F3_:
 
     Input
         - 5 Diamond Axes
-        - 40 Emerald Blocks
+        - 36 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -312,7 +312,7 @@ _Enchant Spades E5_:
 
     Input
         - 5 Diamond Spades
-        - 36 Emerald Blocks
+        - 32 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -322,7 +322,7 @@ _Enchant Spades U3_:
 
     Input
         - 5 Diamond Spades
-        - 39 Emerald Blocks
+        - 35 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -332,7 +332,7 @@ _Enchant Spades S1_:
 
     Input
         - 5 Diamond Spades
-        - 70 Emerald Blocks
+        - 63 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -342,7 +342,7 @@ _Enchant Spades F3_:
 
     Input
         - 5 Diamond Spades
-        - 40 Emerald Blocks
+        - 36 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -476,7 +476,7 @@ _Enchant Sharpness_:
 
     Input
         - 5 Diamond Swords
-        - 50 Emerald Blocks
+        - 45 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -486,7 +486,7 @@ _Enchant Fire Aspect_:
 
     Input
         - 5 Diamond Swords
-        - 30 Emerald Blocks
+        - 27 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -496,7 +496,7 @@ _Enchant Looting_:
 
     Input
         - 5 Diamond Swords
-        - 35 Emerald Blocks
+        - 31 Emerald Blocks
     Fuel
         - 5 Charcoal
     Output
@@ -779,7 +779,7 @@ _Enchant P4 Chest_:
 
     Input
         - 5 Diamond Chest Plates
-        - 44 Emerald Blocks
+        - 40 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
@@ -789,7 +789,7 @@ _Enchant P4 Legs_:
 
     Input
         - 5 Diamond Leggings
-        - 42 Emerald Blocks
+        - 38 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
@@ -799,7 +799,7 @@ _Enchant P4 Boots_:
 
     Input
         - 5 Diamond Boots
-        - 36 Emerald Blocks
+        - 32 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
@@ -809,7 +809,7 @@ _Enchant P4 Helmet_:
 
     Input
         - 5 Diamond Helmets
-        - 32 Emerald Blocks
+        - 29 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
@@ -819,7 +819,7 @@ _Enchant U3 Chest_:
 
     Input
         - 5 Diamond Chest Plates
-        - 44 Emerald Blocks
+        - 40 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
@@ -829,7 +829,7 @@ _Enchant U3 Legs_:
 
     Input
         - 5 Diamond Leggings
-        - 42 Emerald Blocks
+        - 38 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
@@ -839,7 +839,7 @@ _Enchant U3 Boots_:
 
     Input
         - 5 Diamond Boots
-        - 36 Emerald Blocks
+        - 33 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
@@ -849,7 +849,7 @@ _Enchant U3 Helmet_:
 
     Input
         - 5 Diamond Helmets
-        - 32 Emerald Blocks
+        - 29 Emerald Blocks
     Fuel
         - 20 Charcoal
     Output
