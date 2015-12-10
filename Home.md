@@ -569,6 +569,16 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 864 Compactor Crates from Oak Logs for 1248 Oak Logs, 64 Iron using 22 Charcoal
 
+864 Compactor Crates from Birch Logs for 1248 Birch Logs, 64 Iron using 22 Charcoal
+
+864 Compactor Crates from Jungle Logs for 1248 Jungle Logs, 64 Iron using 22 Charcoal
+
+864 Compactor Crates from Acacia Logs for 1248 Acacia Logs, 64 Iron using 22 Charcoal
+
+864 Compactor Crates from Dark Oak Logs for 1248 Dark Oak Logs, 64 Iron using 22 Charcoal
+
+864 Compactor Crates from Spruce Logs for 1248 Spruce Logs, 64 Iron using 22 Charcoal
+
 
 </code></pre>
 
