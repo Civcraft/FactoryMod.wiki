@@ -634,15 +634,15 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 <p><strong>Bio Lab</strong> - 512 Oak Saplings, 512 Grass Blocks  </p>
 
-<pre><code>64 Spruce Saplings for 64 Oak Saplings using 32 Charcoal
+<pre><code>64 Spruce Saplings for 64 Oak Saplings using 8 Charcoal
 
-64 Birch Saplings for 64 Oak Saplings using 32 Charcoal
+64 Birch Saplings for 64 Oak Saplings using 8 Charcoal
 
-64 Jungle Saplings for 64 Oak Saplings using 32 Charcoal
+64 Jungle Saplings for 64 Oak Saplings using 8 Charcoal
 
-64 Acacia Saplings for 64 Oak Saplings using 32 Charcoal
+64 Acacia Saplings for 64 Oak Saplings using 8 Charcoal
 
-64 Dark Oak Saplings for 64 Oak Saplings using 32 Charcoal
+64 Dark Oak Saplings for 64 Oak Saplings using 8 Charcoal
 
 64 Grassless Dirt for 64 Grass Blocks using 8 Charcoal
 
