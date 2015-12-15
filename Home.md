@@ -240,9 +240,9 @@ Burns Coal Blocks Instead of Charcoal!
 
 228 Gold Blocks for 128 Gold Ore using 4 Coal Blocks
 
-1 Base for 16 Diamond Ore, 32 Redstone Ore using 1 Charcoal
+1 Base for 16 Diamond Ore, 32 Redstone Ore using 1 Coal Block
 
-4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Charcoal
+4 Walls for 8 Lapis Ore, 32 Cracked Stone Brick using 1 Coal Block
 
 </code></pre>
 
