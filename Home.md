@@ -567,9 +567,6 @@ NOTE: It is not possible to set up OR repair any of existing ones of these anymo
 
 1 Framing for 64 Chests, 4 Iron Blocks using 1 Charcoal
 
-In work
-VVVVVVV
-
 864 Compactor Crates from Oak Logs for 1248 Oak Logs, 64 Iron using 22 Charcoal
 
 864 Compactor Crates from Birch Logs for 1248 Birch Logs, 64 Iron using 22 Charcoal
