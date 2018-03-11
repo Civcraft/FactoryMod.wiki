@@ -13,7 +13,7 @@
 1.  [Enchantment](#enchantment)
 1.  [List of Current Factories and Recipes](#factory-list)
 
-##What is FactoryMod?
+## What is FactoryMod?
 
 FactoryMod is a serverside minecraft mod that enables the creation of specialized crafting machines that can consume and produce any goods or enchantments desired. It is motivated by a desire to complexify the Minecraft technology tree. It adds the following elements to Minecraft gameplay:
 
@@ -23,7 +23,7 @@ FactoryMod is a serverside minecraft mod that enables the creation of specialize
 -  An **endgame resource sink** since factories require repairing to keep functional.
 -  The possibility of **using alternatives to XP for enchanting.**
 
-##Summary of FactoryMod Configuration 2.0
+## Summary of FactoryMod Configuration 2.0
 
 A factory and recipe list can be found [here](#factory-list). It contains the following features.
 
@@ -35,9 +35,9 @@ A factory and recipe list can be found [here](#factory-list). It contains the fo
 
 [Click here](#factory-list) for more details.
 
-##Tutorial
+## Tutorial
 
-###[Here is a video tutorial of the mod.](https://www.youtube.com/watch?v=hA-7g1q7gsk&feature=youtu.be) The in game mechanics remain the same, but the factories and recipes may have changed, so look [here](#factory-list) for that information.
+### [Here is a video tutorial of the mod.](https://www.youtube.com/watch?v=hA-7g1q7gsk&feature=youtu.be) The in game mechanics remain the same, but the factories and recipes may have changed, so look [here](#factory-list) for that information.
 
 ![](http://i.imgur.com/3ZKjQMH.png?1)
 
@@ -60,9 +60,9 @@ It is possible that they will have upgrade recipes, although Civcraft's current 
 A factory requires fuel to be placed in its furnace before it can run. Each factory requires a single type of fuel to operate. Most factories require charcoal to operate and will consume one charcoal every 2 seconds.
 ###Factory Destruction and Permissions
 When any of the three blocks which make up the factory are destroyed the factory becomes nonfunctional, however even after all three of the blocks have been removed the factory remembers its location and can be rebuilt by placing the appropriate blocks in their original positions. Use of a factory is restricted to individuals who have citadel permissions to the blocks they are interacting with. In order to take control of someone else's factory the blocks composing the factory must be broken and replaced with blocks reinforced by you; this in effect transfers ownership of the factory.
-###Factory Repair and Removal
+### Factory Repair and Removal
 Factories can break down over time becoming nonfunctional and eventually disappearing altogether. A factory starts at 100% health and degrades over time (currently over the course of 28 days) to 0% health. Upon reaching 0% health the factory becomes nonfunctional and will be removed in 14 days unless it is repaired. Each factory has a repair recipe which will repair the factory (typically repairing a factory from 0-100% costs approximately 1/10th the original cost of the factory). Destroying any one of the blocks of a factory will immediately reduce its health to 0%, requiring that the block be replaced and the factory repaired within 14 days or it will be removed.
-###Redstone Control of Factories
+### Redstone Control of Factories
 Factories can be setup so that they can be controlled via a redstone input, [see this page for more information](Redstone-Control).
 
 ## Recipes
@@ -94,21 +94,21 @@ Vanilla crafting recipes can be disabled and new crafting recipes can be enabled
 
 Factories can be controlled with redstone. See [Redstone Control](Redstone-Control).
 
-##Printing Presses 
+## Printing Presses 
 
 Printing Presses are a unique type of factory which allows for mass produced and watermarked books and phamphlets. [Read here for more details](Printing-Press)
 
-##Nether Factories
+## Nether Factories
 The nether factory allows transportation of a player to the nether.
 [Read here for more details](Nether-Factory)
 
-##General Compactors
+## General Compactors
 The compactor allows compression and decompression of materials for easier transportation (turning whole stacks into a single lored item). [Read here for more details](Compactor)
 
-##Reset Factories
+## Reset Factories
 The reset factory allows the resetting of the Minecraft repair counter for tools, weapons, and armor. Starting with Minecraft 1.8 the cost to repair items began to scale exponentially, quickly making tools irreparable. The repair factory allows these tool repair counters to be reset, such that repairing on the anvil is again possible. It does *not* actually repair tool damage, in spite of the name. [Read here for more details](Reset-Factory)
 
-##Factory List
+## Factory List
 
 -  [XP Generation](#xp-generation)
 
